@@ -7,6 +7,69 @@
       "lastUpdated": "2026-10-22T14:00:00"
     }
   },
+  {
+  "id": "petrol",
+  "title": "Petrol",
+  "subtitle": "A 1958 Edsel Pacer boulevard cruiser in petrol blue and teal, named for its color",
+  "category": "Fantasies",
+  "badgeText": "Pure Vision",
+  "badgeType": "badge-fantasy",
+  "summary": "A 1958 Edsel Pacer two-door hardtop built as a boulevard cruiser and daily driver: petrol blue over a teal spear, silk shimmer, a chromed continental kit, Ford's 6.8L Mini Godzilla and a 10R80, bags over a Mustang II front and a triangulated four-link, the biggest discs that fit, a soft grey interior, and a nitrous bottle for grins.",
+  "thumb": "Fantasies/edsel-hero-final.png",
+  "heroImage": "Fantasies/edsel-hero-final.png",
+  "thumbnail": "Fantasies/edsel-hero-final.png",
+  "detailUrl": "detail.html?type=fantasies&id=petrol",
+  "tags": [
+    "Edsel",
+    "Pacer",
+    "Boulevard Cruiser",
+    "Custom",
+    "Petrol Blue",
+    "Mini Godzilla"
+  ],
+  "specifications": {
+    "brakes": "Disc brakes all around, the largest rotors that fit inside the wheels",
+    "continentalKit": "Continental kit at the rear, chromed, carried in the rear studio view",
+    "dateAdded": "2026-11-28T13:25:00",
+    "donor": "1958 Edsel Pacer 2-door hardtop (63B), Apple Valley CA, $3,500 OBO: the seller listed it as a 1959 Ford Ranger; the car is a 1958 Pacer",
+    "engine": "Ford 6.8L V8, the destroked Godzilla the world calls Mini Godzilla, in stock truck tune: 405 horsepower and 445 lb-ft of torque",
+    "finish": "Petrol blue body with a teal spear inset and rear, silk shimmer in both colors: a fine pearl lustre under gloss clear, never glitter. All chrome highly polished",
+    "frontSuspension": "Mustang II independent front suspension, on air bags",
+    "interior": "Soft grey throughout, as rendered in the studio pair",
+    "nitrous": "A nitrous bottle, for grins: the boulevard daily carries a bottle",
+    "purpose": "Boulevard cruiser and daily driver",
+    "rearAxle": "Ford 9-inch live axle",
+    "rearSuspension": "Triangulated four-link, on air bags",
+    "status": "Fantasy: studio pair and hero of record in hand, the hero finished by Scot's own edit",
+    "transmission": "Ford 10R80 10-speed automatic",
+    "wheels": "18-inch wheels, 40-series tires under consideration, as wide as the stock wheel wells allow. The studio renders wear whitewalls on chrome caps; the difference is noted, not corrected"
+  },
+  "narrative": [
+    "The donor is a 1958 Edsel Pacer two-door hardtop out of Apple Valley at $3,500 or best offer, listed by its seller as a 1959 Ford Ranger. It is not a Ranger and not a 1959; it is a 63B Pacer, the mid-trim hardtop of Edsel's single full model year, and the mislabeling is part of its charm: the car has been misread before. The first read of record was of its rear, a uuuugly brute from the back, said with affection. The factory treatment sweeps a contrasting inset down the rear fenders and wraps it around the tail, and that inset is the build's whole design problem in one gesture.",
+    "The inset is very often white from the factory, and white was vetoed as a starting point. The color work went through the turquoise family looking for a big-car color that reads galoomph without being serious, and settled as a mirrored pair: petrol blue for the body, blue leading with a green undertone, and teal for the spear and the rear, green leading. Both colors wear the silk shimmer finish, a fine pearl lustre under gloss clear. The name came off the paint chart: the car is Petrol, because the color is.",
+    "Underneath, the build is a modern Ford truck recipe in a 1958 suit. The engine is Ford's 6.8L V8, the destroked Godzilla known as Mini Godzilla, kept in stock truck tune at 405 horsepower and 445 lb-ft, through a 10R80 ten-speed automatic. A Mustang II front and a triangulated four-link over a Ford 9-inch, both on air bags. Disc brakes all around, as large as the wheels swallow; 18-inch wheels with rubber as wide as the stock wells allow; a soft grey interior; and, for grins, a nitrous bottle. The purpose governs all of it: a boulevard cruiser, a daily driver, a cruising car.",
+    "The hero shows the car at work rather than at a show: a day in the life, front seen directly and rear seen in reflection, caught in the glass of an office building whose windows were set at an angle expressly so the square and its visitors reflect in the facade. The car sits close to the glass on the brick plaza, lights on, its driver about to get in, the boomerang taillights lit in the reflection behind it. The finished hero is Scot's own edit, the script corrected by hand."
+  ],
+  "gallery": [
+    {
+      "caption": "Hero: on the brick plaza, front seen directly and rear seen in the glass, lights on, its driver about to get in.",
+      "url": "Fantasies/edsel-hero-final.png"
+    },
+    {
+      "caption": "Studio of record, front: petrol blue, silk shimmer, the horse-collar grille and the Pacer script, lowered over whitewalls.",
+      "url": "Fantasies/edsel-studio-front-final.png"
+    },
+    {
+      "caption": "Studio of record, rear: the teal spear wrapping the tail, boomerang taillights, the chromed continental kit.",
+      "url": "Fantasies/edsel-studio-rear-final.png"
+    },
+    {
+      "caption": "As found: the Apple Valley car as listed, the rear three-quarter that started the interview.",
+      "url": "Fantasies/edsel-as-found.png"
+    }
+  ],
+  "featured": false
+},
  {
   "id": "mikey-stageway",
   "title": "Mikey",
