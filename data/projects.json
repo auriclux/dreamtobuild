@@ -1,68 +1,69 @@
 [
   {
-    "id": "midnight-caprice",
-    "title": "Project Midnight Caprice",
-    "subtitle": "1974 Chevrolet Caprice Classic Restomod Convertible",
-    "thumb": "Projects/20260412 three-quarter w roll bar.png",
-    "heroImage": "Projects/20260412 three-quarter w roll bar.png",
-    "image": "Projects/20260412 three-quarter w roll bar.png",
-    "narrative": [
-      "Project Midnight Caprice transforms a 1974 Chevrolet Caprice Classic convertible into an aggressive twin-turbo restomod, featuring twin VSR 70/70 billet T4 turbochargers on an LS3 408 stroker engine, Morimoto bi-LED projector headlights, custom stainless script badges, and an integrated roll bar with dove grey interior.",
-      "Views of the finished car are AI concepts; the photographs are the car as it stands."
-    ],
-    "specifications": {
-      "Year": "1974",
-      "Make": "Chevrolet",
-      "Model": "Caprice Classic Convertible",
-      "Engine": "LS3 408 Stroker V8",
-      "Induction": "Twin VSR 70/70 Billet T4 Turbochargers",
-      "Lighting": "Morimoto Bi-LED Projector Headlights / BTF-Lighting FCOB Red LED Strips",
-      "Exterior": "Aerofoil Streamline Tubing Grille / Custom 'Midnight Caprice' Stainless Badges",
-      "Interior": "Dove Grey Interior / Custom Integrated Roll Bar",
-      "Suspension": "Modified SLA front and triangulated 4-link rear, using the factory frame mount locations with the axle mounts adjusted. Air bags at all four corners: the car lays frame and still clears a driveway",
-      "Steering": "Rack and pinion, a little tighter than most",
-      "Structure": "Suspension loads front and rear transfer into an inner stiffening structure: an underdash hoop tied to truss work low in the door openings, up to the overhead roll bar, with down bars hidden inside the body panels. Only the roll bar is plainly visible. It is not a cage, because that aesthetic does not go with a convertible; the truss takes the hinge out of the car. The truss work is not finished yet; much of the rest is",
-      "Tires & Wheels": "C8 Corvette take-offs, run for break-in: Michelin Pilot Sport 4 S, 245/35ZR19 (89Y) front and 305/30ZR20 (99Y) rear, GM TPC spec, on black C8 split-five-spoke wheels with machined rim edges and crossed-flags caps. The intent is to go as large as the car will take once it is running; these roll the car through break-in, expendable if they get injured. The wheel style is liked; it may stay, or it may change."
-    },
-    "subGalleries": {
-      "concepts": {
-        "title": "AI Concepts",
-        "heroImage": "Projects/20260412 three-quarter w roll bar.png",
-        "images": [
-          "Projects/20260412 three-quarter w roll bar.png",
-          "Projects/Rear 03 raw.jpg",
-          "Projects/20260412 Rear three quarter with navy top up.png"
-        ]
-      },
-      "funnies": {
-        "title": "The Funnies",
-        "heroImage": "Projects/AI then, 2023 - found photo, pasted figure, a quote Bard only thought she said.jpg",
-        "images": [
-          "Projects/AI then, 2023 - found photo, pasted figure, a quote Bard only thought she said.jpg",
-          "Projects/AI now, 2026 - one generated photograph, face matched and graded, lettering set by hand.jpg"
-        ],
-        "description": "A collection of amusing items the build has picked up along the way. It opens with a then-and-now pair: the same joke, made by two generations of AI three years apart. Click either one and read its caption."
-      },
-      "history": {
-        "title": "Build Start & History",
-        "heroImage": "Projects/20220701 Arrival.JPG",
-        "images": [
-          "Projects/20220701 Arrival.JPG",
-          "Projects/20230315 Frame.jpg",
-          "Projects/20230315 Side.jpg",
-          "Projects/20240717 Underdash hoop.jpg",
-          "Projects/20241025 Dash in Car.jpg",
-          "Projects/20250327 Front wheel trial.jpg",
-          "Projects/20260408 In shop top & doors on.jpg",
-          "Projects/20260415 sheet metal cleco on.jpg",
-          "Projects/20260603 Engine bay truss bar.jpg",
-          "Projects/20261101 Bumper Three-quarter.jpg"
-        ],
-        "description": "The build in photographs, in the order they were taken: the car as it arrived, the structure going in, the rollers under it while the work proceeds. The finished car lives in AI Concepts; these are the car as it stands."
-      }
-    },
-    "builderNotes": "At a crossroads, Nov 2026: Kraftsman has given up on the project, and the car will move to Omar at Double-O Garage. Next, in order:\n• Kraftsman to finish the headlight enclosures, the last of his two promised finishes before the transfer (the bumper fitting is done).\n• Transfer the car to Omar at Double-O Garage.\n• Complete the downdraft diverter from the scoop and re-fit the filters beside the radiator.\n• Complete the grille: my design, four panels via SendCutSend, installed as the grille.\n• The what's-next conversation with Omar, which sets the punch list from there.\nFunnies is the then-and-now set: the June 30, 2023 Helen Mirren composite (Google Bard era) beside its Nov 27, 2026 remake: what the models learned in three years."
+  "id": "midnight-caprice",
+  "title": "Project Midnight Caprice",
+  "subtitle": "1974 Chevrolet Caprice Classic Restomod Convertible",
+  "thumb": "Projects/20260412 three-quarter w roll bar.png",
+  "heroImage": "Projects/20260412 three-quarter w roll bar.png",
+  "image": "Projects/20260412 three-quarter w roll bar.png",
+  "narrative": [
+    "Project Midnight Caprice transforms a 1974 Chevrolet Caprice Classic convertible into an aggressive twin-turbo restomod, featuring twin VSR 70/70 billet T4 turbochargers on an LS3 408 stroker engine, Morimoto bi-LED projector headlights, custom stainless script badges, and an integrated roll bar with dove grey interior.",
+    "Views of the finished car are AI concepts; the photographs are the car as it stands."
+  ],
+  "specifications": {
+    "Year": "1974",
+    "Make": "Chevrolet",
+    "Model": "Caprice Classic Convertible",
+    "Engine": "LS3 408 Stroker V8",
+    "Induction": "Twin VSR 70/70 Billet T4 Turbochargers",
+    "Lighting": "Morimoto Bi-LED Projector Headlights / BTF-Lighting FCOB Red LED Strips",
+    "Exterior": "Aerofoil Streamline Tubing Grille / Custom 'Midnight Caprice' Stainless Badges",
+    "Interior": "Dove Grey Interior / Custom Integrated Roll Bar",
+    "Suspension": "Modified SLA front and triangulated 4-link rear, using the factory frame mount locations with the axle mounts adjusted. Air bags at all four corners: the car lays frame and still clears a driveway",
+    "Steering": "Rack and pinion, a little tighter than most",
+    "Structure": "Suspension loads front and rear transfer into an inner stiffening structure: an underdash hoop tied to truss work low in the door openings, up to the overhead roll bar, with down bars hidden inside the body panels. Only the roll bar is plainly visible. It is not a cage, because that aesthetic does not go with a convertible; the truss takes the hinge out of the car. The truss work is not finished yet; much of the rest is",
+    "Tires & Wheels": "C8 Corvette take-offs, run for break-in: Michelin Pilot Sport 4 S, 245/35ZR19 (89Y) front and 305/30ZR20 (99Y) rear, GM TPC spec, on black C8 split-five-spoke wheels with machined rim edges and crossed-flags caps. The intent is to go as large as the car will take once it is running; these roll the car through break-in, expendable if they get injured. The wheel style is liked; it may stay, or it may change."
   },
+  "subGalleries": {
+    "concepts": {
+      "title": "AI Concepts",
+      "heroImage": "Projects/20260412 three-quarter w roll bar.png",
+      "images": [
+        "Projects/20260412 three-quarter w roll bar.png",
+        "Projects/Rear 03 raw.jpg",
+        "Projects/20260412 Rear three quarter with navy top up.png"
+      ]
+    },
+    "funnies": {
+      "title": "The Funnies",
+      "heroImage": "Projects/AI then, 2023 - found photo, pasted figure, a quote Bard only thought she said.jpg",
+      "images": [
+        "Projects/AI then, 2023 - found photo, pasted figure, a quote Bard only thought she said.jpg",
+        "Projects/AI now, 2026 - one generated photograph, face matched and graded, lettering set by hand.jpg"
+      ],
+      "description": "A collection of amusing items the build has picked up along the way. It opens with a then-and-now pair: the same joke, made by two generations of AI three years apart. Click either one and read its caption.",
+      "note": "Funnies is the then-and-now set: the June 30, 2023 Helen Mirren composite (Google Bard era) beside its Nov 27, 2026 remake: what the models learned in three years."
+    },
+    "history": {
+      "title": "Build Start & History",
+      "heroImage": "Projects/20220701 Arrival.JPG",
+      "images": [
+        "Projects/20220701 Arrival.JPG",
+        "Projects/20230315 Frame.jpg",
+        "Projects/20230315 Side.jpg",
+        "Projects/20240717 Underdash hoop.jpg",
+        "Projects/20241025 Dash in Car.jpg",
+        "Projects/20250327 Front wheel trial.jpg",
+        "Projects/20260408 In shop top & doors on.jpg",
+        "Projects/20260415 sheet metal cleco on.jpg",
+        "Projects/20260603 Engine bay truss bar.jpg",
+        "Projects/20261101 Bumper Three-quarter.jpg"
+      ],
+      "description": "The build in photographs, in the order they were taken: the car as it arrived, the structure going in, the rollers under it while the work proceeds. The finished car lives in AI Concepts; these are the car as it stands."
+    }
+  },
+  "builderNotes": "At a crossroads, Nov 2026: Kraftsman has given up on the project, and the car will move to Omar at Double-O Garage. Next, in order:\n• Kraftsman to finish the headlight enclosures, the last of his two promised finishes before the transfer (the bumper fitting is done).\n• Transfer the car to Omar at Double-O Garage.\n• Complete the downdraft diverter from the scoop and re-fit the filters beside the radiator.\n• Complete the grille: my design, four panels via SendCutSend, installed as the grille.\n• The what's-next conversation with Omar, which sets the punch list from there."
+},
   {
     "id": "torky-t",
     "title": "Torky-T",
@@ -166,7 +167,10 @@
       ]
     }
   },
-  "builderNotes": "• Fab and install X-member (fab started)\n• Measure for fab of bottom plate to shaft cage (started)\n• Install shock mounts\n• Paint chassis\n• Prep inner spaces of chassis\n• Install motor mounts\n• Install mock block?\n• Acquire/install T56?\n• Acquire/install suspension?\n• Complete stripping interior metal?\n• Design/order/install interior panels?\n  – Woven-wire mesh door panel idea, decision deferred to the door stage (reference photo: Projects/ScapeGoat mesh door panel reference.jpg, unlinked)\n• Wedge rear fenders?\n• Design/order/install NACA ducts?\n• Finish and weld in the retainer cage\n• Notch and box the frame"
+  "builderNotes": "• Fab and install X-member (fab started)\n• Measure for fab of bottom plate to shaft cage (started)\n• Install shock mounts\n• Paint chassis\n• Prep inner spaces of chassis\n• Install motor mounts\n• Install mock block?\n• Acquire/install T56?\n• Acquire/install suspension?\n• Complete stripping interior metal?\n• Design/order/install interior panels?\n  – Woven-wire mesh door panel idea, decision deferred to the door stage (reference photo below)\n• Wedge rear fenders?\n• Design/order/install NACA ducts?\n• Finish and weld in the retainer cage\n• Notch and box the frame",
+  "builderImages": [
+    "Projects/ScapeGoat mesh door panel reference.jpg"
+  ]
 },
   {
     "id": "not-for-higher",
