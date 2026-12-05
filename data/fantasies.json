@@ -7,9 +7,9 @@
       "lastUpdated": "2026-10-22T14:00:00"
     }
   },
-  {
+ {
   "id": "henny",
-  "title": "Henny",
+  "title": "Hurricane Henny",
   "subtitle": "One 1947 Packard ambulance, three futures",
   "category": "Fantasies",
   "badgeText": "Pure Vision",
@@ -49,43 +49,41 @@
   "gallery": [
     {
       "url": "Fantasies/henny-as-found.jpg",
-      "caption": "As found: the earlier listing's front three-quarter, face and chrome intact"
+      "caption": "As found: front three-quarter, face and chrome intact"
     },
     {
       "url": "Fantasies/henny-as-found-rear.jpg",
       "caption": "As found: rear three-quarter, the etched AMBULANCE glass in place"
+    },
+    {
+      "url": "Fantasies/henny-madmax-profile.png",
+      "caption": "Mad Max Henny, a study: the patina profile kept from the first campaign"
+    },
+    {
+      "url": "Fantasies/henny-madmax-studio.png",
+      "caption": "Mad Max Henny, a study: studio, patina under clear, lifted on all-terrains"
+    },
+    {
+      "url": "Fantasies/henny-madmax-hero.png",
+      "caption": "Mad Max Henny, a study: the wasteland jump, driver at the wheel"
+    },
+    {
+      "url": "Fantasies/henny-orc-studio.png",
+      "caption": "Hurricane Henny ORC: studio, Carbon Black over Birch Grey"
+    },
+    {
+      "url": "Fantasies/henny-orc-hero.png",
+      "caption": "Hurricane Henny ORC: the fir track, every lamp lit"
+    },
+    {
+      "url": "Fantasies/henny-street-studio.png",
+      "caption": "Hurricane Henny: studio, toxic oxblood, toxic yellow and orange coachlines"
+    },
+    {
+      "url": "Fantasies/henny-street-hero.png",
+      "caption": "Hurricane Henny: Las Vegas Boulevard, the Sphere over the roofline"
     }
   ],
-  "subGalleries": {
-    "madmax": {
-      "title": "Mad Max Henny: A Study",
-      "heroImage": "Fantasies/henny-madmax-hero.png",
-      "images": [
-        "Fantasies/henny-madmax-studio.png",
-        "Fantasies/henny-madmax-hero.png",
-        "Fantasies/henny-madmax-profile.png"
-      ],
-      "description": "The patina direction, tested in imagery: the as-found finish kept under clear, a lift on all-terrain tires, the vintage roof housings converted to LED, the etched AMBULANCE glass retained. Ruled a study: the attraction was minimal, and the direction is closed. The profile was kept for this card from the first campaign."
-    },
-    "orc": {
-      "title": "Hurricane Henny ORC",
-      "heroImage": "Fantasies/henny-orc-hero.png",
-      "images": [
-        "Fantasies/henny-orc-studio.png",
-        "Fantasies/henny-orc-hero.png"
-      ],
-      "description": "Hurricane 3.0 HO with TorqAmp electric assist, 8HP75, divorced NP205, ruggedized Dana 35 TTB, parallel four-link Ford 9-inch, Falken Wildpeak M/T 30x9.50R15. Carbon Black over Birch Grey in diamond gloss; the rear stays a working compartment in charcoal vinyl."
-    },
-    "street": {
-      "title": "Hurricane Henny",
-      "heroImage": "Fantasies/henny-street-hero.png",
-      "images": [
-        "Fantasies/henny-street-studio.png",
-        "Fantasies/henny-street-hero.png"
-      ],
-      "description": "The Hurricane heart in rear-wheel drive: triangulated four-link, double A-arm front, bags, slammed on 20-inch wheels. Solid toxic oxblood, toxic yellow and orange coachlines with one zigzag, ivory leather with oxblood piping."
-    }
-  },
   "featured": false
 },
 {
