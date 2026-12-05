@@ -8,6 +8,87 @@
     }
   },
   {
+  "id": "henny",
+  "title": "Henny",
+  "subtitle": "One 1947 Packard ambulance, three futures",
+  "category": "Fantasies",
+  "badgeText": "Pure Vision",
+  "badgeType": "badge-fantasy",
+  "summary": "One 1947 Packard Henney ambulance, three futures: Mad Max, a patina study that finished its work in imagery; Hurricane Henny ORC, a Hurricane-powered backcountry wagon in Carbon Black over Birch Grey; and Hurricane Henny, a slammed toxic-oxblood boulevard car wearing toxic coachlines, ivory inside, at home under the Strip's lights.",
+  "thumb": "Fantasies/henny-street-hero.png",
+  "heroImage": "Fantasies/henny-street-hero.png",
+  "thumbnail": "Fantasies/henny-street-hero.png",
+  "detailUrl": "detail.html?type=fantasies&id=henny",
+  "tags": [
+    "Packard",
+    "Henney",
+    "Ambulance",
+    "Hurricane",
+    "ORC",
+    "Boulevard Cruiser"
+  ],
+  "specifications": {
+    "brakes": "Disc brakes all around, the largest rotors that fit, on both live builds",
+    "dateAdded": "2026-12-05T07:01:00",
+    "donor": "1947 Packard Henney ambulance, San Bernardino CA, $1,200, bill of sale only: mostly complete, straight-eight and 3-speed manual, ran when parked ten years ago per an earlier listing",
+    "electricAssist": "TorqAmp electric supercharger on both live builds, plumbed after the turbos and after the charge cooler, with a bypass valve for when the turbos are awake",
+    "engine": "Stellantis Hurricane 3.0L twin-turbo inline-six, high output, for both live builds: Mopar HurriCrate Cat 3, 550 horsepower and 531 lb-ft in Charger tune",
+    "status": "Fantasy: imagery complete for all three builds. Mad Max is a closed study; the ORC and the street car are fully specified",
+    "structure": "One card, three builds: Mad Max Henny (a study), Hurricane Henny ORC, and Hurricane Henny",
+    "transferCase": "ORC: divorced NP205, gear-driven, Ford driver-drop, rebuilt",
+    "transmission": "ZF 8HP75 8-speed automatic (TorqueFlite) on both live builds; the ORC uses the 2WD tail variant ahead of its divorced case",
+    "wheelbase": "148 inches on the Packard commercial chassis; front track 59.3 inches, rear track 60.6 inches"
+  },
+  "narrative": [
+    "The donor is a 1947 Packard ambulance with a Henney body on the Packard commercial chassis, found in San Bernardino at $1,200 on a bill of sale only. It is mostly complete: straight-eight and three-speed manual, black paint with surface rust blooming through it, the face and chrome intact, red upholstery and an attendant jump seat in the rear compartment, and etched AMBULANCE glass with a cross in the rear side windows. An earlier listing said it ran when parked ten years ago. The rear side doors are rear-hinged on both sides, a fact the render campaigns kept getting wrong and the photographs settle. One car came home in the imagination; three builds came out of it.",
+    "Henny is one card with three futures. Two are live builds sharing a heart: the Stellantis Hurricane 3.0 twin-turbo inline-six in its high-output tune, an electric assist stacked behind the turbos, and the ZF 8HP75 automatic. The third is a study that finished its work in pictures. Each build carries its own studio and hero on this card; the advert photographs are the before.",
+    "Mad Max Henny was the first direction: the patina kept under clear, the car lifted on all-terrains, the vintage roof housings fitted with LEDs, the etched glass left in place. It was run as a study, to see what attraction a patina build held. The answer was minimal. Its job is complete in imagery, a profile, a studio, and a jump over a wasteland rise, and it is not a candidate to build. It stays on the card as the record of a direction explored and set aside.",
+    "Hurricane Henny ORC is the off-road build. The Hurricane runs a TorqAmp electric supercharger plumbed after the turbos and after the charge cooler, with a bypass for when the turbos are awake, its 48V pack living in a medical cabinet bay. A 2WD-tail 8HP75 feeds a divorced, gear-driven NP205, rebuilt, and from the case outward the hardware is shared with the 1959 Ranchero: a ruggedized Dana 35 TTB in front, a Ford 9-inch behind a parallel four-link and panhard, Falken Wildpeak M/T 30x9.50R15 tires. The paint is Carbon Black over Birch Grey in diamond gloss, and the rear stays a working compartment, jump seat kept, retrimmed in charcoal vinyl. Its hero is a misty fir track, every lamp lit.",
+    "Hurricane Henny, plain, is the street car: the same Hurricane heart in rear-wheel drive, a triangulated four-link and a double A-arm front, both on bags. It sits slammed on 20-inch wheels in solid toxic oxblood, wearing hand-laid coachlines in toxic yellow and orange at an eighth of an inch, following the body lines, with one small zigzag jagging the flank line at the rear door. Inside is ivory leather with oxblood piping, a bench in front and an open lounge floor behind. Its hero is Las Vegas Boulevard at night, the Sphere over its roofline, a driver at the wheel."
+  ],
+  "gallery": [
+    {
+      "url": "Fantasies/henny-as-found.jpg",
+      "caption": "As found: the earlier listing's front three-quarter, face and chrome intact"
+    },
+    {
+      "url": "Fantasies/henny-as-found-rear.jpg",
+      "caption": "As found: rear three-quarter, the etched AMBULANCE glass in place"
+    }
+  ],
+  "subGalleries": {
+    "madmax": {
+      "title": "Mad Max Henny: A Study",
+      "heroImage": "Fantasies/henny-madmax-hero.png",
+      "images": [
+        "Fantasies/henny-madmax-studio.png",
+        "Fantasies/henny-madmax-hero.png",
+        "Fantasies/henny-madmax-profile.png"
+      ],
+      "description": "The patina direction, tested in imagery: the as-found finish kept under clear, a lift on all-terrain tires, the vintage roof housings converted to LED, the etched AMBULANCE glass retained. Ruled a study: the attraction was minimal, and the direction is closed. The profile was kept for this card from the first campaign."
+    },
+    "orc": {
+      "title": "Hurricane Henny ORC",
+      "heroImage": "Fantasies/henny-orc-hero.png",
+      "images": [
+        "Fantasies/henny-orc-studio.png",
+        "Fantasies/henny-orc-hero.png"
+      ],
+      "description": "Hurricane 3.0 HO with TorqAmp electric assist, 8HP75, divorced NP205, ruggedized Dana 35 TTB, parallel four-link Ford 9-inch, Falken Wildpeak M/T 30x9.50R15. Carbon Black over Birch Grey in diamond gloss; the rear stays a working compartment in charcoal vinyl."
+    },
+    "street": {
+      "title": "Hurricane Henny",
+      "heroImage": "Fantasies/henny-street-hero.png",
+      "images": [
+        "Fantasies/henny-street-studio.png",
+        "Fantasies/henny-street-hero.png"
+      ],
+      "description": "The Hurricane heart in rear-wheel drive: triangulated four-link, double A-arm front, bags, slammed on 20-inch wheels. Solid toxic oxblood, toxic yellow and orange coachlines with one zigzag, ivory leather with oxblood piping."
+    }
+  },
+  "featured": false
+},
+{
   "id": "petrol",
   "title": "Petrol",
   "subtitle": "A 1958 Edsel Pacer boulevard cruiser in petrol blue and teal, named for its color",
