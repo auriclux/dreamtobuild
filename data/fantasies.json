@@ -7,7 +7,75 @@
       "lastUpdated": "2026-10-22T14:00:00"
     }
   },
- {
+{
+  "id": "la-fee-verte",
+  "title": "La Fée Verte",
+  "subtitle": "The green fairy, fitted to a Triumph TR3A",
+  "category": "Fantasies",
+  "badgeText": "Pure Vision",
+  "badgeType": "badge-fantasy",
+  "summary": "A name that waited on the shelf for its car: a Triumph TR3A wearing le louche, the milky absinthe green that clouds where the light moves, satin nickel brightwork, a cool ivory cabin, and a 315-horsepower EcoBoost heart the rear tire is allowed to use in full only from third gear up. The fog is the paint. The menace is underneath it.",
+  "thumb": "Fantasies/la-fee-verte-hero-hayes.png",
+  "heroImage": "Fantasies/la-fee-verte-hero-hayes.png",
+  "thumbnail": "Fantasies/la-fee-verte-hero-hayes.png",
+  "detailUrl": "detail.html?type=fantasies&id=la-fee-verte",
+  "tags": [
+    "Triumph",
+    "TR3A",
+    "Absinthe",
+    "Restomod",
+    "EcoBoost",
+    "San Francisco"
+  ],
+  "specifications": {
+    "brakes": "Disc brakes all around, the largest that fit: 330mm-class front rotors under the 17-inch wheels, rear discs on the 8.8 independent rear",
+    "dateAdded": "2026-12-07T13:47:00",
+    "donor": "Triumph TR3A, 1957 to 1962: 58,236 built, most exported to the United States, every panel and part reproduced. The archetype is a black 1957 car listed in Fresno: wide-mouth face, hood scoop, red wire wheels, and a cabin trimmed in dice. No donor has been bought yet",
+    "engine": "Ford EcoBoost 2.3L crate engine, 2024 specification: 315 horsepower and 350 lb-ft of torque, with electronic torque control. The calibration caps torque near 155 lb-ft in first and 290 in second, the limits of the rear tire, and releases the full 350 from third gear up",
+    "finish": "Le louche, built the way a painter builds it: a pale absinthe-green base coat, a green-family interference ghost pearl in the midcoat, and gloss clear over it. Face-on, the crowns read milky pale green; at the flop angle the flanks deepen to emerald. The travel never leaves green: no blue, no purple, no glitter. The same pearls over a black base would flip wild, which is why the base stays pale",
+    "frontSuspension": "Double A-arm front suspension in the stock geometry family, air bags in place of coils, a steering rack conversion, and an anti-roll bar",
+    "interior": "Cool ivory, blue-leaning and never yellow: the cabin stays cold so the paint can be warm",
+    "performance": "Estimated on a planning weight of about 2,100 pounds: 0 to 60 in about 4.7 seconds, the quarter mile in about 13.0 seconds at 110 mph, a drag-limited top speed near 130, 60 to 0 in about 110 feet, and 50 to 70 in third gear in under 3 seconds",
+    "rearSuspension": "Ford 8.8 independent rear suspension, narrowed about fourteen inches to the TR3A's track, fabricated arms and shortened CV axles, an aluminum center section from the Mark VIII and Cobra cars, air bags with separate dampers, drawn as one system and aligned at cruise height",
+    "rollBar": "A single hoop in satin nickel, its top bar above seated head level and below the top of the windscreen frame, with a harness bar and no visible stays. The bracing is hidden: legs through the floor into a boxed underfloor crossmember, underfloor diagonals, a structural seat bulkhead, and concealed stays inside the rear body cavity",
+    "signature": "Deferred. The car was to carry one jewel, a lump of sugar rendered as a diamond, after the loaf-cut lump of the absinthe ritual. The form is unruled, and the grille wears nothing until it is",
+    "status": "Fantasy: fully specified, with the studio and three heroes of record in hand. Donor not yet acquired",
+    "structure": "Frame seam-welded with the rails boxed, an X crossmember under the seats, box-section sill trusses running the length of the car, a turret brace and a cowl brace: the stiffness a 300-horsepower open car needs, none of it visible",
+    "transmission": "Ford MT82 six-speed manual, the control pack's own pairing",
+    "wheels": "Custom forged 17-inch wheels in muted satin nickel, a curved turbine five-twin-spoke, the pairs sweeping from hub to rim like poured liquid, the two sides mirrored: 195/50R17 front on 17x6.5, 205/50R17 rear on 17x7, 200-treadwear rubber, no flares"
+  },
+  "narrative": [
+    "La Fée Verte began as a name on the shelf, one of the colored fae: the green fairy of the old Paris absinthe posters. The envelope was interviewed before any car was. The color is the whole thing: le louche, the opalescent haze that clouds a glass of absinthe as the water hits it. The shape could pour, long Nouveau curves, or flit, small and slight at the fairy's own scale. The hour is the green hour pulled a little earlier, for a little more light. The metal is nickel, not chrome, because chrome is easy. The cabin is ivory gone cool. And under the fog sits a serious car, a small fast-revving forced-induction engine and a chassis that handles, with all the proof hidden.",
+    "Putting a car to the name took a season. The archetype was a dark green Jaguar XK120 roadster, all pour, and out of reach. The French round that followed it, Renault Caravelle, Simca, Matra, Citroën, satisfied nothing. An American Bantam, a pre-war car at three-quarter scale, became a real contender. Then serendipity did the work: a black 1957 Triumph TR3 surfaced in a Fresno listing wearing a hood scoop, red wire wheels, and a cabin trimmed in dice, a cube motif the car had chosen for itself years before the fairy's signature was ever discussed. The TR3A behind it checked out as plentiful and affordable, 58,236 built, a median sale near $21,000, every panel reproduced. The fairy had her car.",
+    "The paint is a process before it is a color. Catalog chameleon paints are built for maximum travel, and their greens always leave green, flipping to gold or purple. Le louche is built the painter's way instead: a pale absinthe-green base coat, a midcoat of green-family interference pearl, and gloss clear over the top. Interference pearl is not flake, and nothing in the finish sparkles. Face-on, the fender crowns read milky and pale, the way the drink clouds in the glass. Along the flanks, where the surface turns away from the light, the same coat deepens to emerald. The flop travels entirely inside green, and the base stays pale precisely so that it can: over a black base, the same pearls would flip. What starlight the car allows itself is rationed to two points, the rim of the nearer headlamp and the tip of the front bumper, because a star is a light event, not a surface.",
+    "Underneath, the temperament clause is kept. The EcoBoost crate engine makes 315 horsepower, and its calibration is tailored to the rubber: torque is capped in first and second to what a 205-section rear tire can hold, and the full 350 lb-ft arrives in third gear, where the car can use it. An MT82 six-speed manual, a narrowed Ford 8.8 independent rear on air bags with separate dampers, 330mm-class front discs, and turbine-spoke forged 17s in satin nickel complete the running gear. The structure is fabricated throughout, boxed frame, sill trusses, and a single roll hoop whose considerable bracing is hidden inside the car, because the fairy does not wear a cage. The estimates: 0 to 60 in about 4.7 seconds, and 50 to 70 in third in under three.",
+    "Her city is San Francisco, the envelope's own anchor: not French, and carrying the same atmosphere anyway. Absinthe's green hour here belonged to the French Quarter's restaurant tables before the federal ban of 1912, and her return was Bay-made, St. George's Absinthe Verte out of Alameda in 2007, the first American absinthe in ninety-five years, poured early at the Hayes Valley brasserie that carries her name. So the heroes put her in her city at dawn, in fog, the louche at civic scale: the switchbacks of Lombard Street, the lagoon at the Palace of Fine Arts, and, as the face of this card, a Hayes Valley corner with the brasserie windows lit, the fairy driving through her own weather."
+  ],
+  "gallery": [
+    {
+      "caption": "As found: the 1957 Fresno car, black paint, hood scoop, red wire wheels, and a cabin trimmed in dice",
+      "url": "Fantasies/la-fee-verte-as-found.jpg"
+    },
+    {
+      "caption": "The studio: le louche over the TR3A, turbine wheels in satin nickel, the hoop-only roll bar, parked at full tuck",
+      "url": "Fantasies/la-fee-verte-studio.png"
+    },
+    {
+      "caption": "Hero, Lombard Street: mid-switchback at dawn, lamps lit, the bay dissolving in fog",
+      "url": "Fantasies/la-fee-verte-hero-lombard.png"
+    },
+    {
+      "caption": "Hero, Palace of Fine Arts: the rotunda in fog across the lagoon, the car doubled in the wet apron",
+      "url": "Fantasies/la-fee-verte-hero-palace.png"
+    },
+    {
+      "caption": "Hero, Hayes Valley: the face of the card. A brasserie corner at dawn, driver at the wheel, her own weather",
+      "url": "Fantasies/la-fee-verte-hero-hayes.png"
+    }
+  ],
+  "featured": false
+},
+  {
   "id": "henny",
   "title": "Hurricane Henny",
   "subtitle": "One 1947 Packard ambulance, three futures",
