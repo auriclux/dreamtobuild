@@ -7,6 +7,53 @@
       "lastUpdated": "2026-10-22T14:00:00"
     }
   },
+  {
+  "id": "falco",
+  "title": "Falco",
+  "subtitle": "The big bird, given the Galaxie fastback Ford never built",
+  "category": "Fantasies",
+  "badgeText": "Pure Vision",
+  "badgeType": "badge-fantasy",
+  "summary": "In 1963 Ford Styling sent a new Thunderbird convertible to Dearborn Steel Tubing and got back the Italien: a fiberglass fastback roof, a Ferrari eggcrate grille, and Candy Apple Red. Falco asks what that gesture looks like on the big bird, the 1960 Square Bird, with the roof solved in steel instead of one-off fiberglass: a 1965-66 Galaxie fastback greenhouse grafted onto the Thunderbird lower body, candy brandywine over silver, and a road-car heart underneath. Named for the falcon of Emilia-Romagna, Italy's Motor Valley.",
+  "thumb": "Fantasies/falco-bixby.png",
+  "heroImage": "Fantasies/falco-bixby.png",
+  "thumbnail": "Fantasies/falco-bixby.png",
+  "detailUrl": "detail.html?type=fantasies&id=falco",
+  "tags": [
+    "Ford",
+    "Thunderbird",
+    "Galaxie",
+    "Fastback",
+    "Italien",
+    "Brandywine",
+    "Big Sur"
+  ],
+  "specifications": {
+    "dateAdded": "2026-12-11T13:26:00",
+    "donor": "1960 Ford Thunderbird lower body and chassis, the Square Bird; 1965-66 Ford Galaxie fastback hardtop as greenhouse donor, full-size Ford width and plentiful, the roof being the part nobody wants",
+    "engine": "Godzilla power, per the standing road-car recipe",
+    "transmission": "ZF 8HP75 eight-speed automatic",
+    "rearSuspension": "Triangulated four-link rear, air bags",
+    "frontSuspension": "Air bags, lowered until the rocker panels sit just off the ground at show height, raised to drive",
+    "brakes": "Disc brakes all around, the largest that fit",
+    "wheels": "20-inch Ferrari-style thin five-spoke alloy wheels, low-profile tires tucked into the arches",
+    "finish": "Candy brandywine over a silver metallic base: deep translucent wine-red that glows bright where the light catches it and falls to dark burgundy in shadow. Silver, not gold; gold would pull it back toward oxblood",
+    "interior": "Warm ivory leather with brandywine piping and dark carpet: the cabin lit like a vitrine against the deep paint, crema in the Italian manner",
+    "grille": "Ferrari-style eggcrate grille, fine rectangular chrome gridwork, as on the 1963 Italien show car"
+  },
+  "narrative": "The Italien was a factory custom, never a concept: Ford Styling drew it, Dearborn Steel Tubing built it from a 1962 Thunderbird convertible, and the Custom Car Caravan showed it. One car, nearly crushed, saved. The recipe is what matters: a production lower body, the profile solved entirely in the greenhouse.\n\nFalco runs the recipe on the big bird. The 1960 Thunderbird is longer, lower, and more formal than the car DST started with, and its level beltline takes a fastback slope the way a plinth takes a statue. The greenhouse comes from a 1965-66 Galaxie fastback, full-size Ford steel, plentiful and economical, narrowed at the sails to fair into the Thunderbird quarters. The eggcrate grille carries the Italian brief. The paint is candy brandywine over silver, the bright oxblood: lit from inside where the sun hits it, burgundy where it does not.\n\nUnderneath, the standing road-car recipe: Godzilla power, a ZF 8HP75 eight-speed automatic, air bags, a triangulated four-link rear, and the largest disc brakes that fit. Inside, warm ivory leather with brandywine piping. The hero is Bixby Creek Bridge at Big Sur, the fastback slope rhyming with the arch below the deck. The name is the falcon of Emilia-Romagna, Motor Valley, where Ferrari, Maserati, Lamborghini, and Pagani all live within an hour of each other. Pellegrino was set aside: it brings the water to mind.",
+  "gallery": [
+    {
+      "caption": "Hero: crossing Bixby Creek Bridge, Big Sur, driver at the wheel",
+      "url": "Fantasies/falco-bixby.png"
+    },
+    {
+      "caption": "Studio: the graft, the eggcrate, the brandywine over silver",
+      "url": "Fantasies/falco-studio.png"
+    }
+  ],
+  "featured": false
+},
 {
   "id": "la-fee-verte",
   "title": "La Fée Verte",
