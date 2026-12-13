@@ -2106,6 +2106,58 @@
     }
   ],
   "featured": false
-}
+},
+  {
+    "id": "arden",
+    "title": "Arden",
+    "subtitle": "A 1965 Riviera in meet-in-the-middle green, named for the forest where exiles become content",
+    "category": "Fantasies",
+    "badgeText": "Pure Vision",
+    "badgeType": "badge-fantasy",
+    "summary": "The 1965 Riviera is the definitive one, clamshell headlights and Bill Mitchell's purest statement, and its styling needs no help. Standing out is therefore the livery's job. Arden wears meet-in-the-middle green: a pale celadon roof and a deep bottle emerald body, two color travels that agree on one vivid mid-emerald where the light strikes her shoulder. Underneath she is a city car, peppy but not the disguised racecar of the usual fantasy, her nailhead kept and modernized rather than replaced.",
+    "thumb": "Fantasies/arden-boulevard.png",
+    "heroImage": "Fantasies/arden-boulevard.png",
+    "thumbnail": "Fantasies/arden-boulevard.png",
+    "detailUrl": "detail.html?type=fantasies&id=arden",
+    "tags": [
+      "Buick",
+      "Riviera",
+      "1965",
+      "Nailhead",
+      "City Car",
+      "Green",
+      "Arden"
+    ],
+    "specifications": {
+      "brakes": "Disc brakes all around, the largest that fit, per the standing rule",
+      "dateAdded": "2026-12-12T22:28:00",
+      "donor": "1965 Buick Riviera, shell-grade with motor and pink slip, Apple Valley; the definitive year, clamshell headlights, Mitchell's purest statement",
+      "engine": "Buick nailhead V8, kept and modernized: electronic fuel injection, crank-trigger managed spark, wideband closed-loop fueling. Stock output is the specification, its torque arriving down low where a city car lives",
+      "finish": "Meet-in-the-middle green: a two-tone color-shift finish, pale celadon roof and deep bottle emerald body traveling to one vivid mid-emerald where the light strikes the shoulder. Fine metallic pearl, high-gloss clear, the break following the roofline",
+      "frontSuspension": "Air bags, lowered to a tuck at rest, raised for driveways and speed bumps",
+      "glass": "Pale green tint in the manner of Buick's period Soft-Ray glass, kept light on the front sides",
+      "interior": "The 1965 cabin preserved in design and modernized in comfort, upholstered in Celadon Ivory, an ivory that leans green and rhymes with the roof without matching it",
+      "purpose": "A city car, peppy but not the disguised racecar of the usual fantasy",
+      "rearSuspension": "Air bags, stock geometry kept, ride height adjustable",
+      "transmission": "4L80E four-speed electronic overdrive automatic, shift manners tuned to the peppy brief",
+      "trim": "Bright chrome throughout, bumpers tucked close to the body",
+      "wheels": "Polished billet 18-inch wheels, moderate-profile tires with sidewall kept for city streets, tucked behind the arch lips"
+    },
+    "narrative": "Every custom 1965 Riviera answers the same question, because Mitchell left so little to fix. Survey the crowd and the answers converge: red, black, blue, a night palette, the car lowered on big billets and left otherwise alone. The styling certifies itself, and the color becomes camouflage. Arden takes the empty sector instead. Green is where neither the crowd nor this fleet had gone, and the chartreuse end of it proved unpaintable by render and unwise in flat solid. What survived the exploration was a relationship rather than a color.\n\nMeet-in-the-middle green is a two-tone color shift that stays inside one family. The roof is pale celadon, the body deep bottle emerald, and the two travels are tuned to agree at a single vivid mid-emerald. Face-on, where the light strikes the shoulder line and the crowns of the fenders, roof and body meet and the flank glows. At grazing angles they part, the roof lightening toward celadon, the body deepening toward bottle. In a still image the meeting reads as an emerald band along her side. The cabin answers in Celadon Ivory, an ivory pushed just past warm into green, rhyming with the roof at a respectful distance.\n\nThe brief underneath is deliberately tempered. Arden is a city car, peppy but not the disguised racecar of the usual fantasy. The nailhead stays, modernized with fuel injection and managed spark, because its stock torque is already the specification and its manners were the only thing wanting. A 4L80E gives her overdrive and tuned shift manners. Bags give the parked tuck and driveway clearance on demand. The wheels are polished billet 18s, a size down from the crowd's uniform, keeping sidewall for potholes and curbs. Chrome stays bright, bumpers tuck close, and the glass carries the pale green tint Buick itself sold as Soft-Ray.\n\nThe name came by way of green's older tradition. The sad green figures, the Green Knight, Mélusine, were considered and set aside. Green's home territory is contentment: Marvell's green thought in a green shade, the merry men in Lincoln green, and Shakespeare's Forest of Arden, where unhappy courtiers go to become content under the greenwood tree. The hero puts her there in city form, late morning on a tree-lined boulevard of stately homes, dappled light moving across the emerald band. An exile from the night palette, content in the green.",
+    "gallery": [
+      {
+        "caption": "Hero: late morning on a tree-lined boulevard, stately homes, dappled light, driver at the wheel",
+        "url": "Fantasies/arden-boulevard.png"
+      },
+      {
+        "caption": "Studio: meet-in-the-middle green, pale celadon roof and deep bottle body meeting at the shoulder",
+        "url": "Fantasies/arden-studio.png"
+      },
+      {
+        "caption": "As found: the Apple Valley car, shell-grade, motor present, pink slip on hand",
+        "url": "Fantasies/arden-as-found.jpg"
+      }
+    ],
+    "featured": false
+  }
 ]
-
