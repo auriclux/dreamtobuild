@@ -19,7 +19,14 @@
     "heroImage": "Dreams/buick-supercar.jpg",
     "thumbnail": "Dreams/buick-supercar.jpg",
     "detailUrl": "detail.html?type=dreams&id=twin-turbo-fireball-320",
-    "tags": ["Buick", "Coupe", "Straight-8", "Twin-Turbo", "E85", "Packaging"],
+    "tags": [
+      "Buick",
+      "Coupe",
+      "Straight-8",
+      "Twin-Turbo",
+      "E85",
+      "Packaging"
+    ],
     "specifications": {
       "year": "1939",
       "make": "Buick",
@@ -43,136 +50,186 @@
   {
     "id": "project-voodoo-chile",
     "title": "Project VôôDôô Chīle",
-    "subtitle": "1948 Studebaker Champion 4-Door Deluxe Grand Touring Restomod",
+    "subtitle": "1949 Studebaker Champion 4-Door Deluxe Grand Touring Restomod",
     "category": "Dreams",
     "badgeText": "Design & Blueprints",
     "badgeType": "badge-dream",
-    "summary": "A 1948 Studebaker Champion 4-door Deluxe Grand Touring restomod concept featuring Papa Legba veve pinstriping, pure silver rounds embedded in the dash, and custom grand touring architecture.",
-    "thumb": "Dreams/VooDoo Chile shopping.jpg",
-    "heroImage": "Dreams/VooDoo Chile shopping.jpg",
-    "thumbnail": "Dreams/VooDoo Chile shopping.jpg",
+    "summary": "A 1949 Studebaker Champion 4-door Deluxe reimagined as a touring car with guts: twin-turbo Ford Voodoo power, ghosted Papa Legba veve and key pinstriping in blackened red over high-gloss anthracite, smooth doors, Sleet bench interior with thin red piping, and coins set into the dash. Papa Legba, keeper of crossroads, gates, and roads, influenced the color choice: his New Orleans red and black, the red sunk into the black and appearing only where light moves.",
+    "thumb": "Dreams/VooDoo Chile pinstripe hero.png",
+    "heroImage": "Dreams/VooDoo Chile pinstripe hero.png",
+    "thumbnail": "Dreams/VooDoo Chile pinstripe hero.png",
     "detailUrl": "detail.html?type=dreams&id=project-voodoo-chile",
-    "tags": ["Studebaker", "Champion", "1948", "Grand Touring", "VôôDôô Chīle", "Restomod", "Storage Build"],
+    "tags": [
+      "Studebaker",
+      "Champion",
+      "1949",
+      "Grand Touring",
+      "VôôDôô Chīle",
+      "Restomod",
+      "Papa Legba",
+      "Storage Build"
+    ],
     "specifications": {
-      "year": "1948",
+      "brakes": "Largest disc brakes that fit, by standing rule",
+      "chassis": "Custom full-perimeter frame, shapes formed with a conventional hydraulic bender, hidden integrated 8-point DOM steel roll cage",
+      "dateAdded": "2026-12-14T15:33:00",
+      "detailing": "Ghosted Papa Legba veve pinstriping on the nose, triple hairline coachline breaking around ghosted Legba keys at the four door-handle places, blackened red over anthracite; coins set into the dash",
+      "doors": "Smooth doors, handles and locks shaved; rear suicide doors accounted from outside by the ghosted keys at their handle places",
+      "driveshaft": "3.5-inch carbon fiber driveshaft",
+      "engine": "Ford 5.2L FPC Voodoo V8, twin-turbocharged; the Voodoo engine was always the plan",
+      "finish": "High-gloss Anthracite ceramic paint treatment, Papa Legba red ghosted into his black",
+      "frontSuspension": "Double A-arm independent front suspension, air bags; aired out, the rocker levels with the rim",
+      "interior": "Bench seats in Sleet, anthracite lightened 47 percent, thin red piping; coins in the dash",
       "make": "Studebaker",
       "model": "Champion 4-Door Deluxe",
-      "purpose": "Grand Touring Comfort & Custom Restomod",
-      "detailing": "Papa Legba veve pinstriping & embedded pure silver dash rounds",
+      "purpose": "Grand Touring: a touring car with guts, shopping Old Bond Street, Mayfair, London",
+      "rearSuspension": "Custom Ford 9-inch independent rear suspension conversion with 31-spline Pro-Level axles, air bags",
       "status": "Design Study / Languishing in Storage",
-      "dateAdded": "2026-10-19T15:45:00"
+      "steering": "Rack-and-pinion, fast ratio",
+      "tires": "265/40R20, stock 28.3-inch diameter, about 4.2 inches of sidewall",
+      "transmission": "Built 10R80 10-speed automatic",
+      "wheels": "Polished five-spoke 20-inch wheels",
+      "year": "1949"
     },
-    "narrative": [
-      "Project VôôDôô Chīle takes the distinctive post-war silhouette of a 1948 Studebaker Champion 4-door Deluxe and reimagines it as a long-legged Grand Touring cruiser.",
-      "The aesthetic blends subtle occult-inspired custom detailing—including Papa Legba veve pinstriping and pure silver rounds embedded directly into the dash—with clean restomod proportions.",
-      "While the real Studebaker currently languishes in storage waiting for clear shop bandwidth, the design and treatment studies are fully mapped out for when fabrication finally kicks off."
-    ],
+    "narrative": "Project VôôDôô Chīle takes a 1949 Studebaker Champion 4-door Deluxe and reimagines it as a long-legged grand touring car with guts. The name was always in the engine bay: Ford's 5.2-liter flat-plane-crank Voodoo V8, twin-turbocharged, driving through a built 10R80 automatic, a carbon fiber driveshaft, and a custom Ford 9-inch independent rear suspension. Underneath is a custom full-perimeter frame, its shapes formed on a hydraulic bender, with a hidden integrated 8-point DOM cage, double A-arm front suspension, fast-ratio rack-and-pinion steering, and air bags that drop the rocker level with the rim when aired out.\n\nPapa Legba influenced the color choice. Keeper of crossroads, gates, doorways, and roads, greeted first because nothing passes until he opens the gate, his New Orleans colors are red and black. The car wears his black as high-gloss anthracite, and his red ghosted into it: a veve redesigned for pinstriping on the nose, staff, crossroads crossbar, key bow, cane scrolls, three coins, and three stars; a triple hairline coachline down the body, breaking around ghosted Legba keys where the door handles were. The doors are smooth, handles and locks shaved, and the keys keep the rear suicide doors accounted from outside. The pinstriping appears only where light moves across the paint.\n\nInside, bench seats in Sleet, the anthracite lightened to silver-grey, with thin red piping, and coins set into the dash. The real Studebaker languishes in storage waiting for clear shop bandwidth. The design, meanwhile, is fully mapped: shopping Old Bond Street in Mayfair, anthracite and ghost-red, a touring car with guts and a guardian at every threshold.",
     "gallery": [
-      "Dreams/VooDoo Chile shopping.jpg",
-      "Dreams/Updated treatment.jpg",
-      "Dreams/Stude 800w.jpg"
+      {
+        "caption": "VôôDôô Chīle pinstripe hero: ghosted Legba veve on the nose, triple coachline, keys at the shaved doors, Old Bond Street",
+        "url": "Dreams/VooDoo Chile pinstripe hero.png"
+      },
+      {
+        "caption": "The clean car, no pinstriping, shopping Old Bond Street, Mayfair, London",
+        "url": "Dreams/VooDoo Chile Bond Street.png"
+      },
+      {
+        "caption": "Papa Legba veve redesigned for pinstriping: staff, crossroads, key bow, cane scrolls, three coins, three stars",
+        "url": "Dreams/Legba veve pinstripe.png"
+      },
+      {
+        "caption": "The Legba key: three coin circles for a bow, three teeth at the bit",
+        "url": "Dreams/Legba key.png"
+      },
+      {
+        "caption": "The original poster hero, specification as first written",
+        "url": "Dreams/VooDoo Chile shopping.jpg"
+      },
+      {
+        "caption": "Updated treatment: deep blackened purple, Legba red showing through the black",
+        "url": "Dreams/Updated treatment.jpg"
+      },
+      {
+        "caption": "Studebaker study",
+        "url": "Dreams/Stude 800w.jpg"
+      }
     ],
     "featured": true
   },
   {
-  "id": "59-catalina-safari",
-  "title": "Trips",
-  "subtitle": "1959 Pontiac Catalina Safari, Custom Cruiser",
-  "category": "Dreams",
-  "badgeText": "Design & Blueprints",
-  "badgeType": "badge-dream",
-  "summary": "A 1959 Pontiac Catalina Safari wagon built as a custom cruiser: a 461-cubic-inch Pontiac stroker purring out 500 hp under an updated Tri-Power, a ZF 8-speed behind it, meant for that road trip and not to be stopped by the Rockies.",
-  "thumb": "Dreams/59 Catalina Safari.jpg",
-  "heroImage": "Dreams/59 Catalina Safari.jpg",
-  "thumbnail": "Dreams/59 Catalina Safari.jpg",
-  "detailUrl": "detail.html?type=dreams&id=59-catalina-safari",
-  "tags": [
-    "Pontiac",
-    "Catalina",
-    "Safari Wagon",
-    "1959",
-    "Tri-Power",
-    "FiTech EFI",
-    "Pontiac Stroker",
-    "ZF 8HP",
-    "Custom Cruiser",
-    "Long Haul"
-  ],
-  "specifications": {
-    "platform": "1959 Pontiac Catalina Safari Wagon",
-    "engine": "Pontiac 389 block, 4.25-in stroker, 461 cu in",
-    "output": "~500 hp / ~575 lb-ft, built to purr: aluminum D-port heads, mild hydraulic roller cam, pump gas",
-    "induction": "Updated Tri-Power: FiTech 3x2 throttle-body EFI controlling the go juice",
-    "transmission": "ZF 8HP90 8-speed automatic (Dodge), BOP adapter kit, standalone controller",
-    "rearAxle": "Ford 9-inch",
-    "suspension": "Air suspension, double A-arm front, triangulated 4-link rear",
-    "brakes": "Big brakes behind big wheels: not a racer, but a surprise in a corner",
-    "weight": "~5,000 lbs all-in",
-    "finish": "Bronze metallic, gold wheels, tan interior",
-    "interior": "Full creature comforts: entertainment, climate control, heated/cooled seats; rear-facing third row, folds flat for luggage; no cupholders",
-    "structure": "No visible cage; hidden stiffening",
-    "purpose": "Custom cruiser for road trips and not intimidated by the Sepulveda Pass or the Rockies.",
-    "status": "Dream: car in hand, waiting its turn to enter the Projects pipeline",
-    "dateAdded": "2026-10-19T17:00:00"
-  },
-"narrative": [
-  "Trips is three of a kind, and this wagon is counted in threes. In Three Card Brag, a prial of three is trips and a prial of treys is the winning hand; on the road, trips are the journeys this wagon exists to take. The emblem is a small fan of three treys, spades, clubs and hearts, and each card takes a count. The spade leads for the Tri-Power and its three throttle bodies: the power, at the front of the car and the front of the fan. The club stands in for the three rows of seats: club seating is the old railroad term for lounge seating in a car built to carry a crowd in comfort. The heart closes the fan with the people in the seats, community and good will, the cargo that matters. A spade and a heart are near inversions, one shape flipped and its color swapped, and the fan runs from power at the start to people at the end. The three card fan logo belongs on the car; the wordmark in the Alfa Slab One font is the lettering reserved for text about the car.",
-  "The mission calibrates everything: a custom cruiser, not a drag car and not a show car, built to take steep grades in an easy lope while weighing in at around 5,000 pounds. The engine is the Pontiac block of the Tri-Power GTOs, a 389 stroked to 461 cubic inches, and the target is 500 horsepower that purrs. Displacement and head flow do the work so the cam stays mild, idling smooth and pulling from just off idle. The updated Tri-Power is FiTech throttle-body EFI on the three-deuce intake for fuel management. Behind it sits a ZF 8HP90 eight-speed automatic on a catalog BOP adapter kit, chosen because more gears mean a smoother ride and a cruise rpm that barely wakes the engine. The chassis stiffening is hidden; there is no visible cage.",
-  "The car in the yard becomes the car in the render: bronze metallic over a tan interior, gold wheels, a full refinish. Trips is not a patina car. The cabin is full creature comfort: entertainment, climate control, heated and cooled seats on the spec sheet, three rows with the third row facing rearward, folding flat when the trip needs luggage instead of people. One cupholder rule stands: there are none. Big wheels carry big brakes, and the suspension brief lets the wagon surprise someone in a corner without ever pretending to be a racer.",
-  "For now the Safari waits its turn in the yard. The constraint is bandwidth, not intent: when a slot opens in the Projects pipeline, Trips promotes from Dream to Project and the build begins."
-]
-,
-  "gallery": [
-    {
-      "url": "Dreams/59 Catalina Safari.jpg",
-      "caption": "Trips as envisioned, set against the Phipps Conservatory at dusk."
+    "id": "59-catalina-safari",
+    "title": "Trips",
+    "subtitle": "1959 Pontiac Catalina Safari, Custom Cruiser",
+    "category": "Dreams",
+    "badgeText": "Design & Blueprints",
+    "badgeType": "badge-dream",
+    "summary": "A 1959 Pontiac Catalina Safari wagon built as a custom cruiser: a 461-cubic-inch Pontiac stroker purring out 500 hp under an updated Tri-Power, a ZF 8-speed behind it, meant for that road trip and not to be stopped by the Rockies.",
+    "thumb": "Dreams/59 Catalina Safari.jpg",
+    "heroImage": "Dreams/59 Catalina Safari.jpg",
+    "thumbnail": "Dreams/59 Catalina Safari.jpg",
+    "detailUrl": "detail.html?type=dreams&id=59-catalina-safari",
+    "tags": [
+      "Pontiac",
+      "Catalina",
+      "Safari Wagon",
+      "1959",
+      "Tri-Power",
+      "FiTech EFI",
+      "Pontiac Stroker",
+      "ZF 8HP",
+      "Custom Cruiser",
+      "Long Haul"
+    ],
+    "specifications": {
+      "platform": "1959 Pontiac Catalina Safari Wagon",
+      "engine": "Pontiac 389 block, 4.25-in stroker, 461 cu in",
+      "output": "~500 hp / ~575 lb-ft, built to purr: aluminum D-port heads, mild hydraulic roller cam, pump gas",
+      "induction": "Updated Tri-Power: FiTech 3x2 throttle-body EFI controlling the go juice",
+      "transmission": "ZF 8HP90 8-speed automatic (Dodge), BOP adapter kit, standalone controller",
+      "rearAxle": "Ford 9-inch",
+      "suspension": "Air suspension, double A-arm front, triangulated 4-link rear",
+      "brakes": "Big brakes behind big wheels: not a racer, but a surprise in a corner",
+      "weight": "~5,000 lbs all-in",
+      "finish": "Bronze metallic, gold wheels, tan interior",
+      "interior": "Full creature comforts: entertainment, climate control, heated/cooled seats; rear-facing third row, folds flat for luggage; no cupholders",
+      "structure": "No visible cage; hidden stiffening",
+      "purpose": "Custom cruiser for road trips and not intimidated by the Sepulveda Pass or the Rockies.",
+      "status": "Dream: car in hand, waiting its turn to enter the Projects pipeline",
+      "dateAdded": "2026-10-19T17:00:00"
     },
-    {
-      "url": "Dreams/59 Catalina Safari in yard.jpg",
-      "caption": "The 1959 Safari waiting its turn in the yard."
-    }
-  ],
-  "featured": true
+    "narrative": [
+      "Trips is three of a kind, and this wagon is counted in threes. In Three Card Brag, a prial of three is trips and a prial of treys is the winning hand; on the road, trips are the journeys this wagon exists to take. The emblem is a small fan of three treys, spades, clubs and hearts, and each card takes a count. The spade leads for the Tri-Power and its three throttle bodies: the power, at the front of the car and the front of the fan. The club stands in for the three rows of seats: club seating is the old railroad term for lounge seating in a car built to carry a crowd in comfort. The heart closes the fan with the people in the seats, community and good will, the cargo that matters. A spade and a heart are near inversions, one shape flipped and its color swapped, and the fan runs from power at the start to people at the end. The three card fan logo belongs on the car; the wordmark in the Alfa Slab One font is the lettering reserved for text about the car.",
+      "The mission calibrates everything: a custom cruiser, not a drag car and not a show car, built to take steep grades in an easy lope while weighing in at around 5,000 pounds. The engine is the Pontiac block of the Tri-Power GTOs, a 389 stroked to 461 cubic inches, and the target is 500 horsepower that purrs. Displacement and head flow do the work so the cam stays mild, idling smooth and pulling from just off idle. The updated Tri-Power is FiTech throttle-body EFI on the three-deuce intake for fuel management. Behind it sits a ZF 8HP90 eight-speed automatic on a catalog BOP adapter kit, chosen because more gears mean a smoother ride and a cruise rpm that barely wakes the engine. The chassis stiffening is hidden; there is no visible cage.",
+      "The car in the yard becomes the car in the render: bronze metallic over a tan interior, gold wheels, a full refinish. Trips is not a patina car. The cabin is full creature comfort: entertainment, climate control, heated and cooled seats on the spec sheet, three rows with the third row facing rearward, folding flat when the trip needs luggage instead of people. One cupholder rule stands: there are none. Big wheels carry big brakes, and the suspension brief lets the wagon surprise someone in a corner without ever pretending to be a racer.",
+      "For now the Safari waits its turn in the yard. The constraint is bandwidth, not intent: when a slot opens in the Projects pipeline, Trips promotes from Dream to Project and the build begins."
+    ],
+    "gallery": [
+      {
+        "url": "Dreams/59 Catalina Safari.jpg",
+        "caption": "Trips as envisioned, set against the Phipps Conservatory at dusk."
+      },
+      {
+        "url": "Dreams/59 Catalina Safari in yard.jpg",
+        "caption": "The 1959 Safari waiting its turn in the yard."
+      }
+    ],
+    "featured": true
   },
   {
-  "id": "surrey-concept",
-  "title": "The Surrey",
-  "subtitle": "Open-Air Surrey on a 1950s Chevy 1-Ton Frame",
-  "category": "Dreams",
-  "badgeText": "Design Concept",
-  "badgeType": "badge-dream",
-  "thumb": "Dreams/surrey-hero-40s.jpg",
-  "heroImage": "Dreams/surrey-hero-40s.jpg",
-  "thumbnail": "Dreams/surrey-hero-40s.jpg",
-  "detailUrl": "detail.html?type=dreams&id=surrey-concept",
-  "summary": "A Hawaii-style open surrey built on a borrowed-then-gifted Chevy 1-ton frame: a hunted '40s/'50s nose, rows of weatherproof benches under a fringed top, and a rear-facing last row - built to carry the neighborhood around the beach at leisure.",
-  "tags": ["Surrey", "Chevrolet", "1-Ton", "Open-Air", "Beach", "Fringe Top", "Donor Front Sheetmetal Wanted"],
-  "specifications": {
-    "chassis": "Chevrolet 1-ton pickup ladder frame (1950s, 3800 class), Dana 60 rear axle - in hand",
-    "wheelbase": "~137 in (1-ton long-bed class, est.)",
-    "front": "Donor wanted: 1940s/50s car or truck front Sheetmetal - windshield frame, firewall, door posts, front clip (free is best, cheap is neccessary; unsalvageable from the A-pillars back preferred)",
-    "rearBody": "Open platform, reproduction rear fenders if I can't find a free set to use.",
-    "seating": "Driver's row + 3-4 weatherproof benches + rear-facing final row",
-    "top": "Full-length surrey canopy with fringe",
-    "engine": "TBD - small diesel brief: torque first, quiet, no clatter",
-    "performance": "~35 mph cruising, 50 mph max briefly; sand and waterline capable",
-    "status": "Frame in hand / donor front section hunted"
-  },
-  "narrative": [
-    "The Surrey is an open-air people-carrier in the Hawaii mold: a steel floor for the drivers row, a wood platform for the passengers, a fringed surrey top, and rows of seats, built on the simplest platform in the fleet - a 1950s Chevrolet 1-ton ladder frame. Ahead of the platform, a donor front section supplies the windshield frame, firewall, door posts, and front clip; everything behind that is open air, weatherproof benches, and a final row facing backward so kids of all ages can dangle their feet off the back.",
-    "The frame was never supposed to stay. It was borrowed so Project Not for Higher could sit on a rolling chassis for its tare-weight run: the frame arrived without wheels, a set of tires and wheels turned up at a great price. When the frame return was offered, the lender said keep it. A big ladder frame with a Dana 60 rear and good rubber is not something I can let go - and a platform this simple can carry anything, which is the whole Surrey philosophy.",
-    "Power is undecided, and the brief is a personality, not a part number: torque is the keyword, something neat and small, which to me says diesel, but who knows what I'll find. Thirty-five miles an hour might be the common 'fast' speed, slower cruising would be more common.  And fifty could be a brief maximum with passengers aboard if there were a need to get somewhere. The capability that actually matters is at the end of the road - off the pavement, onto the sand, and down to the water.",
-    "The Surrey is a social vehicle. There's an unofficial charitable crew that meets at a house down the street from me whose premise is beer, barbecue, and silly games: This is the composition I imagine for my intended passengers, and, hey, maybe the Elks at the pier and whoever else can use a slow ride.  I emphasize here that this is not business venture, just a neat personal vehicle."
-  ],
-  "gallery": [
-  {
-    "url": "Dreams/surrey-hero-40s.jpg",
-    "caption": "The Surrey as envisioned, fringed top and all."
-  },
-  {
-    "url": "Dreams/20250914 Surrey Frame.jpg",
-    "caption": "Here we are loading up the borrowed frame wearing the cheap shoes."
+    "id": "surrey-concept",
+    "title": "The Surrey",
+    "subtitle": "Open-Air Surrey on a 1950s Chevy 1-Ton Frame",
+    "category": "Dreams",
+    "badgeText": "Design Concept",
+    "badgeType": "badge-dream",
+    "thumb": "Dreams/surrey-hero-40s.jpg",
+    "heroImage": "Dreams/surrey-hero-40s.jpg",
+    "thumbnail": "Dreams/surrey-hero-40s.jpg",
+    "detailUrl": "detail.html?type=dreams&id=surrey-concept",
+    "summary": "A Hawaii-style open surrey built on a borrowed-then-gifted Chevy 1-ton frame: a hunted '40s/'50s nose, rows of weatherproof benches under a fringed top, and a rear-facing last row - built to carry the neighborhood around the beach at leisure.",
+    "tags": [
+      "Surrey",
+      "Chevrolet",
+      "1-Ton",
+      "Open-Air",
+      "Beach",
+      "Fringe Top",
+      "Donor Front Sheetmetal Wanted"
+    ],
+    "specifications": {
+      "chassis": "Chevrolet 1-ton pickup ladder frame (1950s, 3800 class), Dana 60 rear axle - in hand",
+      "wheelbase": "~137 in (1-ton long-bed class, est.)",
+      "front": "Donor wanted: 1940s/50s car or truck front Sheetmetal - windshield frame, firewall, door posts, front clip (free is best, cheap is neccessary; unsalvageable from the A-pillars back preferred)",
+      "rearBody": "Open platform, reproduction rear fenders if I can't find a free set to use.",
+      "seating": "Driver's row + 3-4 weatherproof benches + rear-facing final row",
+      "top": "Full-length surrey canopy with fringe",
+      "engine": "TBD - small diesel brief: torque first, quiet, no clatter",
+      "performance": "~35 mph cruising, 50 mph max briefly; sand and waterline capable",
+      "status": "Frame in hand / donor front section hunted"
+    },
+    "narrative": [
+      "The Surrey is an open-air people-carrier in the Hawaii mold: a steel floor for the drivers row, a wood platform for the passengers, a fringed surrey top, and rows of seats, built on the simplest platform in the fleet - a 1950s Chevrolet 1-ton ladder frame. Ahead of the platform, a donor front section supplies the windshield frame, firewall, door posts, and front clip; everything behind that is open air, weatherproof benches, and a final row facing backward so kids of all ages can dangle their feet off the back.",
+      "The frame was never supposed to stay. It was borrowed so Project Not for Higher could sit on a rolling chassis for its tare-weight run: the frame arrived without wheels, a set of tires and wheels turned up at a great price. When the frame return was offered, the lender said keep it. A big ladder frame with a Dana 60 rear and good rubber is not something I can let go - and a platform this simple can carry anything, which is the whole Surrey philosophy.",
+      "Power is undecided, and the brief is a personality, not a part number: torque is the keyword, something neat and small, which to me says diesel, but who knows what I'll find. Thirty-five miles an hour might be the common 'fast' speed, slower cruising would be more common.  And fifty could be a brief maximum with passengers aboard if there were a need to get somewhere. The capability that actually matters is at the end of the road - off the pavement, onto the sand, and down to the water.",
+      "The Surrey is a social vehicle. There's an unofficial charitable crew that meets at a house down the street from me whose premise is beer, barbecue, and silly games: This is the composition I imagine for my intended passengers, and, hey, maybe the Elks at the pier and whoever else can use a slow ride.  I emphasize here that this is not business venture, just a neat personal vehicle."
+    ],
+    "gallery": [
+      {
+        "url": "Dreams/surrey-hero-40s.jpg",
+        "caption": "The Surrey as envisioned, fringed top and all."
+      },
+      {
+        "url": "Dreams/20250914 Surrey Frame.jpg",
+        "caption": "Here we are loading up the borrowed frame wearing the cheap shoes."
+      }
+    ]
   }
-  ] 
-}
 ]
