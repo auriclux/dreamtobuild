@@ -2449,5 +2449,65 @@
       }
     ],
     "featured": false
+  },
+  {
+    "id": "dekko",
+    "title": "Dekko",
+    "subtitle": "A 1959 Ford Ranchero ute in electric green and deep violet, low in town and high at camp",
+    "category": "Fantasies",
+    "badgeText": "Pure Vision",
+    "badgeType": "badge-fantasy",
+    "summary": "A capable ute: comfortable in the city, able to take on enough terrain to get away from the road, usable bed, grunt to tow, spin to make time on the highway, and a wow at a car show. Electric green with violet pearl travel and matte Art Deco fan lace over deep violet with matte stepped chevrons, blown Coyote power, part-time 4WD, and hydraulics that convert her stance between show height and terrain height.",
+    "thumb": "Fantasies/Dekko hero diptych.png",
+    "heroImage": "Fantasies/Dekko hero diptych.png",
+    "thumbnail": "Fantasies/Dekko hero diptych.png",
+    "detailUrl": "detail.html?type=fantasies&id=dekko",
+    "tags": [
+      "Ford",
+      "Ranchero",
+      "1959",
+      "Ute",
+      "4WD",
+      "Art Deco",
+      "Coyote",
+      "Dekko"
+    ],
+    "specifications": {
+      "brakes": "Largest disc brakes that fit, by standing rule",
+      "dateAdded": "2026-12-15T06:56:00",
+      "engine": "Ford Coyote 5.0 V8, forged rods and pistons, positive-displacement supercharger at modest boost, EFI native, headers",
+      "finish": "Gloss electric green with violet pearl travel and matte Art Deco fan lace on hood, roof, and pillars; gloss deep violet upper body; matte stepped-chevron patterned violet lower body, pattern by sheen difference; chrome spear and eggcrate grille unchanged",
+      "frontSuspension": "Ruggedized Dana 35 Twin Traction Beam, hydraulic height adjustment, disconnectable sway bar, road manners clawed back with dampers and alignment",
+      "gears": "Approximately 4.30 axle gears on 30-inch tires",
+      "interior": "Bench seat in pale grey-green, as rendered",
+      "purpose": "A capable ute: city comfortable, light terrain, usable bed, tow grunt, highway legs, show wow",
+      "rearAxle": "Ford 9-inch, triangulated four-link, helper bags for load leveling",
+      "steering": "Fast-ratio steering box, approximately 13:1, mild hydraulic assist",
+      "suspensionConvertibility": "Three heights by hydraulics: show height below factory for town and shows, factory height aligned for driving, raised only as much as the terrain needs; lift is a temporary state, alignment honest at road height",
+      "tires": "Falken Wildpeak M/T 30x9.50R15",
+      "transferCase": "BW1356 part-time 4WD with low range, married",
+      "transmission": "Ford 10R80 10-speed automatic",
+      "wheels": "Beadlock-style 15-inch wheels"
+    },
+    "narrative": "The name was staring at us the whole time. After Matilda, Iris, Ziggurat, Gargoyle, and Charleston had all stewed, the answer arrived twisted a little: Art Dekko. Just Dekko. The paint had been speaking Art Deco from the first render, fan lace and stepped chevrons, and the name simply admits it.\n\nThe paint came from a vacancy computation. Most custom 1959 Rancheros live inside an egg drawn around the center of color space, muted reds, blacks, whites, the occasional teal. Eight saturated two-tone pairs outside that egg were scored against the whole fleet for vacancy. Hot pink over aqua was the emptiest ground and went on the shelf to find its own car. Electric green over deep violet was the pair chosen here, then finished in zones: hood, roof, and pillars in gloss electric green with violet pearl travel, matte Art Deco fan lace laid over the gloss; upper body in gloss deep violet; lower body in violet patterned by sheen alone, matte stepped chevrons surfacing only in moving light. Chrome spear and eggcrate grille stay chrome. The creation process ran through rendered diptychs, low angle for the flanks and high angle for hood and roof, until the livery and both stances could be judged in single images.\n\nThe suspension converts. Hydraulics give her three heights: show height an inch or two below factory, low on main street; factory height, aligned and honest, for driving; and raised only as much as the terrain needs, rolling into camp. The Twin Traction Beam front end is offroad-biased by geometry, camber swinging through travel, so the build leans into 4WD ruggedness with a BW1356 part-time case and low range, and claws road manners back with a disconnectable sway bar, dampers, alignment, and a fast-ratio steering box. Alignment is set at road height; the lift is a temporary state where approximate is fine at terrain speed.\n\nUnder the green hood, a blown Coyote: forged rods and pistons under a positive-displacement supercharger, torque flattened from just off idle for towing, revs in reserve for the highway, through a 10R80 and roughly 4.30 gears to a Ford 9-inch. Beadlocks and Falken 30s finish the terrain half. She is a great everyday ute that can get a wow at a car show, and the wow is Deco, twisted a little.",
+    "gallery": [
+      {
+        "caption": "Dekko hero diptych: low on main street, high on the forest road, driver in both",
+        "url": "Fantasies/Dekko hero diptych.png"
+      },
+      {
+        "caption": "Studio composite: raised low angle for the flanks, show height high angle for hood and roof",
+        "url": "Fantasies/Dekko studio composite.png"
+      },
+      {
+        "caption": "Livery study diptych: fan lace, chevrons, beadlocks, first confirmation the scheme works",
+        "url": "Fantasies/Dekko livery diptych.png"
+      },
+      {
+        "caption": "Before: the Apple Valley donor, bronze patina over red primer, turquoise steelies",
+        "url": "Fantasies/Dekko before.jpg"
+      }
+    ],
+    "featured": true
   }
 ]
