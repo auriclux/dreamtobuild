@@ -2509,5 +2509,61 @@
       }
     ],
     "featured": true
+  },
+  {
+    "id": "water-closet",
+    "title": "Water Closet",
+    "subtitle": "A 1942 Dodge WC54 ambulance overlander in hi-vis dazzle, built to be found",
+    "category": "Fantasies",
+    "badgeText": "Pure Vision",
+    "badgeType": "badge-fantasy",
+    "summary": "A 1942 Dodge WC54 3/4-ton ambulance reimagined as an overlander: Cummins 4BT, NV4500 overdrive, strengthened stock axles regeared 4.89, 40-inch tires on Hutchinson military beadlocks, roof deck with railing for strap-down storage and sleeping under the stars, and dazzle camouflage in high-visibility colors over the entirety of the truck. No red cross. He clashes in winter pines and disappears in fall foliage.",
+    "thumb": "Fantasies/Water Closet hero winter.png",
+    "heroImage": "Fantasies/Water Closet hero winter.png",
+    "thumbnail": "Fantasies/Water Closet hero winter.png",
+    "detailUrl": "detail.html?type=fantasies&id=water-closet",
+    "tags": [
+      "Dodge",
+      "WC54",
+      "1942",
+      "Power Wagon",
+      "Ambulance",
+      "Overlander",
+      "Dazzle",
+      "Water Closet"
+    ],
+    "specifications": {
+      "axles": "Strengthened stock WC axles, chromoly shafts, selectable lockers, disc brake conversion, regeared 4.89 from stock 5.83",
+      "brakes": "Disc conversion sized for 40-inch tires, by standing rule the largest that fit",
+      "dateAdded": "2026-12-16T14:16:00",
+      "engine": "Cummins 4BT diesel, chosen over the 6BT for fit and weight in the WC engine bay",
+      "finish": "HiVizDaz: satin dazzle in signal orange, hi-vis yellow-green, white, and black, large acute triangles and pointed shards ignoring panel breaks over the entirety of the truck; no red cross, no lettering",
+      "purpose": "Overlander: mountain and mud travel, cruise 65 to 70 mph, climb anything with traction, dunes as transit",
+      "roofDeck": "Black roof deck with short railing, strap-down storage for light bulky loads and sleeping under the stars, black rear access ladder",
+      "steering": "Power steering added, Saginaw box conversion leaned, final choice TBR if real",
+      "tires": "40x13.50R17 mud-terrains, Baja Boss leaned for mixed terrain",
+      "transmission": "NV4500 five-speed manual, 0.73 overdrive; crawl ratio about 54:1 in low range",
+      "wheels": "Hutchinson Rock Monster military beadlocks, black, for the fantasy; TBR if real"
+    },
+    "narrative": "He is a 1942 Dodge WC54 ambulance, and his name is Water Closet, because WC asked for it and nobody talked him out of it. The donor is a complete truck out of Redwood City, original flathead six cranking, parked a decade, a desert rock crawler in a past life. The fantasy keeps what the Army got right and replaces what eighty years made honest.\n\nKeep the axles and the box. Strengthened stock WC axles, chromoly shafts, lockers, disc brakes, regeared from 5.83 to 4.89 so the highway is possible. Replace the power: a Cummins 4BT, chosen over the six for fit and weight, through an NV4500 overdrive. Cruise 65 to 70 where the engine hums, pass by torque, crawl at about 54:1 in low range. Forty-inch tires, wide as practical, taller winning any interference tie, on Hutchinson military beadlocks. Power steering added, because 40s at parking speed are a shoulder injury. Mud he tractors through, climbs are his best terrain, dunes are transit, not playground.\n\nThe paint is the crazy scheme, invented in conversation and revised by render: dazzle in visibility colors. Naval dazzle was never camouflage, it was confusion, and in signal orange, hi-vis yellow-green, white, and black it inverts its doctrine. He was painted olive to disappear into a war; he is painted now to be found anywhere on Earth. Large acute triangles, few enough to read at distance, over the entirety of the truck, satin finish, no red cross. Black roof deck with a short railing, strap-down storage by day, sleeping under the stars by night, black ladder, black bumpers, winch in the face.\n\nIn winter pines he clashes, a shout in a library. In fall aspen and maple, thicker and brighter, he disappears into the season, dazzle doing its original job in the colors of being seen. Both are the point.",
+    "gallery": [
+      {
+        "caption": "Water Closet hero: winter pine forest, rough terrain, clash",
+        "url": "Fantasies/Water Closet hero winter.png"
+      },
+      {
+        "caption": "Fall aspen and maple, thicker and brighter: camouflage by season",
+        "url": "Fantasies/Water Closet hero fall.png"
+      },
+      {
+        "caption": "Studio image of record: HiVizDaz over the entirety, roof deck, railing, ladder",
+        "url": "Fantasies/Water Closet studio.png"
+      },
+      {
+        "caption": "Before: the Redwood City donor, complete, parked a decade",
+        "url": "Fantasies/Water Closet before.jpg"
+      }
+    ],
+    "featured": true
   }
 ]
