@@ -579,8 +579,8 @@
   },
   {
     "id": "1965-valiant-mid-engine",
-    "title": "1965 Plymouth Valiant Mid-Engine",
-    "subtitle": "Bob's Big Boy Friday Night Concept",
+    "title": "The Vitrine Knight",
+    "subtitle": "1965 Plymouth Valiant Mid-Engine",
     "category": "Fantasies",
     "badgeText": "Pure Vision",
     "badgeType": "badge-fantasy",
@@ -596,7 +596,8 @@
       "Mid-Engine",
       "Bob's Big Boy",
       "Mopar",
-      "Friday Night"
+      "Friday Night",
+      "Vitrine"
     ],
     "specifications": {
       "year": "1965",
@@ -608,7 +609,9 @@
     },
     "narrative": [
       "Conceived right where real bench-racing happens—over a burger and fries at Bob's Big Boy on a Friday night.",
-      "This study takes the humble utility lines of a 1965 Plymouth Valiant and re-engineers the chassis around a balanced mid-engine layout, turning an understated economy sedan into an aggressive street brawler."
+      "This study takes the humble utility lines of a 1965 Plymouth Valiant and re-engineers the chassis around a balanced mid-engine layout, turning an understated economy sedan into an aggressive street brawler.",
+      "This car is a member of the Vitrine class. The class is any restomod, or possibly restoration, with an engine under glass, whether the original body provides the glass or the body is modified to achieve it. If the engine is visible under glass, it is in the class. An engine under any transparent cover is also included, with a notation as to proximity rather than complete qualification, a waiver situation in name only. Members are named for the car's own identity, The Vitrine X where that sits naturally, or X, a member of the Vitrine, where it would contort.",
+      "The Valiant member of the class is The Vitrine Knight."
     ],
     "gallery": [
       {
@@ -1071,8 +1074,8 @@
   },
   {
     "id": "mid-engine-cuda-concept",
-    "title": "Mid-Engine 'Cuda Concept",
-    "subtitle": "Transverse Mid-Ship Mopar Performance Study",
+    "title": "The Vitrine Fish",
+    "subtitle": "Mid-Engine 'Cuda Concept",
     "category": "Fantasies",
     "badgeText": "Pure Vision",
     "badgeType": "badge-fantasy",
@@ -1087,7 +1090,8 @@
       "Cuda",
       "Mid-Engine",
       "Mopar",
-      "Supercar Concept"
+      "Supercar Concept",
+      "Vitrine"
     ],
     "specifications": {
       "year": "1970",
@@ -1100,7 +1104,9 @@
     },
     "narrative": [
       "Re-imagining the iconic E-Body muscle car architecture through the lens of supercar dynamics.",
-      "By placing the engine mid-ship, weight distribution achieves optimal rear bias while maintaining the wide-track, menacing nose profile of the legendary Barracuda."
+      "By placing the engine mid-ship, weight distribution achieves optimal rear bias while maintaining the wide-track, menacing nose profile of the legendary Barracuda.",
+      "This car is a member of the Vitrine class. The class is any restomod, or possibly restoration, with an engine under glass, whether the original body provides the glass or the body is modified to achieve it. If the engine is visible under glass, it is in the class. An engine under any transparent cover is also included, with a notation as to proximity rather than complete qualification, a waiver situation in name only. Members are named for the car's own identity, The Vitrine X where that sits naturally, or X, a member of the Vitrine, where it would contort.",
+      "The Barracuda member of the class is The Vitrine Fish, the fish being the barracuda itself."
     ],
     "gallery": [
       {
