@@ -2570,5 +2570,72 @@
       }
     ],
     "featured": true
+  },
+  {
+    "id": "totter",
+    "title": "Totter",
+    "subtitle": "A 1957 Ford Escort 100E estate wagon, rag-and-bone round, haunted",
+    "category": "Fantasies",
+    "badgeText": "Pure Vision",
+    "badgeType": "badge-fantasy",
+    "summary": "A 1957 Ford Escort 100E estate, the British tradesman's wagon, reimagined as the Totter: the rag-and-bone man who sorts the living from the discarded. Chopped, dropped almost to the ground, very dark purple with chameleon ghost fog below the belt line, Mazda Skyactiv power with a supercharger for silent speed. A fortune hides in refuse, and some of what he collects is not finished.",
+    "thumb": "Fantasies/Totter hero Highgate.png",
+    "heroImage": "Fantasies/Totter hero Highgate.png",
+    "thumbnail": "Fantasies/Totter hero Highgate.png",
+    "detailUrl": "detail.html?type=fantasies&id=totter",
+    "tags": [
+      "Ford",
+      "Escort 100E",
+      "1957",
+      "Estate",
+      "Totter",
+      "Rag and Bone",
+      "Haunted"
+    ],
+    "specifications": {
+      "body": "Noticeable roof chop with aligned pillars, dropped almost to the ground on air suspension, raised height for the round",
+      "brakes": "Largest discs that fit inside the body-color wheels, by standing rule",
+      "dateAdded": "2026-12-18T23:20:00",
+      "engine": "Mazda ND Miata 2.0 Skyactiv-G with HKS supercharger at modest boost, about 240 horsepower, quiet and linear",
+      "finish": "Very dark purple, near black, with chameleon ghost fog below the belt line: interleaved purple-to-green and purple-to-copper sprays, translucent, pooled low, a wisp above the rear wheel well; no lettering on the show car, faded TOTTER / RAG AND BONE signwriting on the working version",
+      "grilleAndBumper": "Horizontal chrome bar grille, slim chrome tube bumper tucked close to the body",
+      "performance": "About 2,100 pounds, about 8.8 pounds per horsepower; 0 to 60 about 4.8 seconds, quarter mile high twelves to low thirteens, skidpad about 1.0 g on modern tires",
+      "purpose": "The dawn round: collecting what people discard, in Highgate lanes, Angelino Heights, and Whitby under a full moon",
+      "steering": "Rack-and-pinion conversion",
+      "transmission": "Mazda ND six-speed manual",
+      "wheels": "Large body-color wheels, very dark purple, low-profile tires tucking into the arches, small chrome center caps"
+    },
+    "narrative": "He is a 1957 Ford Escort 100E estate, Ford of England's little tradesman's wagon, and his name is Totter. A totter is the rag-and-bone man under his other name: the collector who walked the streets, later drove a small wagon exactly like this one, and sorted the world into worthless and worthwhile, living on the difference. It was newcomer work, Jewish, Irish, and Romani in the old London, a barrow and a cry and knowledge of what scrap was worth. Steptoe and Son made him famous. Dickens built Our Mutual Friend on his philosophy: a fortune hides in refuse.\n\nThe donor is a shell out of Riverside, no title, no motor, windshield gone, roof header bent, blue interior largely present. The fantasy keeps the estate shape and haunts it. A noticeable chop with coachbuilt pillars. Dropped almost to the ground. Very dark purple, near black, with ghost fog below the belt line, two interleaved chameleon sprays, purple to green and purple to copper, translucent and pooled low, so the mist changes color as you walk past and is not there when you look straight at it. Body-color wheels, horizontal-bar grille, chrome tube bumper tucked close. The working version wears faded signwriting, TOTTER over RAG AND BONE, and carries a roof load of collected oddments. The show car wears no lettering at all.\n\nPower is modern with a spectral brief: Mazda's ND Miata 2.0 Skyactiv and six-speed, supercharged modestly to about 240 horsepower. Quiet, smooth, torquey low down. About 2,100 pounds, about 8.8 pounds per horsepower, 0 to 60 in under five seconds, a full g on the skidpad, and nothing about him advertises any of it. He should never sound hurried. He should simply be there, and then not.\n\nThe haunting is not evil. Every culture has the figure who sorts the living from the discarded: Charon with his coin, Hermes on the roads, the Ankou with his cart, the corpse cart on the churchyard paths. The totter is the daylight, working form of the psychopomp. He collects what people throw away, and some of what he collects is not finished. The wagon is infused because its load is. He does his round at dawn in Beverly Hills alleys and Angelino Heights, where every house has put out its past on the same evening, and at dusk he quickens past Highgate Cemetery, where the black dog walks at the height of the door. In Whitby, under a full moon, below the abbey, he is exactly where he belongs.",
+    "gallery": [
+      {
+        "caption": "Totter hero: inside Highgate Cemetery at dusk",
+        "url": "Fantasies/Totter hero Highgate.png"
+      },
+      {
+        "caption": "Studio of record: chop, drop, ghost fog below the belt line",
+        "url": "Fantasies/Totter studio.png"
+      },
+      {
+        "caption": "Whitby under a full moon, the abbey above the harbor",
+        "url": "Fantasies/Totter hero Whitby.png"
+      },
+      {
+        "caption": "Angelino Heights, Carroll Avenue, curb lined with treasures",
+        "url": "Fantasies/Totter hero Angelino Heights.png"
+      },
+      {
+        "caption": "The working tradesman: signwriting and roof load",
+        "url": "Fantasies/Totter working studio.png"
+      },
+      {
+        "caption": "Beverly Hills alley at dawn, treasure by the bins",
+        "url": "Fantasies/Totter hero Beverly Hills.png"
+      },
+      {
+        "caption": "Before: the Riverside shell, no motor, no glass",
+        "url": "Fantasies/Totter before.jpg"
+      }
+    ],
+    "featured": true
   }
 ]
