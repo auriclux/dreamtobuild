@@ -2718,9 +2718,9 @@
     "badgeText": "Pure Vision",
     "badgeType": "badge-fantasy",
     "summary": "An AMC Hornet Sportabout sport-wagon, shaved and blacked out in black diamond gloss shifted ever so slightly blue, large welded fender bulges, body dropped over 20-inch wheels, angled chop, and a 700-horsepower twin-scroll turbo K24. Mostly a styling exercise, and a very exciting car to drive.",
-    "thumb": "Fantasies/Quicksilver Black hero.png",
-    "heroImage": "Fantasies/Quicksilver Black hero.png",
-    "thumbnail": "Fantasies/Quicksilver Black hero.png",
+    "thumb": "Fantasies/Quicksilver Black hero neon.png",
+    "heroImage": "Fantasies/Quicksilver Black hero neon.png",
+    "thumbnail": "Fantasies/Quicksilver Black hero neon.png",
     "detailUrl": "detail.html?type=fantasies&id=quicksilver-black",
     "tags": [
       "AMC Hornet Sportabout",
@@ -2744,6 +2744,10 @@
     "narrative": "Quicksilver is mercury, and the image for this car was mercury shot through a glass tube maze: a sport-wagon in the Volvo and BMW manner, surprisingly nimble on an urban road course. The name darkened with the paint. Quicksilver Black, unless something else surfaces.\n\nEverything is shaved or blacked out. The paint is black diamond gloss shifted ever so slightly blue. The fender bulges are large and welded, not fastened, so the body can drop down over the 20-inch wheels. The chop is angled, windshield brow down an inch pivoting on the brow of the back face.\n\nUnder the later hood sits a Honda K24 with a twin-scroll turbo, 700 horsepower, chosen for balance over a Coyote or a 2JZ, through a Nissan CD009 six-speed to the rear wheels. Double A-arm front, quick-ratio rack and pinion, independent rear suspension, bracing rather than a full cage, black cloth inside. This is mostly a styling exercise, but it would be a very exciting car to drive.",
     "gallery": [
       {
+        "caption": "Quicksilver Black, Ferrari-adapted front, wet neon street",
+        "url": "Fantasies/Quicksilver Black hero neon.png"
+      },
+      {
         "caption": "Quicksilver Black on a wet neon street under a full moon",
         "url": "Fantasies/Quicksilver Black hero.png"
       },
@@ -2754,6 +2758,10 @@
       {
         "caption": "Green reference car, full profile",
         "url": "Fantasies/Quicksilver Black reference.png"
+      },
+      {
+        "caption": "Studio three-quarter, Ferrari-adapted front",
+        "url": "Fantasies/Quicksilver Black studio Ferrari front.png"
       }
     ],
     "featured": true
