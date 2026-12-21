@@ -2709,5 +2709,53 @@
       }
     ],
     "featured": true
+  },
+  {
+    "id": "quicksilver-black",
+    "title": "Quicksilver Black",
+    "subtitle": "",
+    "category": "Fantasies",
+    "badgeText": "Pure Vision",
+    "badgeType": "badge-fantasy",
+    "summary": "An AMC Hornet Sportabout sport-wagon, shaved and blacked out in black diamond gloss shifted ever so slightly blue, large welded fender bulges, body dropped over 20-inch wheels, angled chop, and a 700-horsepower twin-scroll turbo K24. Mostly a styling exercise, and a very exciting car to drive.",
+    "thumb": "Fantasies/Quicksilver Black hero.png",
+    "heroImage": "Fantasies/Quicksilver Black hero.png",
+    "thumbnail": "Fantasies/Quicksilver Black hero.png",
+    "detailUrl": "detail.html?type=fantasies&id=quicksilver-black",
+    "tags": [
+      "AMC Hornet Sportabout",
+      "sport wagon",
+      "K24",
+      "twin-scroll turbo"
+    ],
+    "specifications": {
+      "brakes": "Largest disc brakes that fit, per standing rule.",
+      "chassis": "Double A-arm front, quick-ratio rack and pinion, independent rear suspension, structural bracing for rigidity rather than a full race cage.",
+      "chop": "About one inch of chop, plus an angled chop: windshield brow down one inch pivoting on the brow of the back face.",
+      "dateAdded": "2026-12-20T20:18:00",
+      "drivetrain": "Honda K24, twin-scroll turbo, 700 horsepower and roughly 540 lb-ft, Nissan CD009 six-speed manual, rear-wheel drive.",
+      "hood": "Later hood generation, the longer recessed hood between peaked fenders, as in the green reference car, 1973 to 1975 in the smog-exempt bracket.",
+      "interior": "Black cloth.",
+      "paint": "Black diamond gloss finish shifted ever so slightly blue, everything shaved or blacked out.",
+      "performance": "Estimated: about 4.3 pounds per horsepower, 0 to 60 in roughly 3.4 seconds, quarter mile in the low 10s.",
+      "purpose": "This is mostly a styling exercise, but it would be a very exciting car to drive.",
+      "wheels": "20-inch wheels with low-profile tires inside large welded, not fastened, fender bulges, body dropped down over the wheels."
+    },
+    "narrative": "Quicksilver is mercury, and the image for this car was mercury shot through a glass tube maze: a sport-wagon in the Volvo and BMW manner, surprisingly nimble on an urban road course. The name darkened with the paint. Quicksilver Black, unless something else surfaces.\n\nEverything is shaved or blacked out. The paint is black diamond gloss shifted ever so slightly blue. The fender bulges are large and welded, not fastened, so the body can drop down over the 20-inch wheels. The chop is angled, windshield brow down an inch pivoting on the brow of the back face.\n\nUnder the later hood sits a Honda K24 with a twin-scroll turbo, 700 horsepower, chosen for balance over a Coyote or a 2JZ, through a Nissan CD009 six-speed to the rear wheels. Double A-arm front, quick-ratio rack and pinion, independent rear suspension, bracing rather than a full cage, black cloth inside. This is mostly a styling exercise, but it would be a very exciting car to drive.",
+    "gallery": [
+      {
+        "caption": "Quicksilver Black on a wet neon street under a full moon",
+        "url": "Fantasies/Quicksilver Black hero.png"
+      },
+      {
+        "caption": "Studio study, welded bulges and angled chop",
+        "url": "Fantasies/Quicksilver Black studio.png"
+      },
+      {
+        "caption": "Green reference car, full profile",
+        "url": "Fantasies/Quicksilver Black reference.png"
+      }
+    ],
+    "featured": true
   }
 ]
