@@ -285,6 +285,9 @@
               memberBtn.textContent = '🔒 Members Only';
               memberBtn.onclick = () => switchTab('members-only');
               tabsDiv.appendChild(memberBtn);
+              const gate=document.createElement('div'); gate.id='builder-gate'; gate.style.display='none'; gate.style.padding='12px 0';
+              gate.innerHTML='<input type="password" id="builder-pass" placeholder="Passcode" style="width:100%;padding:8px;margin-bottom:8px"><button onclick="unlockBuilderNotes()" style="width:100%;padding:8px">Unlock</button>';
+              tabsDiv.appendChild(gate);
               if (!firstKey) firstKey = 'members-only';
             }
 
@@ -343,18 +346,8 @@
       });
 
       if (activeKey === 'members-only') {
-        displayArea.innerHTML = `
-          <div id="builder-gate" style="text-align:center; padding: 12px;">
-            <h3 style="color:var(--accent-purple); font-family:var(--font-spec); margin-bottom:12px;">Restricted Builder Access</h3>
-            <p style="margin-bottom:16px; font-size:1.1rem;">Enter passcode to view confidential builder notes and fabrication instructions:</p>
-            <input type="password" id="builder-pass" placeholder="Enter passcode..." style="padding:10px 14px; font-family:var(--font-spec); border:1px solid var(--border-color); border-radius:4px; background:var(--bg-color); color:#fff; width:220px; font-size:1rem; margin-right:8px;">
-            <button onclick="unlockBuilderNotes()" style="padding:10px 18px; font-family:var(--font-spec); font-weight:bold; background:var(--accent-cyan); color:#000; border:none; border-radius:4px; cursor:pointer;">Unlock</button>
-          </div>
-          <div id="builder-content" style="display:none; border-top: 1px solid var(--border-color); padding-top: 16px; margin-top: 16px;">
-            <h3 style="color:var(--accent-purple); font-family:var(--font-spec); margin-bottom:12px;">Confidential Builder Instructions</h3>
-            <pre id="unlocked-notes" style="font-family:var(--font-spec); font-size:1.05rem; line-height:1.7; color:#f1f5f9; white-space:pre-wrap;"></pre>
-            <div id="builder-images" style="margin-top: 16px;"></div>
-          </div>`;
+        const gate=document.getElementById('builder-gate'); if(gate) gate.style.display='block';
+        displayArea.innerHTML = `<div id="builder-content" style="display:none"><h3>Confidential Builder Instructions</h3><pre id="unlocked-notes" style="white-space:pre-wrap"></pre><div id="builder-images"></div></div>`;
       } else if (currentItemData.subGalleries && currentItemData.subGalleries[activeKey]) {
         const subVal = currentItemData.subGalleries[activeKey];
         
