@@ -384,11 +384,11 @@
   {
     "id": "necromancer-series",
     "title": "The Necromancer Series",
-    "subtitle": "Cyber-JDM Street Brawlers & Character Portrait",
+    "subtitle": "This is not an outlaw street racer",
     "category": "Fantasies",
     "badgeText": "Pure Vision",
     "badgeType": "badge-fantasy",
-    "summary": "A narrative styling study featuring the Necromancer Z as the hero build alongside the Necromancer Skyline and realistic character portrait.",
+    "summary": "The Necromancer Z and Skyline, Japanese-style speed and driving trials in cars that can be driven daily. RB26 power, ghost kiku over charcoal, Mummy Brown inside.",
     "thumb": "Fantasies/Necromancer Z.jpg",
     "heroImage": "Fantasies/Necromancer Z.jpg",
     "thumbnail": "Fantasies/Necromancer Z.jpg",
@@ -403,15 +403,16 @@
       "Character Study"
     ],
     "specifications": {
-      "vehicles": "Datsun/Nissan Z & Skyline R32/R34 Concept Platforms",
-      "theme": "Necromancer Cyber-JDM & Photoreal Character Narrative",
-      "status": "Render Concept Study",
-      "dateAdded": "2026-10-18T17:35:00"
+      "brakes": "Largest disc brakes that fit, per standing rule.",
+      "chassis": "Coilovers, adjustable arms, big sway bars, half cage.",
+      "dateAdded": "2026-10-18T17:35:00",
+      "drivetrain": "Nissan RB26DETT, built to 700 horsepower at the edge of street manners, CD009 six-speed manual, R200 differential with clutch-type limited slip.",
+      "exterior": "Ghost kiku, chrysanthemum, over charcoal.",
+      "interior": "Mummy Brown #5C403A vinyl with brown-black houndstooth cloth inserts, reclining Bride or Recaro buckets, Takata harnesses, Nardi or Momo wheel, Defi gauges, carbon trim.",
+      "purpose": "Japanese style speed and driving trials while remaining a car that can be driven daily.",
+      "vehicles": "Datsun/Nissan Z and Skyline R32/R34 concept platforms."
     },
-    "narrative": [
-      "The Necromancer series explores dark, aggressive cyber-JDM styling across classic Nissan/Datsun platforms.",
-      "Anchored by the high-output Necromancer Z, the study expands to include the character's widebody Skyline and a photorealistic depiction of the driver behind the machine."
-    ],
+    "narrative": "This is not an outlaw street racer. The Necromancer is Japanese style speed and driving trials while remaining a car that can be driven daily.\n\nThe engine is the RB26DETT, the Skyline GT-R twin-turbo straight six, built to 700 horsepower at the edge of street manners, through a CD009 six-speed to an R200 differential with a clutch-type limited slip. Coilovers, adjustable arms, big sway bars, half cage, and the largest disc brakes that fit.\n\nOutside, ghost kiku over charcoal. Inside, Mummy Brown vinyl with brown-black houndstooth inserts, reclining buckets, Takata harnesses, Defi gauges. Historic mummy brown pigment was ground in part from Egyptian mummies, which is thematically exact for a car named Necromancer.",
     "gallery": [
       {
         "url": "Fantasies/Necromancer Z.jpg",
