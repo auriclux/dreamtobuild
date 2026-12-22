@@ -408,7 +408,7 @@
       if (pass === 'Marina') {
         document.getElementById('builder-gate').style.display = 'none';
         document.getElementById('builder-content').style.display = 'block';
-        document.getElementById('unlocked-notes').textContent = currentItemData.builderNotes;
+        document.getElementById('unlocked-notes').innerHTML = currentItemData.builderNotes.replace(/punchlist\.html/g,'<a href="punchlist.html">Open punch list</a>');
         const bImg = document.getElementById('builder-images');
         if (bImg) {
           const bList = currentItemData.builderImages || [];
