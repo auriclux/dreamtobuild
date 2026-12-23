@@ -63,7 +63,393 @@
         "description": "The build in photographs, in the order they were taken: the car as it arrived, the structure going in, the rollers under it while the work proceeds. The finished car lives in AI Concepts; these are the car as it stands."
       }
     },
-    "builderNotes": "Punch list: punchlist.html\n\nShow narrative (Scot, 2026-12-18):\nThis Caprice began July 2022 as a handshake: an agreement to build a car together, on an eighteen-month estimate. Life intervened on the builder's side, the timeline stretched, and eventually the project stalled out. Rather than let the car sit, it was moved to Double-O Garage in December 2026, where Omar's team will carry it across the finish line. Handshakes are how these cars start. The hard part is finishing them so they earn their stories."
+    "builderNotes": "Punch list: punchlist.html\n\nShow narrative (Scot, 2026-12-18):\nThis Caprice began July 2022 as a handshake: an agreement to build a car together, on an eighteen-month estimate. Life intervened on the builder's side, the timeline stretched, and eventually the project stalled out. Rather than let the car sit, it was moved to Double-O Garage in December 2026, where Omar's team will carry it across the finish line. Handshakes are how these cars start. The hard part is finishing them so they earn their stories.",
+    "punchList": [
+      {
+        "level": 0,
+        "text": "Review this list with Omar Wednesday"
+      },
+      {
+        "level": 1,
+        "text": "I had AI compile items from my notes."
+      },
+      {
+        "level": 1,
+        "text": "So these items may not be complete, or current."
+      },
+      {
+        "level": 1,
+        "text": "Jack would say, \"We'll deal with it when we get there.\"  He never got there."
+      },
+      {
+        "level": 0,
+        "text": "Compare Omar's approach to Scot's"
+      },
+      {
+        "level": 1,
+        "text": "Maybe arrange the following under wider categories: Driveline, Body, Electrical etc."
+      },
+      {
+        "level": 0,
+        "text": "Verify installed items one by one"
+      },
+      {
+        "level": 1,
+        "text": "Engine and drivetrain: intake, driveshaft, center section, gear set"
+      },
+      {
+        "level": 1,
+        "text": "Twin turbos plumbed with intercoolers"
+      },
+      {
+        "level": 1,
+        "text": "Exhaust, cooling, fuel components"
+      },
+      {
+        "level": 1,
+        "text": "Brakes"
+      },
+      {
+        "level": 1,
+        "text": "Steering to column"
+      },
+      {
+        "level": 1,
+        "text": "Airbags"
+      },
+      {
+        "level": 1,
+        "text": "Engine bay down-bars, dash hoop"
+      },
+      {
+        "level": 1,
+        "text": "Front bumper"
+      },
+      {
+        "level": 1,
+        "text": "Electric accessories, alternator only belted"
+      },
+      {
+        "level": 1,
+        "text": "All untested"
+      },
+      {
+        "level": 0,
+        "text": "Parts inventory"
+      },
+      {
+        "level": 1,
+        "text": "Air management components owned, not installed"
+      },
+      {
+        "level": 1,
+        "text": "C8 rollers on car"
+      },
+      {
+        "level": 1,
+        "text": "Original glass available"
+      },
+      {
+        "level": 1,
+        "text": "HVAC unit possibly installed"
+      },
+      {
+        "level": 1,
+        "text": "No full inventory exists"
+      },
+      {
+        "level": 0,
+        "text": "Verify plastic and pot metal elimination extent"
+      },
+      {
+        "level": 0,
+        "text": "Verify original glass"
+      },
+      {
+        "level": 0,
+        "text": "Headlight enclosures fabrication"
+      },
+      {
+        "level": 0,
+        "text": "Light fixtures, front"
+      },
+      {
+        "level": 0,
+        "text": "Re-fit filters beside radiator"
+      },
+      {
+        "level": 0,
+        "text": "Finish bumper and grille"
+      },
+      {
+        "level": 0,
+        "text": "Downdraft diverter"
+      },
+      {
+        "level": 0,
+        "text": "Finish attaching all body panels"
+      },
+      {
+        "level": 0,
+        "text": "Shave door handles(?)  Probably not, flush mechanical handles."
+      },
+      {
+        "level": 0,
+        "text": "Mirrors decision - I don't like the stock nor anything I've seen so far."
+      },
+      {
+        "level": 1,
+        "text": "This is another of Jack's \"Later's\""
+      },
+      {
+        "level": 0,
+        "text": "Light fixtures, rear"
+      },
+      {
+        "level": 0,
+        "text": "Cut-out exits, Tear drop in rocker"
+      },
+      {
+        "level": 0,
+        "text": "Duct inlets (In my notes, not sure where)"
+      },
+      {
+        "level": 0,
+        "text": "Verify steering column fit"
+      },
+      {
+        "level": 0,
+        "text": "Steering column complete install check"
+      },
+      {
+        "level": 0,
+        "text": "Verify bag air management component install"
+      },
+      {
+        "level": 0,
+        "text": "Two 10-gallon extra tanks in trunk"
+      },
+      {
+        "level": 0,
+        "text": "Manual tank valves"
+      },
+      {
+        "level": 0,
+        "text": "Plumb extra tanks into fuel system"
+      },
+      {
+        "level": 0,
+        "text": "Ultracapacitor under hood"
+      },
+      {
+        "level": 0,
+        "text": "Lithium batteries in trunk"
+      },
+      {
+        "level": 0,
+        "text": "Central X member decision"
+      },
+      {
+        "level": 0,
+        "text": "Belly pan decision"
+      },
+      {
+        "level": 0,
+        "text": "Front dam"
+      },
+      {
+        "level": 0,
+        "text": "Rear diffusers"
+      },
+      {
+        "level": 0,
+        "text": "Finish exhaust welding"
+      },
+      {
+        "level": 0,
+        "text": "Exhaust cut-out tips"
+      },
+      {
+        "level": 0,
+        "text": "Exhaust muffled tips"
+      },
+      {
+        "level": 0,
+        "text": "Check mufflers"
+      },
+      {
+        "level": 0,
+        "text": "Roll bar double smaller tube"
+      },
+      {
+        "level": 0,
+        "text": "Sill trusses"
+      },
+      {
+        "level": 0,
+        "text": "Roll bar gusset bars"
+      },
+      {
+        "level": 0,
+        "text": "Downbars hidden in body"
+      },
+      {
+        "level": 0,
+        "text": "Removable headbar cross piece"
+      },
+      {
+        "level": 0,
+        "text": "Door bars, removable upper"
+      },
+      {
+        "level": 0,
+        "text": "Race Day removable connectors"
+      },
+      {
+        "level": 0,
+        "text": "Harness mounting points"
+      },
+      {
+        "level": 0,
+        "text": "Complete convertible top"
+      },
+      {
+        "level": 0,
+        "text": "Install convertible top, Dove"
+      },
+      {
+        "level": 0,
+        "text": "Top leading edge secure to windscreen frame"
+      },
+      {
+        "level": 0,
+        "text": "Verify HVAC unit, Install HVAC"
+      },
+      {
+        "level": 0,
+        "text": "Install Dash"
+      },
+      {
+        "level": 0,
+        "text": "Holley controller operates car"
+      },
+      {
+        "level": 0,
+        "text": "Auxiliary screen decision"
+      },
+      {
+        "level": 0,
+        "text": "Install seats"
+      },
+      {
+        "level": 0,
+        "text": "Install glass and seals"
+      },
+      {
+        "level": 0,
+        "text": "Interior original bench possibly fortified"
+      },
+      {
+        "level": 0,
+        "text": "Custom wrap-around rear seat"
+      },
+      {
+        "level": 0,
+        "text": "Purchase five-point harnesses"
+      },
+      {
+        "level": 0,
+        "text": "Install five-point harnesses"
+      },
+      {
+        "level": 0,
+        "text": "Trunk clean utilitarian finish"
+      },
+      {
+        "level": 0,
+        "text": "Trunk upholstery"
+      },
+      {
+        "level": 0,
+        "text": "Upholstery Dove with Gunmetal accents"
+      },
+      {
+        "level": 0,
+        "text": "Audio, Omar suggestion"
+      },
+      {
+        "level": 0,
+        "text": "C8 rollers paint decision vs new."
+      },
+      {
+        "level": 0,
+        "text": "Design centercaps"
+      },
+      {
+        "level": 0,
+        "text": "Finalize installed work"
+      },
+      {
+        "level": 0,
+        "text": "Test fuel system"
+      },
+      {
+        "level": 0,
+        "text": "Test cooling system"
+      },
+      {
+        "level": 0,
+        "text": "Test drivetrain"
+      },
+      {
+        "level": 0,
+        "text": "Test twin turbos and intercoolers"
+      },
+      {
+        "level": 0,
+        "text": "Test brakes"
+      },
+      {
+        "level": 0,
+        "text": "Find tuner/Tune, Scot first stab"
+      },
+      {
+        "level": 0,
+        "text": "Program five stance states"
+      },
+      {
+        "level": 0,
+        "text": "Insurance and registration revival from PNO"
+      },
+      {
+        "level": 0,
+        "text": "Initial test drive"
+      },
+      {
+        "level": 0,
+        "text": "Pre-finish stress test - Might burn out tires"
+      },
+      {
+        "level": 0,
+        "text": "Paint Midnight Blue, Dove, Gunmetal"
+      },
+      {
+        "level": 0,
+        "text": "Gunmetal pinstriping engine compartment"
+      },
+      {
+        "level": 0,
+        "text": "Conditionally complete, shakeout at shows."
+      },
+      {
+        "level": 0,
+        "text": "Final dial-in"
+      },
+      {
+        "level": 0,
+        "text": "Confident road trip"
+      }
+    ]
   },
   {
     "id": "torky-t",
