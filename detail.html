@@ -405,7 +405,7 @@
 
     function unlockBuilderNotes() {
       const pass = document.getElementById('builder-pass').value;
-      if (pass === 'Marina') {
+      if (['Marina','Saul','Edwin'].includes(pass)) {
         document.getElementById('builder-gate').style.display = 'none';
         document.getElementById('builder-content').style.display = 'block';
         document.getElementById('unlocked-notes').innerHTML = currentItemData.builderNotes.replace(/punchlist\.html/g,'<a href="punchlist.html">Open punch list</a>');
