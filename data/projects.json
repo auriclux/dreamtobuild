@@ -67,387 +67,709 @@
     "punchList": [
       {
         "level": 0,
-        "text": "Review this list with Omar Wednesday"
+        "text": "Review this list with Omar, I had AI compile items from my notes.",
+        "stage": null,
+        "i": 0
       },
       {
         "level": 1,
-        "text": "I had AI compile items from my notes."
+        "text": "So these items may not be complete, or current.",
+        "stage": null,
+        "i": 1
       },
       {
         "level": 1,
-        "text": "So these items may not be complete, or current."
+        "text": "Jack would say, \"We'll deal with it when we get there.\"  He never got there.",
+        "stage": null,
+        "i": 2
+      },
+      {
+        "level": 0,
+        "text": "Compare Omar's approach to Scot's",
+        "stage": null,
+        "i": 3
+      },
+      {
+        "level": 0,
+        "text": "Verify installed items one by one",
+        "stage": null,
+        "i": 4
       },
       {
         "level": 1,
-        "text": "Jack would say, \"We'll deal with it when we get there.\"  He never got there."
-      },
-      {
-        "level": 0,
-        "text": "Compare Omar's approach to Scot's"
-      },
-      {
-        "level": 1,
-        "text": "Maybe arrange the following under wider categories: Driveline, Body, Electrical etc."
-      },
-      {
-        "level": 0,
-        "text": "Verify installed items one by one"
+        "text": "Engine and drivetrain: intake, driveshaft, center section, gear set",
+        "stage": null,
+        "i": 5
       },
       {
         "level": 1,
-        "text": "Engine and drivetrain: intake, driveshaft, center section, gear set"
+        "text": "Twin turbos plumbed with intercoolers",
+        "stage": null,
+        "i": 6
       },
       {
         "level": 1,
-        "text": "Twin turbos plumbed with intercoolers"
+        "text": "Exhaust, cooling, fuel components",
+        "stage": null,
+        "i": 7
       },
       {
         "level": 1,
-        "text": "Exhaust, cooling, fuel components"
+        "text": "Brakes",
+        "stage": null,
+        "i": 8
       },
       {
         "level": 1,
-        "text": "Brakes"
+        "text": "Steering to column",
+        "stage": null,
+        "i": 9
       },
       {
         "level": 1,
-        "text": "Steering to column"
+        "text": "Airbags",
+        "stage": null,
+        "i": 10
       },
       {
         "level": 1,
-        "text": "Airbags"
+        "text": "Engine bay down-bars, dash hoop",
+        "stage": null,
+        "i": 11
       },
       {
         "level": 1,
-        "text": "Engine bay down-bars, dash hoop"
+        "text": "Front bumper",
+        "stage": null,
+        "i": 12
       },
       {
         "level": 1,
-        "text": "Front bumper"
+        "text": "Electric accessories, alternator only belted",
+        "stage": null,
+        "i": 13
       },
       {
         "level": 1,
-        "text": "Electric accessories, alternator only belted"
+        "text": "All untested",
+        "stage": null,
+        "i": 14
+      },
+      {
+        "level": 0,
+        "text": "Parts inventory",
+        "stage": null,
+        "i": 15
       },
       {
         "level": 1,
-        "text": "All untested"
-      },
-      {
-        "level": 0,
-        "text": "Parts inventory"
-      },
-      {
-        "level": 1,
-        "text": "Air management components owned, not installed"
+        "text": "Air management components owned, not installed",
+        "stage": null,
+        "i": 16
       },
       {
         "level": 1,
-        "text": "C8 rollers on car"
+        "text": "C8 rollers on car",
+        "stage": null,
+        "i": 17
       },
       {
         "level": 1,
-        "text": "Original glass available"
+        "text": "Original glass available",
+        "stage": null,
+        "i": 18
       },
       {
         "level": 1,
-        "text": "HVAC unit possibly installed"
+        "text": "HVAC unit possibly installed",
+        "stage": null,
+        "i": 19
       },
       {
         "level": 1,
-        "text": "No full inventory exists"
+        "text": "No full inventory exists",
+        "stage": null,
+        "i": 20
       },
       {
         "level": 0,
-        "text": "Verify plastic and pot metal elimination extent"
+        "text": "Verify plastic and pot metal elimination extent",
+        "stage": null,
+        "i": 21
       },
       {
         "level": 0,
-        "text": "Verify original glass"
+        "text": "Verify original glass",
+        "stage": null,
+        "i": 22
       },
       {
         "level": 0,
-        "text": "Headlight enclosures fabrication"
+        "text": "Headlight enclosures fabrication",
+        "stage": null,
+        "i": 23
       },
       {
         "level": 0,
-        "text": "Light fixtures, front"
+        "text": "Light fixtures, front",
+        "stage": null,
+        "i": 24
       },
       {
         "level": 0,
-        "text": "Re-fit filters beside radiator"
+        "text": "Re-fit filters beside radiator",
+        "stage": null,
+        "i": 25
       },
       {
         "level": 0,
-        "text": "Finish bumper and grille"
+        "text": "Finish bumper and grille",
+        "stage": null,
+        "i": 26
       },
       {
         "level": 0,
-        "text": "Downdraft diverter"
+        "text": "Downdraft diverter",
+        "stage": null,
+        "i": 27
       },
       {
         "level": 0,
-        "text": "Finish attaching all body panels"
+        "text": "Finish attaching all body panels",
+        "stage": null,
+        "i": 28
       },
       {
         "level": 0,
-        "text": "Shave door handles(?)  Probably not, flush mechanical handles."
+        "text": "Shave door handles(?)  Probably not, flush mechanical handles.",
+        "stage": null,
+        "i": 29
       },
       {
         "level": 0,
-        "text": "Mirrors decision - I don't like the stock nor anything I've seen so far."
+        "text": "Mirrors decision - I don't like the stock nor anything I've seen so far.",
+        "stage": null,
+        "i": 30
       },
       {
         "level": 1,
-        "text": "This is another of Jack's \"Later's\""
+        "text": "This is another of Jack's \"Later's\"",
+        "stage": null,
+        "i": 31
       },
       {
         "level": 0,
-        "text": "Light fixtures, rear"
+        "text": "Light fixtures, rear",
+        "stage": null,
+        "i": 32
       },
       {
         "level": 0,
-        "text": "Cut-out exits, Tear drop in rocker"
+        "text": "Cut-out exits, Tear drop in rocker",
+        "stage": null,
+        "i": 33
       },
       {
         "level": 0,
-        "text": "Duct inlets (In my notes, not sure where)"
+        "text": "Duct inlets (In my notes, not sure where)",
+        "stage": null,
+        "i": 34
       },
       {
         "level": 0,
-        "text": "Verify steering column fit"
+        "text": "Verify steering column fit",
+        "stage": null,
+        "i": 35
       },
       {
         "level": 0,
-        "text": "Steering column complete install check"
+        "text": "Steering column complete install check",
+        "stage": null,
+        "i": 36
       },
       {
         "level": 0,
-        "text": "Verify bag air management component install"
+        "text": "Verify bag air management component install",
+        "stage": null,
+        "i": 37
       },
       {
         "level": 0,
-        "text": "Two 10-gallon extra tanks in trunk"
+        "text": "Two 10-gallon extra tanks in trunk",
+        "stage": null,
+        "i": 38
       },
       {
         "level": 0,
-        "text": "Manual tank valves"
+        "text": "Manual tank valves",
+        "stage": null,
+        "i": 39
       },
       {
         "level": 0,
-        "text": "Plumb extra tanks into fuel system"
+        "text": "Plumb extra tanks into fuel system",
+        "stage": null,
+        "i": 40
       },
       {
         "level": 0,
-        "text": "Ultracapacitor under hood"
+        "text": "Ultracapacitor under hood",
+        "stage": null,
+        "i": 41
       },
       {
         "level": 0,
-        "text": "Lithium batteries in trunk"
+        "text": "Lithium batteries in trunk",
+        "stage": null,
+        "i": 42
       },
       {
         "level": 0,
-        "text": "Central X member decision"
+        "text": "Central X member decision",
+        "stage": null,
+        "i": 43
       },
       {
         "level": 0,
-        "text": "Belly pan decision"
+        "text": "Belly pan decision",
+        "stage": null,
+        "i": 44
       },
       {
         "level": 0,
-        "text": "Front dam"
+        "text": "Front dam",
+        "stage": null,
+        "i": 45
       },
       {
         "level": 0,
-        "text": "Rear diffusers"
+        "text": "Rear diffusers",
+        "stage": null,
+        "i": 46
       },
       {
         "level": 0,
-        "text": "Finish exhaust welding"
+        "text": "Finish exhaust welding",
+        "stage": null,
+        "i": 47
       },
       {
         "level": 0,
-        "text": "Exhaust cut-out tips"
+        "text": "Exhaust cut-out tips",
+        "stage": null,
+        "i": 48
       },
       {
         "level": 0,
-        "text": "Exhaust muffled tips"
+        "text": "Exhaust muffled tips",
+        "stage": null,
+        "i": 49
       },
       {
         "level": 0,
-        "text": "Check mufflers"
+        "text": "Check mufflers",
+        "stage": null,
+        "i": 50
       },
       {
         "level": 0,
-        "text": "Roll bar double smaller tube"
+        "text": "Roll bar double smaller tube",
+        "stage": null,
+        "i": 51
       },
       {
         "level": 0,
-        "text": "Sill trusses"
+        "text": "Sill trusses",
+        "stage": null,
+        "i": 52
       },
       {
         "level": 0,
-        "text": "Roll bar gusset bars"
+        "text": "Roll bar gusset bars",
+        "stage": null,
+        "i": 53
       },
       {
         "level": 0,
-        "text": "Downbars hidden in body"
+        "text": "Downbars hidden in body",
+        "stage": null,
+        "i": 54
       },
       {
         "level": 0,
-        "text": "Removable headbar cross piece"
+        "text": "Removable headbar cross piece",
+        "stage": null,
+        "i": 55
       },
       {
         "level": 0,
-        "text": "Door bars, removable upper"
+        "text": "Door bars, removable upper",
+        "stage": null,
+        "i": 56
       },
       {
         "level": 0,
-        "text": "Race Day removable connectors"
+        "text": "Race Day removable connectors",
+        "stage": null,
+        "i": 57
       },
       {
         "level": 0,
-        "text": "Harness mounting points"
+        "text": "Harness mounting points",
+        "stage": null,
+        "i": 58
       },
       {
         "level": 0,
-        "text": "Complete convertible top"
+        "text": "Complete convertible top",
+        "stage": null,
+        "i": 59
       },
       {
         "level": 0,
-        "text": "Install convertible top, Dove"
+        "text": "Install convertible top, Dove",
+        "stage": null,
+        "i": 60
       },
       {
         "level": 0,
-        "text": "Top leading edge secure to windscreen frame"
+        "text": "Top leading edge secure to windscreen frame",
+        "stage": null,
+        "i": 61
       },
       {
         "level": 0,
-        "text": "Verify HVAC unit, Install HVAC"
+        "text": "Verify HVAC unit, Install HVAC",
+        "stage": null,
+        "i": 62
       },
       {
         "level": 0,
-        "text": "Install Dash"
+        "text": "Install Dash",
+        "stage": null,
+        "i": 63
       },
       {
         "level": 0,
-        "text": "Holley controller operates car"
+        "text": "Holley controller operates car",
+        "stage": null,
+        "i": 64
       },
       {
         "level": 0,
-        "text": "Auxiliary screen decision"
+        "text": "Auxiliary screen decision",
+        "stage": null,
+        "i": 65
       },
       {
         "level": 0,
-        "text": "Install seats"
+        "text": "Install seats",
+        "stage": null,
+        "i": 66
       },
       {
         "level": 0,
-        "text": "Install glass and seals"
+        "text": "Install glass and seals",
+        "stage": null,
+        "i": 67
       },
       {
         "level": 0,
-        "text": "Interior original bench possibly fortified"
+        "text": "Interior original bench possibly fortified",
+        "stage": null,
+        "i": 68
       },
       {
         "level": 0,
-        "text": "Custom wrap-around rear seat"
+        "text": "Custom wrap-around rear seat",
+        "stage": null,
+        "i": 69
       },
       {
         "level": 0,
-        "text": "Purchase five-point harnesses"
+        "text": "Purchase five-point harnesses",
+        "stage": null,
+        "i": 70
       },
       {
         "level": 0,
-        "text": "Install five-point harnesses"
+        "text": "Install five-point harnesses",
+        "stage": null,
+        "i": 71
       },
       {
         "level": 0,
-        "text": "Trunk clean utilitarian finish"
+        "text": "Trunk clean utilitarian finish",
+        "stage": null,
+        "i": 72
       },
       {
         "level": 0,
-        "text": "Trunk upholstery"
+        "text": "Trunk upholstery",
+        "stage": null,
+        "i": 73
       },
       {
         "level": 0,
-        "text": "Upholstery Dove with Gunmetal accents"
+        "text": "Upholstery Dove with Gunmetal accents",
+        "stage": null,
+        "i": 74
       },
       {
         "level": 0,
-        "text": "Audio, Omar suggestion"
+        "text": "Audio, Omar suggestion",
+        "stage": null,
+        "i": 75
       },
       {
         "level": 0,
-        "text": "C8 rollers paint decision vs new."
+        "text": "C8 rollers paint decision vs new.",
+        "stage": null,
+        "i": 76
       },
       {
         "level": 0,
-        "text": "Design centercaps"
+        "text": "Design centercaps",
+        "stage": null,
+        "i": 77
       },
       {
         "level": 0,
-        "text": "Finalize installed work"
+        "text": "Finalize installed work",
+        "stage": null,
+        "i": 78
       },
       {
         "level": 0,
-        "text": "Test fuel system"
+        "text": "Test fuel system",
+        "stage": null,
+        "i": 79
       },
       {
         "level": 0,
-        "text": "Test cooling system"
+        "text": "Test cooling system",
+        "stage": null,
+        "i": 80
       },
       {
         "level": 0,
-        "text": "Test drivetrain"
+        "text": "Test drivetrain",
+        "stage": null,
+        "i": 81
       },
       {
         "level": 0,
-        "text": "Test twin turbos and intercoolers"
+        "text": "Test twin turbos and intercoolers",
+        "stage": null,
+        "i": 82
       },
       {
         "level": 0,
-        "text": "Test brakes"
+        "text": "Test brakes",
+        "stage": null,
+        "i": 83
       },
       {
         "level": 0,
-        "text": "Find tuner/Tune, Scot first stab"
+        "text": "Find tuner/Tune, Scot first stab",
+        "stage": null,
+        "i": 84
       },
       {
         "level": 0,
-        "text": "Program five stance states"
+        "text": "Program five stance states",
+        "stage": null,
+        "i": 85
       },
       {
         "level": 0,
-        "text": "Insurance and registration revival from PNO"
+        "text": "Insurance and registration revival from PNO",
+        "stage": null,
+        "i": 86
       },
       {
         "level": 0,
-        "text": "Initial test drive"
+        "text": "Initial test drive",
+        "stage": null,
+        "i": 87
       },
       {
         "level": 0,
-        "text": "Pre-finish stress test - Might burn out tires"
+        "text": "Pre-finish stress test - Might burn out tires",
+        "stage": null,
+        "i": 88
       },
       {
         "level": 0,
-        "text": "Paint Midnight Blue, Dove, Gunmetal"
+        "text": "Paint Midnight Blue, Dove, Gunmetal",
+        "stage": null,
+        "i": 89
       },
       {
         "level": 0,
-        "text": "Gunmetal pinstriping engine compartment"
+        "text": "Gunmetal pinstriping engine compartment",
+        "stage": null,
+        "i": 90
       },
       {
         "level": 0,
-        "text": "Conditionally complete, shakeout at shows."
+        "text": "Conditionally complete, shakeout at shows.",
+        "stage": null,
+        "i": 91
       },
       {
         "level": 0,
-        "text": "Final dial-in"
+        "text": "Final dial-in",
+        "stage": null,
+        "i": 92
       },
       {
         "level": 0,
-        "text": "Confident road trip"
+        "text": "Confident road trip",
+        "stage": null,
+        "i": 93
+      },
+      {
+        "level": 0,
+        "text": "Complete fabrication of headlight lenses (subbed to Mark)",
+        "stage": "stage1",
+        "i": 94
+      },
+      {
+        "level": 0,
+        "text": "Fabricate headlight bezels",
+        "stage": "stage1",
+        "i": 95
+      },
+      {
+        "level": 0,
+        "text": "Complete intercooler intakes: smooth and border the intercooler plenums",
+        "stage": "stage1",
+        "i": 96
+      },
+      {
+        "level": 0,
+        "text": "Find intake filters to fit the scoop",
+        "stage": "stage1",
+        "i": 97
+      },
+      {
+        "level": 0,
+        "text": "Install intake filters",
+        "stage": "stage1",
+        "i": 98
+      },
+      {
+        "level": 0,
+        "text": "Shroud filters to the front scoop",
+        "stage": "stage1",
+        "i": 99
+      },
+      {
+        "level": 0,
+        "text": "Plumb filters to compressor intakes",
+        "stage": "stage1",
+        "i": 100
+      },
+      {
+        "level": 0,
+        "text": "Complete scoop fabrication",
+        "stage": "stage1",
+        "i": 101
+      },
+      {
+        "level": 0,
+        "text": "Install hood catches with pull cable",
+        "stage": "stage1",
+        "i": 102
+      },
+      {
+        "level": 0,
+        "text": "Correct and complete bumper",
+        "stage": "stage1",
+        "i": 103
+      },
+      {
+        "level": 0,
+        "text": "Mount bumper properly",
+        "stage": "stage1",
+        "i": 104
+      },
+      {
+        "level": 0,
+        "text": "Provide accurate and precise grille templates or drawings (Omar)",
+        "stage": "stage1",
+        "i": 105
+      },
+      {
+        "level": 0,
+        "text": "Receive and install grille panels designed by Scot",
+        "stage": "stage1",
+        "i": 106
+      },
+      {
+        "level": 0,
+        "text": "Complete welding of engine bay cage",
+        "stage": "stage2",
+        "i": 107
+      },
+      {
+        "level": 0,
+        "text": "Complete welding of in-cabin connection of engine bay struts to dash bar",
+        "stage": "stage2",
+        "i": 108
+      },
+      {
+        "level": 0,
+        "text": "Fabricate and install roll bar complex:",
+        "stage": "stage2",
+        "i": 109
+      },
+      {
+        "level": 1,
+        "text": "fully welded double-tube roll bar",
+        "stage": "stage2",
+        "i": 110
+      },
+      {
+        "level": 1,
+        "text": "Upper gussets doubling as grab bars",
+        "stage": "stage2",
+        "i": 111
+      },
+      {
+        "level": 1,
+        "text": "Removable head bar",
+        "stage": "stage2",
+        "i": 112
+      },
+      {
+        "level": 1,
+        "text": "Fully welded down bars",
+        "stage": "stage2",
+        "i": 113
+      },
+      {
+        "level": 0,
+        "text": "Fabricate and install sill trusses: five equilateral triangles, 8\" pitch, 1.25\"x0.120\" tube, lower chord 40 in + runners to dash and roll bars, height 8.18 in overall, kick-ups to dash and roll bars, fully welded.  Design TBR",
+        "stage": "stage2",
+        "i": 114
+      }
+    ],
+    "punchStages": [
+      {
+        "id": "stage1",
+        "title": "Stage 1 — Face of the car",
+        "status": "open",
+        "paidOn": null,
+        "toggleItem": 9001
+      },
+      {
+        "id": "stage2",
+        "title": "Stage 2 — Structural completion",
+        "status": "open",
+        "paidOn": null,
+        "toggleItem": 9002
       }
     ]
   },
@@ -499,7 +821,7 @@
         ]
       }
     },
-    "builderNotes": "\u2022 Fix brakes, completely (Edwin's test drive suggests this is done; needs verification)\n\u2022 Fab and install fan shroud, then fan (fab started)\n\u2022 Modify and install radiator reservoir (reservoir modified)\n\u2022 Install pedal pads (ordered 4 Nov, delivered 9 Nov; appliques 11 Nov)\n\u2022 Fab butterfly linkage and install butterflies\n\u2022 Fix tire leak (stated complete, needs validation)\n\u2022 Install windshield\n\u2022 Fab and install windshield top brass\n\u2022 Check for correct operation of all gauges\n\u2022 Check magneto kill switch operation\n\u2022 Check magneto hold-down bolt and mech tach output\n\u2022 Spec and install side mirrors\n\u2022 Complete upholstery\n\u2022 What else?\n\u2022 Make shiny and 'appealing'"
+    "builderNotes": "• Fix brakes, completely (Edwin's test drive suggests this is done; needs verification)\n• Fab and install fan shroud, then fan (fab started)\n• Modify and install radiator reservoir (reservoir modified)\n• Install pedal pads (ordered 4 Nov, delivered 9 Nov; appliques 11 Nov)\n• Fab butterfly linkage and install butterflies\n• Fix tire leak (stated complete, needs validation)\n• Install windshield\n• Fab and install windshield top brass\n• Check for correct operation of all gauges\n• Check magneto kill switch operation\n• Check magneto hold-down bolt and mech tach output\n• Spec and install side mirrors\n• Complete upholstery\n• What else?\n• Make shiny and 'appealing'"
   },
   {
     "id": "scapegoat",
@@ -554,7 +876,7 @@
         ]
       }
     },
-    "builderNotes": "\u2022 Fab and install X-member (fab started)\n\u2022 Measure for fab of bottom plate to shaft cage (started)\n\u2022 Install shock mounts\n\u2022 Paint chassis\n\u2022 Prep inner spaces of chassis\n\u2022 Install motor mounts\n\u2022 Install mock block?\n\u2022 Acquire/install T56?\n\u2022 Acquire/install suspension?\n\u2022 Complete stripping interior metal?\n\u2022 Design/order/install interior panels?\n  \u2013 Woven-wire mesh door panel idea, decision deferred to the door stage (reference photo below)\n\u2022 Wedge rear fenders?\n\u2022 Design/order/install NACA ducts?\n\u2022 Finish and weld in the retainer cage\n\u2022 Notch and box the frame",
+    "builderNotes": "• Fab and install X-member (fab started)\n• Measure for fab of bottom plate to shaft cage (started)\n• Install shock mounts\n• Paint chassis\n• Prep inner spaces of chassis\n• Install motor mounts\n• Install mock block?\n• Acquire/install T56?\n• Acquire/install suspension?\n• Complete stripping interior metal?\n• Design/order/install interior panels?\n  – Woven-wire mesh door panel idea, decision deferred to the door stage (reference photo below)\n• Wedge rear fenders?\n• Design/order/install NACA ducts?\n• Finish and weld in the retainer cage\n• Notch and box the frame",
     "builderImages": [
       "Projects/ScapeGoat mesh door panel reference.jpg"
     ]
@@ -604,7 +926,7 @@
         ]
       }
     },
-    "builderNotes": "\u2022 Receive and install the fuel rail pressure shims (stated received, lost in the shop. Again.)\n\u2022 R&R the thermistor throwing the code: Mopar 56041053 battery temperature sensor. Reference: https://www.youtube.com/watch?v=Cz0ImX2UsBo&t=136s and https://www.youtube.com/watch?v=ORFNVWPlzV8\n\u2022 R&R hydraulics\n\u2022 So much more"
+    "builderNotes": "• Receive and install the fuel rail pressure shims (stated received, lost in the shop. Again.)\n• R&R the thermistor throwing the code: Mopar 56041053 battery temperature sensor. Reference: https://www.youtube.com/watch?v=Cz0ImX2UsBo&t=136s and https://www.youtube.com/watch?v=ORFNVWPlzV8\n• R&R hydraulics\n• So much more"
   },
   {
     "id": "reiver",
@@ -668,6 +990,6 @@
         "title": "Build Start & History"
       }
     },
-    "builderNotes": "REIVER ROADMAP, 2026-12-07 interview (full document: Reiver roadmap.md)\nDOCTRINE\n\u2022 Cornering car, not a drag car: stresses live in maneuvers and at top end\n\u2022 Target about 3 lb/hp; structure is not the ceiling, the driveline is the fuse; building to the fuse is accepted\n\u2022 Form follows function, don't hide the turbo: the wow is the density, kept clean\nARCHITECTURE\n\u2022 SFM kit set (MTB2 front package, AWD rear subframe, 6-point cage) integrated by a fabricated 2x3 base frame with propshaft tunnel, bracing, and connections; shell is a non-structural skin\n\u2022 Maintain 0.5-inch clearance on Super Fast Minis MTB subframe mounting points\nDRIVELINE\n\u2022 CR-V Dual Pump rear diff, well rebuilt, plus Freelander viscous coupler, in the SFM AWD rear cradle\n\u2022 Haltech Elite 1500: boost by gear, launch control, traction control\n\u2022 Long S9B hybrid gearing in the SBXM case, TBR with tire diameter\n\u2022 Custom-length hybrid shafts, SBXM inner with upgraded Mini/Austin outer; rated shafts TBD, procurement\n\u2022 Wheels 13-inch Mamba 7x13; Wilwood, largest discs that fit\nENGINE (TBR, AWAITING CONFIRMATION)\n\u2022 CR-VTEC direction: CR-V donor B20 block, sleeved, plus B16A head; needs Scot's explicit confirmation\n\u2022 Turbo count open: single is the packaging reality, twins a musing\nCOMFORT (TRADING TABLE)\n\u2022 In: glass, upholstery, supportive bucket seats, heater/defroster, wipers, carpet, clever partial sound deadening, small electric A/C, modest audio\n\u2022 Bumpers TBR: a design brief balancing utility, weight, and appearance\n\u2022 Out: rear bench, spare wheel (plug kit instead)\n\u2022 About 1,780 lb with comfort aboard; weight/power about 3.24 at 550 hp\nTBD/TBR\n\u2022 Inner wheelhouse shrouds, deferred to packaging\n\u2022 A/C condenser placement and alternator sizing\n\u2022 Damper spec\n\u2022 SBXM transfer case, the next fuse, build-to-the-fuse unless ruled otherwise\n\u2022 Exact build date: BMIHT heritage certificate is the route\nBUILD ORDER\n\u2022 After T-Bucket, ScapeGoat, Midnight Caprice, Not for Higher; Trips and Juke Joint waiting to join the queue"
+    "builderNotes": "REIVER ROADMAP, 2026-12-07 interview (full document: Reiver roadmap.md)\nDOCTRINE\n• Cornering car, not a drag car: stresses live in maneuvers and at top end\n• Target about 3 lb/hp; structure is not the ceiling, the driveline is the fuse; building to the fuse is accepted\n• Form follows function, don't hide the turbo: the wow is the density, kept clean\nARCHITECTURE\n• SFM kit set (MTB2 front package, AWD rear subframe, 6-point cage) integrated by a fabricated 2x3 base frame with propshaft tunnel, bracing, and connections; shell is a non-structural skin\n• Maintain 0.5-inch clearance on Super Fast Minis MTB subframe mounting points\nDRIVELINE\n• CR-V Dual Pump rear diff, well rebuilt, plus Freelander viscous coupler, in the SFM AWD rear cradle\n• Haltech Elite 1500: boost by gear, launch control, traction control\n• Long S9B hybrid gearing in the SBXM case, TBR with tire diameter\n• Custom-length hybrid shafts, SBXM inner with upgraded Mini/Austin outer; rated shafts TBD, procurement\n• Wheels 13-inch Mamba 7x13; Wilwood, largest discs that fit\nENGINE (TBR, AWAITING CONFIRMATION)\n• CR-VTEC direction: CR-V donor B20 block, sleeved, plus B16A head; needs Scot's explicit confirmation\n• Turbo count open: single is the packaging reality, twins a musing\nCOMFORT (TRADING TABLE)\n• In: glass, upholstery, supportive bucket seats, heater/defroster, wipers, carpet, clever partial sound deadening, small electric A/C, modest audio\n• Bumpers TBR: a design brief balancing utility, weight, and appearance\n• Out: rear bench, spare wheel (plug kit instead)\n• About 1,780 lb with comfort aboard; weight/power about 3.24 at 550 hp\nTBD/TBR\n• Inner wheelhouse shrouds, deferred to packaging\n• A/C condenser placement and alternator sizing\n• Damper spec\n• SBXM transfer case, the next fuse, build-to-the-fuse unless ruled otherwise\n• Exact build date: BMIHT heritage certificate is the route\nBUILD ORDER\n• After T-Bucket, ScapeGoat, Midnight Caprice, Not for Higher; Trips and Juke Joint waiting to join the queue"
   }
 ]
