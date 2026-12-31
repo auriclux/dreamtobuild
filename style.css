@@ -1004,3 +1004,29 @@ dt {
     padding-bottom: 76px;
   }
 }
+
+/* Phone nav pill overflow fix (2026-12-30): five labels in portrait
+   must shrink to fit instead of running wider than the screen. */
+@media (max-width: 860px) {
+  .phone-section-nav {
+    box-sizing: border-box;
+    max-width: calc(100vw - 24px);
+    overflow: hidden;
+  }
+
+  .phone-section-nav a {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 0 2px;
+    font-size: 0.78rem;
+    letter-spacing: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+@media (max-width: 400px) {
+  .phone-section-nav a {
+    font-size: 0.72rem;
+  }
+}
