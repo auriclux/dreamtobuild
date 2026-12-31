@@ -1030,3 +1030,41 @@ dt {
     font-size: 0.72rem;
   }
 }
+
+/* Mobile narrative pull-down (2026-12-30): narrative collapsed under
+   its title on phone widths, tap title to open. Laptop untouched. */
+@media (max-width: 860px) {
+  #detail-narrative .narrative-toggle {
+    cursor: pointer;
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 0 !important;
+    border-bottom: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  #detail-narrative .narrative-toggle::after {
+    content: "\\25BE";
+    flex: 0 0 auto;
+    font-size: 1.2rem;
+    color: var(--accent-cyan);
+    transition: transform 0.2s ease;
+  }
+
+  #detail-narrative.narrative-open .narrative-toggle {
+    margin-bottom: 16px !important;
+    border-bottom: 1px solid var(--border-color) !important;
+    padding-bottom: 8px !important;
+  }
+
+  #detail-narrative.narrative-open .narrative-toggle::after {
+    transform: rotate(180deg);
+  }
+
+  #detail-narrative.narrative-collapsed #detail-content {
+    display: none;
+  }
+}

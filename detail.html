@@ -475,5 +475,28 @@
     <a href="index.html#about">About</a>
   </nav>
 
+
+  <script>
+    /* Mobile narrative pull-down (2026-12-30): on phone widths the
+       narrative collapses under its title; tap the title to open.
+       Desktop untouched. */
+    (function () {
+      if (!window.matchMedia('(max-width: 860px)').matches) return;
+      var box = document.getElementById('detail-narrative');
+      if (!box) return;
+      var head = box.querySelector('h2');
+      var body = document.getElementById('detail-content');
+      if (!head || !body) return;
+      box.classList.add('narrative-collapsed');
+      head.classList.add('narrative-toggle');
+      head.setAttribute('role', 'button');
+      head.setAttribute('aria-expanded', 'false');
+      head.addEventListener('click', function () {
+        var open = box.classList.toggle('narrative-open');
+        box.classList.toggle('narrative-collapsed', !open);
+        head.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    })();
+  </script>
 </body>
 </html>
