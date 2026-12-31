@@ -875,3 +875,132 @@ dt {
   }
 }
 
+
+/* ==========================================================================
+   DREAM TO BUILD — PHONE NAVIGATION, THIRD PASS (2026-12-30)
+   Scot's worst moments: reaching the Reiver exploded view, and showing
+   Omar the route to the punch list. Ruled path stays section sign-in,
+   punch list link inside that section, latch preserved.
+   Every rule lives at 860px and under. Laptop presentation untouched.
+   ========================================================================== */
+
+@media (max-width: 860px) {
+
+  /* Detail order at tablet/phone widths, same as the 560 second pass:
+     hero, Project Sections, gallery, specs, narrative last. */
+  .detail-grid-layout {
+    display: flex !important;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  #center-frame {
+    display: contents;
+  }
+
+  #spotlight-frame { order: 1; }
+
+  #sidebar-nav-right {
+    order: 2;
+    background: transparent;
+    border: 0;
+    padding: 0;
+  }
+
+  #active-tab-display,
+  #standard-gallery-container { order: 3; }
+
+  #detail-specs-container { order: 4; }
+
+  #detail-narrative { order: 5; }
+
+  /* Section tabs wrap so every section is visible at once.
+     No sideways chip row hiding the exploded view off-screen. */
+  #gallery-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    overflow-x: visible;
+    padding-bottom: 6px;
+  }
+
+  #gallery-tabs .nav-text-link {
+    flex: 1 1 42%;
+    width: auto;
+    white-space: normal;
+    min-height: 48px;
+    padding: 12px 14px;
+    font-size: 1rem;
+  }
+
+  /* Members sign-in gate takes its own full row under the tabs,
+     instead of being squeezed into the chip row. */
+  #builder-gate {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  #builder-gate input[type="password"] {
+    min-height: 48px;
+    font-size: 16px; /* 16px stops iOS zooming the page on focus */
+    padding: 12px !important;
+    box-sizing: border-box;
+  }
+
+  #builder-gate button {
+    min-height: 48px;
+    font-size: 1rem;
+    padding: 12px !important;
+    box-sizing: border-box;
+  }
+
+  /* Punch list link inside the signed-in section: a real tap target. */
+  #unlocked-notes a {
+    display: inline-block;
+    min-height: 48px;
+    line-height: 48px;
+    padding: 0 18px;
+    margin: 8px 0;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    font-size: 1.05rem;
+  }
+
+  /* Bottom section nav pill, extended from phones to small tablets. */
+  .phone-section-nav {
+    position: fixed;
+    left: 12px;
+    right: 12px;
+    bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+    z-index: 900;
+    display: flex;
+    justify-content: space-between;
+    gap: 4px;
+    background-color: rgba(24, 27, 33, 0.92);
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    padding: 6px;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+  }
+
+  .phone-section-nav a {
+    flex: 1 1 auto;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-spec);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-main);
+    text-decoration: none;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+
+  body {
+    padding-bottom: 76px;
+  }
+}
