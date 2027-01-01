@@ -1,995 +1,1295 @@
 [
-  {
-    "id": "midnight-caprice",
-    "title": "Project Midnight Caprice",
-    "subtitle": "1974 Chevrolet Caprice Classic Restomod Convertible",
-    "thumb": "Projects/20260412 three-quarter w roll bar.png",
+ {
+  "id": "midnight-caprice",
+  "title": "Project Midnight Caprice",
+  "subtitle": "1974 Chevrolet Caprice Classic Restomod Convertible",
+  "thumb": "Projects/20260412 three-quarter w roll bar.png",
+  "heroImage": "Projects/20260412 three-quarter w roll bar.png",
+  "image": "Projects/20260412 three-quarter w roll bar.png",
+  "narrative": [
+   "Project Midnight Caprice transforms a 1974 Chevrolet Caprice Classic convertible into an aggressive twin-turbo restomod, featuring twin VSR 70/70 billet T4 turbochargers on an LS3 408 stroker engine, Morimoto bi-LED projector headlights, custom stainless script badges, and an integrated roll bar with dove grey interior.",
+   "Views of the finished car are AI concepts; the photographs are the car as it stands."
+  ],
+  "specifications": {
+   "Year": "1974",
+   "Make": "Chevrolet",
+   "Model": "Caprice Classic Convertible",
+   "Engine": "LS3 408 Stroker V8",
+   "Induction": "Twin VSR 70/70 Billet T4 Turbochargers",
+   "Lighting": "Morimoto Bi-LED Projector Headlights / BTF-Lighting FCOB Red LED Strips",
+   "Exterior": "Aerofoil Streamline Tubing Grille / Custom 'Midnight Caprice' Stainless Badges",
+   "Interior": "Dove Grey Interior / Custom Integrated Roll Bar",
+   "Suspension": "Modified SLA front and triangulated 4-link rear, using the factory frame mount locations with the axle mounts adjusted. Air bags at all four corners: the car lays frame and still clears a driveway",
+   "Steering": "Rack and pinion, a little tighter than most",
+   "Structure": "Suspension loads front and rear transfer into an inner stiffening structure: an underdash hoop tied to truss work low in the door openings, up to the overhead roll bar, with down bars hidden inside the body panels. Only the roll bar is plainly visible. It is not a cage, because that aesthetic does not go with a convertible; the truss takes the hinge out of the car. The truss work is not finished yet; much of the rest is",
+   "Tires & Wheels": "C8 Corvette take-offs, run for break-in: Michelin Pilot Sport 4 S, 245/35ZR19 (89Y) front and 305/30ZR20 (99Y) rear, GM TPC spec, on black C8 split-five-spoke wheels with machined rim edges and crossed-flags caps. The intent is to go as large as the car will take once it is running; these roll the car through break-in, expendable if they get injured. The wheel style is liked; it may stay, or it may change."
+  },
+  "subGalleries": {
+   "concepts": {
+    "title": "AI Concepts",
     "heroImage": "Projects/20260412 three-quarter w roll bar.png",
-    "image": "Projects/20260412 three-quarter w roll bar.png",
-    "narrative": [
-      "Project Midnight Caprice transforms a 1974 Chevrolet Caprice Classic convertible into an aggressive twin-turbo restomod, featuring twin VSR 70/70 billet T4 turbochargers on an LS3 408 stroker engine, Morimoto bi-LED projector headlights, custom stainless script badges, and an integrated roll bar with dove grey interior.",
-      "Views of the finished car are AI concepts; the photographs are the car as it stands."
-    ],
-    "specifications": {
-      "Year": "1974",
-      "Make": "Chevrolet",
-      "Model": "Caprice Classic Convertible",
-      "Engine": "LS3 408 Stroker V8",
-      "Induction": "Twin VSR 70/70 Billet T4 Turbochargers",
-      "Lighting": "Morimoto Bi-LED Projector Headlights / BTF-Lighting FCOB Red LED Strips",
-      "Exterior": "Aerofoil Streamline Tubing Grille / Custom 'Midnight Caprice' Stainless Badges",
-      "Interior": "Dove Grey Interior / Custom Integrated Roll Bar",
-      "Suspension": "Modified SLA front and triangulated 4-link rear, using the factory frame mount locations with the axle mounts adjusted. Air bags at all four corners: the car lays frame and still clears a driveway",
-      "Steering": "Rack and pinion, a little tighter than most",
-      "Structure": "Suspension loads front and rear transfer into an inner stiffening structure: an underdash hoop tied to truss work low in the door openings, up to the overhead roll bar, with down bars hidden inside the body panels. Only the roll bar is plainly visible. It is not a cage, because that aesthetic does not go with a convertible; the truss takes the hinge out of the car. The truss work is not finished yet; much of the rest is",
-      "Tires & Wheels": "C8 Corvette take-offs, run for break-in: Michelin Pilot Sport 4 S, 245/35ZR19 (89Y) front and 305/30ZR20 (99Y) rear, GM TPC spec, on black C8 split-five-spoke wheels with machined rim edges and crossed-flags caps. The intent is to go as large as the car will take once it is running; these roll the car through break-in, expendable if they get injured. The wheel style is liked; it may stay, or it may change."
-    },
-    "subGalleries": {
-      "concepts": {
-        "title": "AI Concepts",
-        "heroImage": "Projects/20260412 three-quarter w roll bar.png",
-        "images": [
-          "Projects/20260412 three-quarter w roll bar.png",
-          "Projects/Rear 03 raw.jpg",
-          "Projects/20260412 Rear three quarter with navy top up.png"
-        ]
-      },
-      "funnies": {
-        "title": "The Funnies",
-        "heroImage": "Projects/AI then, 2023 - found photo, pasted figure, a quote Bard only thought she said.jpg",
-        "images": [
-          "Projects/AI then, 2023 - found photo, pasted figure, a quote Bard only thought she said.jpg",
-          "Projects/AI now, 2026 - one generated photograph, face matched and graded, lettering set by hand.jpg"
-        ],
-        "description": "A collection of amusing items the build has picked up along the way. It opens with a then-and-now pair: the same joke, made by two generations of AI three years apart. Click either one and read its caption.",
-        "note": "Funnies is the then-and-now set: the June 30, 2023 Helen Mirren composite (Google Bard era) beside its Nov 27, 2026 remake: what the models learned in three years."
-      },
-      "history": {
-        "title": "Build Start & History",
-        "heroImage": "Projects/20220701 Arrival.JPG",
-        "images": [
-          "Projects/20220701 Arrival.JPG",
-          "Projects/20230315 Frame.jpg",
-          "Projects/20230315 Side.jpg",
-          "Projects/20240717 Underdash hoop.jpg",
-          "Projects/20241025 Dash in Car.jpg",
-          "Projects/20250327 Front wheel trial.jpg",
-          "Projects/20260408 In shop top & doors on.jpg",
-          "Projects/20260415 sheet metal cleco on.jpg",
-          "Projects/20260603 Engine bay truss bar.jpg",
-          "Projects/20261101 Bumper Three-quarter.jpg",
-          "Projects/20261218 Transferred to Double-O Garage.jpg"
-        ],
-        "description": "The build in photographs, in the order they were taken: the car as it arrived, the structure going in, the rollers under it while the work proceeds. The finished car lives in AI Concepts; these are the car as it stands."
-      }
-    },
-    "builderNotes": "Punch list: punchlist.html\n\nShow narrative (Scot, 2026-12-18):\nThis Caprice began July 2022 as a handshake: an agreement to build a car together, on an eighteen-month estimate. Life intervened on the builder's side, the timeline stretched, and eventually the project stalled out. Rather than let the car sit, it was moved to Double-O Garage in December 2026, where Omar's team will carry it across the finish line. Handshakes are how these cars start. The hard part is finishing them so they earn their stories.",
-    "punchList": [
-      {
-        "level": 0,
-        "text": "Review this list with Omar, I had AI compile items from my notes.",
-        "stage": null,
-        "i": 0
-      },
-      {
-        "level": 1,
-        "text": "So these items may not be complete, or current.",
-        "stage": null,
-        "i": 1
-      },
-      {
-        "level": 1,
-        "text": "Jack would say, \"We'll deal with it when we get there.\"  He never got there.",
-        "stage": null,
-        "i": 2
-      },
-      {
-        "level": 0,
-        "text": "Compare Omar's approach to Scot's",
-        "stage": null,
-        "i": 3
-      },
-      {
-        "level": 0,
-        "text": "Verify installed items one by one",
-        "stage": null,
-        "i": 4
-      },
-      {
-        "level": 1,
-        "text": "Engine and drivetrain: intake, driveshaft, center section, gear set",
-        "stage": null,
-        "i": 5
-      },
-      {
-        "level": 1,
-        "text": "Twin turbos plumbed with intercoolers",
-        "stage": null,
-        "i": 6
-      },
-      {
-        "level": 1,
-        "text": "Exhaust, cooling, fuel components",
-        "stage": null,
-        "i": 7
-      },
-      {
-        "level": 1,
-        "text": "Brakes",
-        "stage": null,
-        "i": 8
-      },
-      {
-        "level": 1,
-        "text": "Steering to column",
-        "stage": null,
-        "i": 9
-      },
-      {
-        "level": 1,
-        "text": "Airbags",
-        "stage": null,
-        "i": 10
-      },
-      {
-        "level": 1,
-        "text": "Engine bay down-bars, dash hoop",
-        "stage": null,
-        "i": 11
-      },
-      {
-        "level": 1,
-        "text": "Front bumper",
-        "stage": null,
-        "i": 12
-      },
-      {
-        "level": 1,
-        "text": "Electric accessories, alternator only belted",
-        "stage": null,
-        "i": 13
-      },
-      {
-        "level": 1,
-        "text": "All untested",
-        "stage": null,
-        "i": 14
-      },
-      {
-        "level": 0,
-        "text": "Parts inventory",
-        "stage": null,
-        "i": 15
-      },
-      {
-        "level": 1,
-        "text": "Air management components owned, not installed",
-        "stage": null,
-        "i": 16
-      },
-      {
-        "level": 1,
-        "text": "C8 rollers on car",
-        "stage": null,
-        "i": 17
-      },
-      {
-        "level": 1,
-        "text": "Original glass available",
-        "stage": null,
-        "i": 18
-      },
-      {
-        "level": 1,
-        "text": "HVAC unit possibly installed",
-        "stage": null,
-        "i": 19
-      },
-      {
-        "level": 1,
-        "text": "No full inventory exists",
-        "stage": null,
-        "i": 20
-      },
-      {
-        "level": 0,
-        "text": "Verify plastic and pot metal elimination extent",
-        "stage": null,
-        "i": 21
-      },
-      {
-        "level": 0,
-        "text": "Verify original glass",
-        "stage": null,
-        "i": 22
-      },
-      {
-        "level": 0,
-        "text": "Headlight enclosures fabrication",
-        "stage": null,
-        "i": 23
-      },
-      {
-        "level": 0,
-        "text": "Light fixtures, front",
-        "stage": null,
-        "i": 24
-      },
-      {
-        "level": 0,
-        "text": "Re-fit filters beside radiator",
-        "stage": null,
-        "i": 25
-      },
-      {
-        "level": 0,
-        "text": "Finish bumper and grille",
-        "stage": null,
-        "i": 26
-      },
-      {
-        "level": 0,
-        "text": "Downdraft diverter",
-        "stage": null,
-        "i": 27
-      },
-      {
-        "level": 0,
-        "text": "Finish attaching all body panels",
-        "stage": null,
-        "i": 28
-      },
-      {
-        "level": 0,
-        "text": "Shave door handles(?)  Probably not, flush mechanical handles.",
-        "stage": null,
-        "i": 29
-      },
-      {
-        "level": 0,
-        "text": "Mirrors decision - I don't like the stock nor anything I've seen so far.",
-        "stage": null,
-        "i": 30
-      },
-      {
-        "level": 1,
-        "text": "This is another of Jack's \"Later's\"",
-        "stage": null,
-        "i": 31
-      },
-      {
-        "level": 0,
-        "text": "Light fixtures, rear",
-        "stage": null,
-        "i": 32
-      },
-      {
-        "level": 0,
-        "text": "Cut-out exits, Tear drop in rocker",
-        "stage": null,
-        "i": 33
-      },
-      {
-        "level": 0,
-        "text": "Duct inlets (In my notes, not sure where)",
-        "stage": null,
-        "i": 34
-      },
-      {
-        "level": 0,
-        "text": "Verify steering column fit",
-        "stage": null,
-        "i": 35
-      },
-      {
-        "level": 0,
-        "text": "Steering column complete install check",
-        "stage": null,
-        "i": 36
-      },
-      {
-        "level": 0,
-        "text": "Verify bag air management component install",
-        "stage": null,
-        "i": 37
-      },
-      {
-        "level": 0,
-        "text": "Two 10-gallon extra tanks in trunk",
-        "stage": null,
-        "i": 38
-      },
-      {
-        "level": 0,
-        "text": "Manual tank valves",
-        "stage": null,
-        "i": 39
-      },
-      {
-        "level": 0,
-        "text": "Plumb extra tanks into fuel system",
-        "stage": null,
-        "i": 40
-      },
-      {
-        "level": 0,
-        "text": "Ultracapacitor under hood",
-        "stage": null,
-        "i": 41
-      },
-      {
-        "level": 0,
-        "text": "Lithium batteries in trunk",
-        "stage": null,
-        "i": 42
-      },
-      {
-        "level": 0,
-        "text": "Central X member decision",
-        "stage": null,
-        "i": 43
-      },
-      {
-        "level": 0,
-        "text": "Belly pan decision",
-        "stage": null,
-        "i": 44
-      },
-      {
-        "level": 0,
-        "text": "Front dam",
-        "stage": null,
-        "i": 45
-      },
-      {
-        "level": 0,
-        "text": "Rear diffusers",
-        "stage": null,
-        "i": 46
-      },
-      {
-        "level": 0,
-        "text": "Finish exhaust welding",
-        "stage": null,
-        "i": 47
-      },
-      {
-        "level": 0,
-        "text": "Exhaust cut-out tips",
-        "stage": null,
-        "i": 48
-      },
-      {
-        "level": 0,
-        "text": "Exhaust muffled tips",
-        "stage": null,
-        "i": 49
-      },
-      {
-        "level": 0,
-        "text": "Check mufflers",
-        "stage": null,
-        "i": 50
-      },
-      {
-        "level": 0,
-        "text": "Roll bar double smaller tube",
-        "stage": null,
-        "i": 51
-      },
-      {
-        "level": 0,
-        "text": "Sill trusses",
-        "stage": null,
-        "i": 52
-      },
-      {
-        "level": 0,
-        "text": "Roll bar gusset bars",
-        "stage": null,
-        "i": 53
-      },
-      {
-        "level": 0,
-        "text": "Downbars hidden in body",
-        "stage": null,
-        "i": 54
-      },
-      {
-        "level": 0,
-        "text": "Removable headbar cross piece",
-        "stage": null,
-        "i": 55
-      },
-      {
-        "level": 0,
-        "text": "Door bars, removable upper",
-        "stage": null,
-        "i": 56
-      },
-      {
-        "level": 0,
-        "text": "Race Day removable connectors",
-        "stage": null,
-        "i": 57
-      },
-      {
-        "level": 0,
-        "text": "Harness mounting points",
-        "stage": null,
-        "i": 58
-      },
-      {
-        "level": 0,
-        "text": "Complete convertible top",
-        "stage": null,
-        "i": 59
-      },
-      {
-        "level": 0,
-        "text": "Install convertible top, Dove",
-        "stage": null,
-        "i": 60
-      },
-      {
-        "level": 0,
-        "text": "Top leading edge secure to windscreen frame",
-        "stage": null,
-        "i": 61
-      },
-      {
-        "level": 0,
-        "text": "Verify HVAC unit, Install HVAC",
-        "stage": null,
-        "i": 62
-      },
-      {
-        "level": 0,
-        "text": "Install Dash",
-        "stage": null,
-        "i": 63
-      },
-      {
-        "level": 0,
-        "text": "Holley controller operates car",
-        "stage": null,
-        "i": 64
-      },
-      {
-        "level": 0,
-        "text": "Auxiliary screen decision",
-        "stage": null,
-        "i": 65
-      },
-      {
-        "level": 0,
-        "text": "Install seats",
-        "stage": null,
-        "i": 66
-      },
-      {
-        "level": 0,
-        "text": "Install glass and seals",
-        "stage": null,
-        "i": 67
-      },
-      {
-        "level": 0,
-        "text": "Interior original bench possibly fortified",
-        "stage": null,
-        "i": 68
-      },
-      {
-        "level": 0,
-        "text": "Custom wrap-around rear seat",
-        "stage": null,
-        "i": 69
-      },
-      {
-        "level": 0,
-        "text": "Purchase five-point harnesses",
-        "stage": null,
-        "i": 70
-      },
-      {
-        "level": 0,
-        "text": "Install five-point harnesses",
-        "stage": null,
-        "i": 71
-      },
-      {
-        "level": 0,
-        "text": "Trunk clean utilitarian finish",
-        "stage": null,
-        "i": 72
-      },
-      {
-        "level": 0,
-        "text": "Trunk upholstery",
-        "stage": null,
-        "i": 73
-      },
-      {
-        "level": 0,
-        "text": "Upholstery Dove with Gunmetal accents",
-        "stage": null,
-        "i": 74
-      },
-      {
-        "level": 0,
-        "text": "Audio, Omar suggestion",
-        "stage": null,
-        "i": 75
-      },
-      {
-        "level": 0,
-        "text": "C8 rollers paint decision vs new.",
-        "stage": null,
-        "i": 76
-      },
-      {
-        "level": 0,
-        "text": "Design centercaps",
-        "stage": null,
-        "i": 77
-      },
-      {
-        "level": 0,
-        "text": "Finalize installed work",
-        "stage": null,
-        "i": 78
-      },
-      {
-        "level": 0,
-        "text": "Test fuel system",
-        "stage": null,
-        "i": 79
-      },
-      {
-        "level": 0,
-        "text": "Test cooling system",
-        "stage": null,
-        "i": 80
-      },
-      {
-        "level": 0,
-        "text": "Test drivetrain",
-        "stage": null,
-        "i": 81
-      },
-      {
-        "level": 0,
-        "text": "Test twin turbos and intercoolers",
-        "stage": null,
-        "i": 82
-      },
-      {
-        "level": 0,
-        "text": "Test brakes",
-        "stage": null,
-        "i": 83
-      },
-      {
-        "level": 0,
-        "text": "Find tuner/Tune, Scot first stab",
-        "stage": null,
-        "i": 84
-      },
-      {
-        "level": 0,
-        "text": "Program five stance states",
-        "stage": null,
-        "i": 85
-      },
-      {
-        "level": 0,
-        "text": "Insurance and registration revival from PNO",
-        "stage": null,
-        "i": 86
-      },
-      {
-        "level": 0,
-        "text": "Initial test drive",
-        "stage": null,
-        "i": 87
-      },
-      {
-        "level": 0,
-        "text": "Pre-finish stress test - Might burn out tires",
-        "stage": null,
-        "i": 88
-      },
-      {
-        "level": 0,
-        "text": "Paint Midnight Blue, Dove, Gunmetal",
-        "stage": null,
-        "i": 89
-      },
-      {
-        "level": 0,
-        "text": "Gunmetal pinstriping engine compartment",
-        "stage": null,
-        "i": 90
-      },
-      {
-        "level": 0,
-        "text": "Conditionally complete, shakeout at shows.",
-        "stage": null,
-        "i": 91
-      },
-      {
-        "level": 0,
-        "text": "Final dial-in",
-        "stage": null,
-        "i": 92
-      },
-      {
-        "level": 0,
-        "text": "Confident road trip",
-        "stage": null,
-        "i": 93
-      },
-      {
-        "level": 0,
-        "text": "Complete fabrication of headlight lenses (subbed to Mark)",
-        "stage": "stage1",
-        "i": 94
-      },
-      {
-        "level": 0,
-        "text": "Fabricate headlight bezels",
-        "stage": "stage1",
-        "i": 95
-      },
-      {
-        "level": 0,
-        "text": "Complete intercooler intakes: smooth and border the intercooler plenums",
-        "stage": "stage1",
-        "i": 96
-      },
-      {
-        "level": 0,
-        "text": "Find intake filters to fit the scoop",
-        "stage": "stage1",
-        "i": 97
-      },
-      {
-        "level": 0,
-        "text": "Install intake filters",
-        "stage": "stage1",
-        "i": 98
-      },
-      {
-        "level": 0,
-        "text": "Shroud filters to the front scoop",
-        "stage": "stage1",
-        "i": 99
-      },
-      {
-        "level": 0,
-        "text": "Plumb filters to compressor intakes",
-        "stage": "stage1",
-        "i": 100
-      },
-      {
-        "level": 0,
-        "text": "Complete scoop fabrication",
-        "stage": "stage1",
-        "i": 101
-      },
-      {
-        "level": 0,
-        "text": "Install hood catches with pull cable",
-        "stage": "stage1",
-        "i": 102
-      },
-      {
-        "level": 0,
-        "text": "Correct and complete bumper",
-        "stage": "stage1",
-        "i": 103
-      },
-      {
-        "level": 0,
-        "text": "Mount bumper properly",
-        "stage": "stage1",
-        "i": 104
-      },
-      {
-        "level": 0,
-        "text": "Provide accurate and precise grille templates or drawings (Omar)",
-        "stage": "stage1",
-        "i": 105
-      },
-      {
-        "level": 0,
-        "text": "Receive and install grille panels designed by Scot",
-        "stage": "stage1",
-        "i": 106
-      },
-      {
-        "level": 0,
-        "text": "Complete welding of engine bay cage",
-        "stage": "stage2",
-        "i": 107
-      },
-      {
-        "level": 0,
-        "text": "Complete welding of in-cabin connection of engine bay struts to dash bar",
-        "stage": "stage2",
-        "i": 108
-      },
-      {
-        "level": 0,
-        "text": "Fabricate and install roll bar complex:",
-        "stage": "stage2",
-        "i": 109
-      },
-      {
-        "level": 1,
-        "text": "fully welded double-tube roll bar",
-        "stage": "stage2",
-        "i": 110
-      },
-      {
-        "level": 1,
-        "text": "Upper gussets doubling as grab bars",
-        "stage": "stage2",
-        "i": 111
-      },
-      {
-        "level": 1,
-        "text": "Removable head bar",
-        "stage": "stage2",
-        "i": 112
-      },
-      {
-        "level": 1,
-        "text": "Fully welded down bars",
-        "stage": "stage2",
-        "i": 113
-      },
-      {
-        "level": 0,
-        "text": "Fabricate and install sill trusses: five equilateral triangles, 8\" pitch, 1.25\"x0.120\" tube, lower chord 40 in + runners to dash and roll bars, height 8.18 in overall, kick-ups to dash and roll bars, fully welded.  Design TBR",
-        "stage": "stage2",
-        "i": 114
-      }
-    ],
-    "punchStages": [
-      {
-        "id": "stage1",
-        "title": "Stage 1 — Face of the car",
-        "status": "open",
-        "paidOn": null,
-        "toggleItem": 9001
-      },
-      {
-        "id": "stage2",
-        "title": "Stage 2 — Structural completion",
-        "status": "open",
-        "paidOn": null,
-        "toggleItem": 9002
-      }
+    "images": [
+     "Projects/20260412 three-quarter w roll bar.png",
+     "Projects/Rear 03 raw.jpg",
+     "Projects/20260412 Rear three quarter with navy top up.png"
     ]
+   },
+   "funnies": {
+    "title": "The Funnies",
+    "heroImage": "Projects/AI then, 2023 - found photo, pasted figure, a quote Bard only thought she said.jpg",
+    "images": [
+     "Projects/AI then, 2023 - found photo, pasted figure, a quote Bard only thought she said.jpg",
+     "Projects/AI now, 2026 - one generated photograph, face matched and graded, lettering set by hand.jpg"
+    ],
+    "description": "A collection of amusing items the build has picked up along the way. It opens with a then-and-now pair: the same joke, made by two generations of AI three years apart. Click either one and read its caption.",
+    "note": "Funnies is the then-and-now set: the June 30, 2023 Helen Mirren composite (Google Bard era) beside its Nov 27, 2026 remake: what the models learned in three years."
+   },
+   "history": {
+    "title": "Build Start & History",
+    "heroImage": "Projects/20220701 Arrival.JPG",
+    "images": [
+     "Projects/20220701 Arrival.JPG",
+     "Projects/20230315 Frame.jpg",
+     "Projects/20230315 Side.jpg",
+     "Projects/20240717 Underdash hoop.jpg",
+     "Projects/20241025 Dash in Car.jpg",
+     "Projects/20250327 Front wheel trial.jpg",
+     "Projects/20260408 In shop top & doors on.jpg",
+     "Projects/20260415 sheet metal cleco on.jpg",
+     "Projects/20260603 Engine bay truss bar.jpg",
+     "Projects/20261101 Bumper Three-quarter.jpg",
+     "Projects/20261218 Transferred to Double-O Garage.jpg"
+    ],
+    "description": "The build in photographs, in the order they were taken: the car as it arrived, the structure going in, the rollers under it while the work proceeds. The finished car lives in AI Concepts; these are the car as it stands."
+   }
   },
-  {
-    "id": "torky-t",
-    "title": "Torky-T",
-    "subtitle": "1923 Ford T-Bucket Roadster",
-    "thumb": "Projects/torky-t-hero.jpg",
+  "builderNotes": "Punch list: punchlist.html\n\nShow narrative (Scot, 2026-12-18):\nThis Caprice began July 2022 as a handshake: an agreement to build a car together, on an eighteen-month estimate. Life intervened on the builder's side, the timeline stretched, and eventually the project stalled out. Rather than let the car sit, it was moved to Double-O Garage in December 2026, where Omar's team will carry it across the finish line. Handshakes are how these cars start. The hard part is finishing them so they earn their stories.",
+  "punchList": [
+   {
+    "level": 0,
+    "text": "Review this list with Omar, I had AI compile items from my notes.",
+    "stage": null,
+    "i": 0
+   },
+   {
+    "level": 1,
+    "text": "So these items may not be complete, or current.",
+    "stage": null,
+    "i": 1
+   },
+   {
+    "level": 1,
+    "text": "Jack would say, \"We'll deal with it when we get there.\"  He never got there.",
+    "stage": null,
+    "i": 2
+   },
+   {
+    "level": 0,
+    "text": "Compare Omar's approach to Scot's",
+    "stage": null,
+    "i": 3
+   },
+   {
+    "level": 0,
+    "text": "Verify installed items one by one",
+    "stage": null,
+    "i": 4
+   },
+   {
+    "level": 1,
+    "text": "Engine and drivetrain: intake, driveshaft, center section, gear set",
+    "stage": null,
+    "i": 5
+   },
+   {
+    "level": 1,
+    "text": "Twin turbos plumbed with intercoolers",
+    "stage": null,
+    "i": 6
+   },
+   {
+    "level": 1,
+    "text": "Exhaust, cooling, fuel components",
+    "stage": null,
+    "i": 7
+   },
+   {
+    "level": 1,
+    "text": "Brakes",
+    "stage": null,
+    "i": 8
+   },
+   {
+    "level": 1,
+    "text": "Steering to column",
+    "stage": null,
+    "i": 9
+   },
+   {
+    "level": 1,
+    "text": "Airbags",
+    "stage": null,
+    "i": 10
+   },
+   {
+    "level": 1,
+    "text": "Engine bay down-bars, dash hoop",
+    "stage": null,
+    "i": 11
+   },
+   {
+    "level": 1,
+    "text": "Front bumper",
+    "stage": null,
+    "i": 12
+   },
+   {
+    "level": 1,
+    "text": "Electric accessories, alternator only belted",
+    "stage": null,
+    "i": 13
+   },
+   {
+    "level": 1,
+    "text": "All untested",
+    "stage": null,
+    "i": 14
+   },
+   {
+    "level": 0,
+    "text": "Parts inventory",
+    "stage": null,
+    "i": 15
+   },
+   {
+    "level": 1,
+    "text": "Air management components owned, not installed",
+    "stage": null,
+    "i": 16
+   },
+   {
+    "level": 1,
+    "text": "C8 rollers on car",
+    "stage": null,
+    "i": 17
+   },
+   {
+    "level": 1,
+    "text": "Original glass available",
+    "stage": null,
+    "i": 18
+   },
+   {
+    "level": 1,
+    "text": "HVAC unit possibly installed",
+    "stage": null,
+    "i": 19
+   },
+   {
+    "level": 1,
+    "text": "No full inventory exists",
+    "stage": null,
+    "i": 20
+   },
+   {
+    "level": 0,
+    "text": "Verify plastic and pot metal elimination extent",
+    "stage": null,
+    "i": 21
+   },
+   {
+    "level": 0,
+    "text": "Verify original glass",
+    "stage": null,
+    "i": 22
+   },
+   {
+    "level": 0,
+    "text": "Headlight enclosures fabrication",
+    "stage": null,
+    "i": 23
+   },
+   {
+    "level": 0,
+    "text": "Light fixtures, front",
+    "stage": null,
+    "i": 24
+   },
+   {
+    "level": 0,
+    "text": "Re-fit filters beside radiator",
+    "stage": null,
+    "i": 25
+   },
+   {
+    "level": 0,
+    "text": "Finish bumper and grille",
+    "stage": null,
+    "i": 26
+   },
+   {
+    "level": 0,
+    "text": "Downdraft diverter",
+    "stage": null,
+    "i": 27
+   },
+   {
+    "level": 0,
+    "text": "Finish attaching all body panels",
+    "stage": null,
+    "i": 28
+   },
+   {
+    "level": 0,
+    "text": "Shave door handles(?)  Probably not, flush mechanical handles.",
+    "stage": null,
+    "i": 29
+   },
+   {
+    "level": 0,
+    "text": "Mirrors decision - I don't like the stock nor anything I've seen so far.",
+    "stage": null,
+    "i": 30
+   },
+   {
+    "level": 1,
+    "text": "This is another of Jack's \"Later's\"",
+    "stage": null,
+    "i": 31
+   },
+   {
+    "level": 0,
+    "text": "Light fixtures, rear",
+    "stage": null,
+    "i": 32
+   },
+   {
+    "level": 0,
+    "text": "Cut-out exits, Tear drop in rocker",
+    "stage": null,
+    "i": 33
+   },
+   {
+    "level": 0,
+    "text": "Duct inlets (In my notes, not sure where)",
+    "stage": null,
+    "i": 34
+   },
+   {
+    "level": 0,
+    "text": "Verify steering column fit",
+    "stage": null,
+    "i": 35
+   },
+   {
+    "level": 0,
+    "text": "Steering column complete install check",
+    "stage": null,
+    "i": 36
+   },
+   {
+    "level": 0,
+    "text": "Verify bag air management component install",
+    "stage": null,
+    "i": 37
+   },
+   {
+    "level": 0,
+    "text": "Two 10-gallon extra tanks in trunk",
+    "stage": null,
+    "i": 38
+   },
+   {
+    "level": 0,
+    "text": "Manual tank valves",
+    "stage": null,
+    "i": 39
+   },
+   {
+    "level": 0,
+    "text": "Plumb extra tanks into fuel system",
+    "stage": null,
+    "i": 40
+   },
+   {
+    "level": 0,
+    "text": "Ultracapacitor under hood",
+    "stage": null,
+    "i": 41
+   },
+   {
+    "level": 0,
+    "text": "Lithium batteries in trunk",
+    "stage": null,
+    "i": 42
+   },
+   {
+    "level": 0,
+    "text": "Central X member decision",
+    "stage": null,
+    "i": 43
+   },
+   {
+    "level": 0,
+    "text": "Belly pan decision",
+    "stage": null,
+    "i": 44
+   },
+   {
+    "level": 0,
+    "text": "Front dam",
+    "stage": null,
+    "i": 45
+   },
+   {
+    "level": 0,
+    "text": "Rear diffusers",
+    "stage": null,
+    "i": 46
+   },
+   {
+    "level": 0,
+    "text": "Finish exhaust welding",
+    "stage": null,
+    "i": 47
+   },
+   {
+    "level": 0,
+    "text": "Exhaust cut-out tips",
+    "stage": null,
+    "i": 48
+   },
+   {
+    "level": 0,
+    "text": "Exhaust muffled tips",
+    "stage": null,
+    "i": 49
+   },
+   {
+    "level": 0,
+    "text": "Check mufflers",
+    "stage": null,
+    "i": 50
+   },
+   {
+    "level": 0,
+    "text": "Roll bar double smaller tube",
+    "stage": null,
+    "i": 51
+   },
+   {
+    "level": 0,
+    "text": "Sill trusses",
+    "stage": null,
+    "i": 52
+   },
+   {
+    "level": 0,
+    "text": "Roll bar gusset bars",
+    "stage": null,
+    "i": 53
+   },
+   {
+    "level": 0,
+    "text": "Downbars hidden in body",
+    "stage": null,
+    "i": 54
+   },
+   {
+    "level": 0,
+    "text": "Removable headbar cross piece",
+    "stage": null,
+    "i": 55
+   },
+   {
+    "level": 0,
+    "text": "Door bars, removable upper",
+    "stage": null,
+    "i": 56
+   },
+   {
+    "level": 0,
+    "text": "Race Day removable connectors",
+    "stage": null,
+    "i": 57
+   },
+   {
+    "level": 0,
+    "text": "Harness mounting points",
+    "stage": null,
+    "i": 58
+   },
+   {
+    "level": 0,
+    "text": "Complete convertible top",
+    "stage": null,
+    "i": 59
+   },
+   {
+    "level": 0,
+    "text": "Install convertible top, Dove",
+    "stage": null,
+    "i": 60
+   },
+   {
+    "level": 0,
+    "text": "Top leading edge secure to windscreen frame",
+    "stage": null,
+    "i": 61
+   },
+   {
+    "level": 0,
+    "text": "Verify HVAC unit, Install HVAC",
+    "stage": null,
+    "i": 62
+   },
+   {
+    "level": 0,
+    "text": "Install Dash",
+    "stage": null,
+    "i": 63
+   },
+   {
+    "level": 0,
+    "text": "Holley controller operates car",
+    "stage": null,
+    "i": 64
+   },
+   {
+    "level": 0,
+    "text": "Auxiliary screen decision",
+    "stage": null,
+    "i": 65
+   },
+   {
+    "level": 0,
+    "text": "Install seats",
+    "stage": null,
+    "i": 66
+   },
+   {
+    "level": 0,
+    "text": "Install glass and seals",
+    "stage": null,
+    "i": 67
+   },
+   {
+    "level": 0,
+    "text": "Interior original bench possibly fortified",
+    "stage": null,
+    "i": 68
+   },
+   {
+    "level": 0,
+    "text": "Custom wrap-around rear seat",
+    "stage": null,
+    "i": 69
+   },
+   {
+    "level": 0,
+    "text": "Purchase five-point harnesses",
+    "stage": null,
+    "i": 70
+   },
+   {
+    "level": 0,
+    "text": "Install five-point harnesses",
+    "stage": null,
+    "i": 71
+   },
+   {
+    "level": 0,
+    "text": "Trunk clean utilitarian finish",
+    "stage": null,
+    "i": 72
+   },
+   {
+    "level": 0,
+    "text": "Trunk upholstery",
+    "stage": null,
+    "i": 73
+   },
+   {
+    "level": 0,
+    "text": "Upholstery Dove with Gunmetal accents",
+    "stage": null,
+    "i": 74
+   },
+   {
+    "level": 0,
+    "text": "Audio, Omar suggestion",
+    "stage": null,
+    "i": 75
+   },
+   {
+    "level": 0,
+    "text": "C8 rollers paint decision vs new.",
+    "stage": null,
+    "i": 76
+   },
+   {
+    "level": 0,
+    "text": "Design centercaps",
+    "stage": null,
+    "i": 77
+   },
+   {
+    "level": 0,
+    "text": "Finalize installed work",
+    "stage": null,
+    "i": 78
+   },
+   {
+    "level": 0,
+    "text": "Test fuel system",
+    "stage": null,
+    "i": 79
+   },
+   {
+    "level": 0,
+    "text": "Test cooling system",
+    "stage": null,
+    "i": 80
+   },
+   {
+    "level": 0,
+    "text": "Test drivetrain",
+    "stage": null,
+    "i": 81
+   },
+   {
+    "level": 0,
+    "text": "Test twin turbos and intercoolers",
+    "stage": null,
+    "i": 82
+   },
+   {
+    "level": 0,
+    "text": "Test brakes",
+    "stage": null,
+    "i": 83
+   },
+   {
+    "level": 0,
+    "text": "Find tuner/Tune, Scot first stab",
+    "stage": null,
+    "i": 84
+   },
+   {
+    "level": 0,
+    "text": "Program five stance states",
+    "stage": null,
+    "i": 85
+   },
+   {
+    "level": 0,
+    "text": "Insurance and registration revival from PNO",
+    "stage": null,
+    "i": 86
+   },
+   {
+    "level": 0,
+    "text": "Initial test drive",
+    "stage": null,
+    "i": 87
+   },
+   {
+    "level": 0,
+    "text": "Pre-finish stress test - Might burn out tires",
+    "stage": null,
+    "i": 88
+   },
+   {
+    "level": 0,
+    "text": "Paint Midnight Blue, Dove, Gunmetal",
+    "stage": null,
+    "i": 89
+   },
+   {
+    "level": 0,
+    "text": "Gunmetal pinstriping engine compartment",
+    "stage": null,
+    "i": 90
+   },
+   {
+    "level": 0,
+    "text": "Conditionally complete, shakeout at shows.",
+    "stage": null,
+    "i": 91
+   },
+   {
+    "level": 0,
+    "text": "Final dial-in",
+    "stage": null,
+    "i": 92
+   },
+   {
+    "level": 0,
+    "text": "Confident road trip",
+    "stage": null,
+    "i": 93
+   },
+   {
+    "level": 0,
+    "text": "Complete fabrication of headlight lenses (subbed to Mark)",
+    "stage": "stage1",
+    "i": 94
+   },
+   {
+    "level": 0,
+    "text": "Fabricate headlight bezels",
+    "stage": "stage1",
+    "i": 95
+   },
+   {
+    "level": 0,
+    "text": "Complete intercooler intakes: smooth and border the intercooler plenums",
+    "stage": "stage1",
+    "i": 96
+   },
+   {
+    "level": 0,
+    "text": "Find intake filters to fit the scoop",
+    "stage": "stage1",
+    "i": 97
+   },
+   {
+    "level": 0,
+    "text": "Install intake filters",
+    "stage": "stage1",
+    "i": 98
+   },
+   {
+    "level": 0,
+    "text": "Shroud filters to the front scoop",
+    "stage": "stage1",
+    "i": 99
+   },
+   {
+    "level": 0,
+    "text": "Plumb filters to compressor intakes",
+    "stage": "stage1",
+    "i": 100
+   },
+   {
+    "level": 0,
+    "text": "Complete scoop fabrication",
+    "stage": "stage1",
+    "i": 101
+   },
+   {
+    "level": 0,
+    "text": "Install hood catches with pull cable",
+    "stage": "stage1",
+    "i": 102
+   },
+   {
+    "level": 0,
+    "text": "Correct and complete bumper",
+    "stage": "stage1",
+    "i": 103
+   },
+   {
+    "level": 0,
+    "text": "Mount bumper properly",
+    "stage": "stage1",
+    "i": 104
+   },
+   {
+    "level": 0,
+    "text": "Provide accurate and precise grille templates or drawings (Omar)",
+    "stage": "stage1",
+    "i": 105
+   },
+   {
+    "level": 0,
+    "text": "Receive and install grille panels designed by Scot",
+    "stage": "stage1",
+    "i": 106
+   },
+   {
+    "level": 0,
+    "text": "Complete welding of engine bay cage",
+    "stage": "stage2",
+    "i": 107
+   },
+   {
+    "level": 0,
+    "text": "Complete welding of in-cabin connection of engine bay struts to dash bar",
+    "stage": "stage2",
+    "i": 108
+   },
+   {
+    "level": 0,
+    "text": "Fabricate and install roll bar complex:",
+    "stage": "stage2",
+    "i": 109
+   },
+   {
+    "level": 1,
+    "text": "fully welded double-tube roll bar",
+    "stage": "stage2",
+    "i": 110
+   },
+   {
+    "level": 1,
+    "text": "Upper gussets doubling as grab bars",
+    "stage": "stage2",
+    "i": 111
+   },
+   {
+    "level": 1,
+    "text": "Removable head bar",
+    "stage": "stage2",
+    "i": 112
+   },
+   {
+    "level": 1,
+    "text": "Fully welded down bars",
+    "stage": "stage2",
+    "i": 113
+   },
+   {
+    "level": 0,
+    "text": "Fabricate and install sill trusses: five equilateral triangles, 8\" pitch, 1.25\"x0.120\" tube, lower chord 40 in + runners to dash and roll bars, height 8.18 in overall, kick-ups to dash and roll bars, fully welded.  Design TBR",
+    "stage": "stage2",
+    "i": 114
+   }
+  ],
+  "punchStages": [
+   {
+    "id": "stage1",
+    "title": "Stage 1 \u2014 Face of the car",
+    "status": "open",
+    "paidOn": null,
+    "toggleItem": 9001
+   },
+   {
+    "id": "stage2",
+    "title": "Stage 2 \u2014 Structural completion",
+    "status": "open",
+    "paidOn": null,
+    "toggleItem": 9002
+   }
+  ]
+ },
+ {
+  "id": "torky-t",
+  "title": "Torky-T",
+  "subtitle": "Did we find an old racer from back in the day?",
+  "thumb": "Projects/torky-t-hero.jpg",
+  "heroImage": "Projects/torky-t-hero.jpg",
+  "image": "Projects/torky-t-hero.jpg",
+  "narrative": [
+   "Ty found this car the old way, talking to some guy at a bar, and championed going into the project together, which means Omar refurbishing and updating it at Double-O. On 16 February 2025 we had it exhumed from storage and unloaded into Omar's shop that same day. It is registered in both our names.",
+   "Disassembly keeps turning up clues. We suspect the car was around in the time of Brotherhood Raceway on Terminal Island. The body is the old fiberglass type ordered from the back of Hot Rod Magazine, and the engine and transmission seem to date from then. The carburetor is an old Quick Fuel racing carb, apparently a replacement for a badly modified Holley that came in the parts boxes. The kicker is the spark, a Vertex magneto. On the back of the brass firewall are notes on an engine rebuild in 2014. Did we find an old racer from back in the day? The evidence keeps leaning that way.",
+   "This is exactly the car Rat Fink would drive, so I designed and ordered monster pedals and intake butterflies for it. The finish plan is refrigerator white with white marine vinyl upholstery. It is a little body, so if a buyer wants another color, repainting it is not much money. I toy with an applied film Rat Fink image, with no current plans beyond that. We intend to sell it while we drive it for fun."
+  ],
+  "specifications": {
+   "Year": "1923",
+   "Make": "Ford",
+   "Model": "T-Bucket Roadster",
+   "Body": "Vintage fiberglass, Hot Rod Magazine era type",
+   "Engine": "Chevrolet 350 small block, possibly slightly higher compression and cleanup bore",
+   "Carburetor": "Quick Fuel 750 (TBV)",
+   "Ignition": "Vertex magneto",
+   "Transmission": "TH350 automatic",
+   "Rear Axle": "Ford 9-inch",
+   "Exhaust": "Swept headers into side pipes",
+   "Front Tires": "BFGoodrich Radial T/A 215/65R15 (TBV, sidewall to verify)",
+   "Rear Tires": "Mickey Thompson 29x18.5LT15",
+   "Finish": "Refrigerator white, white marine vinyl upholstery"
+  },
+  "subGalleries": {
+   "history": {
+    "title": "Build History",
+    "heroImage": "Projects/torky-history-tomb.jpg",
+    "description": "From Torky's Tomb to white marine vinyl. Pedal art and butterfly appliques live at the end of this section.",
+    "images": [
+     {
+      "url": "Projects/torky-history-tomb.jpg",
+      "caption": "Torky's Tomb, exhumation day, 2025-02-16"
+     },
+     {
+      "url": "Projects/torky-history-first-clear-look.jpg",
+      "caption": "First clear look, 2025-02-16"
+     },
+     {
+      "url": "Projects/torky-history-tow-truck.jpg",
+      "caption": "Loading on the tow truck, night of 2025-02-16"
+     },
+     {
+      "url": "Projects/torky-history-just-delivered.jpg",
+      "caption": "Just delivered to Omar's shop, 2025-02-16"
+     },
+     {
+      "url": "Projects/torky-history-in-garage.jpg",
+      "caption": "In the garage, crew inspecting, 2025-02-16"
+     },
+     {
+      "url": "Projects/torky-history-cab-off.jpg",
+      "caption": "Cab off, bare chassis, 2025-02-21"
+     },
+     {
+      "url": "Projects/torky-history-saul-sanding.jpg",
+      "caption": "Saul sanding the body, 2025-02-21"
+     },
+     {
+      "url": "Projects/torky-history-primed.jpg",
+      "caption": "Body in primer, 2025-02-22"
+     },
+     {
+      "url": "Projects/torky-history-firewall-notes.jpg",
+      "caption": "Brass firewall rebuild notes, rebuilt in 2014"
+     },
+     {
+      "url": "Projects/torky-history-on-display.jpg",
+      "caption": "White body back on, on display, 2025-05-28"
+     },
+     {
+      "url": "Projects/torky-history-dash-first-cut.jpg",
+      "caption": "Metal dash, first cut, 2025-09-17"
+     },
+     {
+      "url": "Projects/torky-history-dash-mocked-up.jpg",
+      "caption": "Metal dash mocked up, 2026-02-04"
+     },
+     {
+      "url": "Projects/torky-history-mag-disassembled.jpg",
+      "caption": "Magneto disassembled, 2026-03-19"
+     },
+     {
+      "url": "Projects/torky-history-carb-rebuild.jpg",
+      "caption": "Quick Fuel carb rebuild begins, 2026-05-07"
+     },
+     {
+      "url": "Projects/torky-history-carb-back-on.jpg",
+      "caption": "Carb back on the engine, 2026-05-20"
+     },
+     {
+      "url": "Projects/torky-history-winged-cap.jpg",
+      "caption": "Winged radiator cap, 2026-06-01"
+     },
+     {
+      "url": "Projects/torky-history-upholstery.jpg",
+      "caption": "Upholstery done, white marine vinyl, 2026-06-20"
+     },
+     {
+      "url": "Projects/torky-history-stop-pedal.png",
+      "caption": "Stop, final pedal art"
+     },
+     {
+      "url": "Projects/torky-history-go-pedal.png",
+      "caption": "Go, final pedal art"
+     },
+     {
+      "url": "Projects/torky-history-butterfly-gasser.png",
+      "caption": "Mr. Gasser, butterfly applique art"
+     },
+     {
+      "url": "Projects/torky-history-butterfly-drag-nut.png",
+      "caption": "Drag Nut, butterfly applique art, color original"
+     }
+    ]
+   },
+   "funnies": {
+    "title": "The Funnies",
+    "heroImage": "Projects/torky-funnies-magneto.jpg",
+    "images": [
+     {
+      "url": "Projects/torky-funnies-magneto.jpg",
+      "caption": "Characters working on the Magneto. ZAP-ITOS! CRACKLE-OJO!"
+     },
+     {
+      "url": "Projects/torky-funnies-drag-weirdo.jpg",
+      "caption": "Drag Weirdo"
+     }
+    ]
+   },
+   "concepts": {
+    "title": "AI Concepts",
     "heroImage": "Projects/torky-t-hero.jpg",
-    "image": "Projects/torky-t-hero.jpg",
-    "narrative": [
-      "Constructed with a vintage fiberglass body, Small Block Chevrolet engine with a Vertex magneto ignition system, TH350 transmission, and Ford 9-inch rear axle."
-    ],
-    "specifications": {
-      "Year": "1923",
-      "Make": "Ford",
-      "Model": "T-Bucket Roadster",
-      "Engine": "Small Block Chevrolet V8",
-      "Ignition": "Vertex Magneto System",
-      "Transmission": "TH350 Automatic",
-      "Rear Axle": "Ford 9-inch",
-      "Tires": "Mickey Thompson 29x18.5LT15 Rear"
-    },
-    "subGalleries": {
-      "concepts": {
-        "title": "AI Concepts",
-        "heroImage": "Projects/torky-t-hero.jpg",
-        "images": [
-          "Projects/torky-t-hero.jpg"
-        ]
-      },
-      "funnies": {
-        "title": "The Funnies",
-        "heroImage": "Projects/torky-t-hero.jpg",
-        "images": [
-          "Projects/torky-t-hero.jpg"
-        ]
-      },
-      "history": {
-        "title": "Build Start & History",
-        "heroImage": "Projects/garage-find.jpg",
-        "images": [
-          "Projects/garage-find.jpg",
-          "Projects/shop-delivery.jpg",
-          "Projects/brake-front.jpg",
-          "Projects/brake-rear.jpg",
-          "Projects/magneto-bench.jpg",
-          "Projects/magneto-test.mp4"
-        ]
-      }
-    },
-    "builderNotes": "• Fix brakes, completely (Edwin's test drive suggests this is done; needs verification)\n• Fab and install fan shroud, then fan (fab started)\n• Modify and install radiator reservoir (reservoir modified)\n• Install pedal pads (ordered 4 Nov, delivered 9 Nov; appliques 11 Nov)\n• Fab butterfly linkage and install butterflies\n• Fix tire leak (stated complete, needs validation)\n• Install windshield\n• Fab and install windshield top brass\n• Check for correct operation of all gauges\n• Check magneto kill switch operation\n• Check magneto hold-down bolt and mech tach output\n• Spec and install side mirrors\n• Complete upholstery\n• What else?\n• Make shiny and 'appealing'"
-  },
-  {
-    "id": "scapegoat",
-    "title": "Project ScapeGoat",
-    "subtitle": "1968 Pontiac Street & Strip Outlaw Drag Car",
-    "thumb": "Projects/ScapeGoat rear widened split bumper.jpg",
-    "heroImage": "Projects/ScapeGoat rear widened split bumper.jpg",
-    "image": "Projects/ScapeGoat rear widened split bumper.jpg",
-    "narrative": [
-      "Project ScapeGoat transforms a 1968 Pontiac into a full street-and-strip outlaw drag car, built as the high-horsepower outlaw counterpart to its factory-bodied 'Body Brother' restomod.",
-      "The build started in October 2026 at the chassis. The central X-member was started on Oct 14 and mocked up on Oct 21. The driveshaft retainer hoops came fresh off the new bender on Oct 23, and the center shaft retainer cage was under construction by Nov 7, its plate plasma-cut on Nov 11. The rear frame is still unmodified: the 1-inch notch comes later, cut clear of the frame's CON-VIN stamp zone, and the wide rear tires get covered by moving the rear fenders' outer sheet metal out, not flares. The drivetrain is decided (built 6.2L L94, T56 Magnum, Ford 9-inch) and the hunt for the engine and gearbox is live. The car's Alpine Blue is confirmed by original paint still on the body; its VIN is still unknown, narrowed to the 242378Z1346xx block."
-    ],
-    "specifications": {
-      "Year": "1968",
-      "Make": "Pontiac",
-      "Model": "Outlaw Drag Car",
-      "Engine": "Built 6.2L L94 V8 (VVT & DOD Delete)",
-      "Transmission": "Tremec T56 Magnum 6-Speed (2.66:1 First Gear / QuickTime RM-6037 Bellhousing)",
-      "Drivetrain": "4.0-inch Aluminum Driveshaft / Weld ProStar 15x15 Rear Wheels",
-      "Chassis": "Custom central X-member (in fabrication); 1-inch frame rail notch planned, clear of the CON-VIN stamp zone",
-      "Management": "Holley Terminator X MAX ECU",
-      "Badge": "Laser-Cut Stainless 'SCAPEGOAT' Grille Badge"
-    },
-    "subGalleries": {
-      "concepts": {
-        "title": "AI Concepts",
-        "heroImage": "Projects/ScapeGoat rear widened split bumper.jpg",
-        "images": [
-          "Projects/ScapeGoat Foldout.jpg",
-          "Projects/ScapeGoat at the car show.jpg",
-          "Projects/ScapeGoat rear widened split bumper.jpg"
-        ]
-      },
-      "funnies": {
-        "title": "The Funnies",
-        "heroImage": "Projects/Stuffing Slicks.jpg",
-        "images": [
-          "Projects/Stuffing Slicks.jpg",
-          "Projects/ScapeGoat at the Granary.jpg",
-          "Projects/Omar as passenger in ScapeGoat on the blvd..jpg"
-        ]
-      },
-      "history": {
-        "title": "Build Start & History",
-        "heroImage": "Projects/20261021 X-member mock-up 01.jpg",
-        "images": [
-          "Projects/20261021 X-member mock-up 01.jpg",
-          "Projects/20261014 X-member start.jpg",
-          "Projects/20261023 shaft retainer hoops fresh off new bender.jpg",
-          "Projects/20261107 Scapegoat driveshaft retainer cage under construction.jpg",
-          "Projects/20261111 Scapegoat retainer cage plasma cuts.jpg"
-        ]
-      }
-    },
-    "builderNotes": "• Fab and install X-member (fab started)\n• Measure for fab of bottom plate to shaft cage (started)\n• Install shock mounts\n• Paint chassis\n• Prep inner spaces of chassis\n• Install motor mounts\n• Install mock block?\n• Acquire/install T56?\n• Acquire/install suspension?\n• Complete stripping interior metal?\n• Design/order/install interior panels?\n  – Woven-wire mesh door panel idea, decision deferred to the door stage (reference photo below)\n• Wedge rear fenders?\n• Design/order/install NACA ducts?\n• Finish and weld in the retainer cage\n• Notch and box the frame",
-    "builderImages": [
-      "Projects/ScapeGoat mesh door panel reference.jpg"
+    "images": [
+     "Projects/torky-t-hero.jpg"
     ]
+   }
   },
-  {
-    "id": "not-for-higher",
-    "title": "Project 'Not for Higher'",
-    "subtitle": "1952 GMC Cab-Over-Engine on 2008 Ram 5500 Chassis",
-    "thumb": "Projects/3 quarter view with push bar and fairing pinstriping 01.jpg",
+  "builderNotes": "Punch list: punchlist.html?id=torky-t\n\nStage 1 test drive and Stage 2 drive confidently locally are billable events. Final is warranty work, period 8% of total time in shop at delivery of stage 2.",
+  "punchList": [
+   {
+    "level": 0,
+    "text": "Fix brakes, completely",
+    "stage": "stage1",
+    "i": 0
+   },
+   {
+    "level": 0,
+    "text": "Fab and install fan shroud, then fan",
+    "stage": "stage1",
+    "i": 1
+   },
+   {
+    "level": 0,
+    "text": "Modify and install radiator reservoir",
+    "stage": "stage1",
+    "i": 2
+   },
+   {
+    "level": 0,
+    "text": "Install pedal pads",
+    "stage": "stage1",
+    "i": 3
+   },
+   {
+    "level": 1,
+    "text": "Ordered 2026-11-04, delivered 2026-11-09, appliques 2026-11-11",
+    "stage": "stage1",
+    "i": 4
+   },
+   {
+    "level": 0,
+    "text": "Fab and install steering column support",
+    "stage": "stage1",
+    "i": 5
+   },
+   {
+    "level": 0,
+    "text": "Order Butterfly valves.",
+    "stage": "stage1",
+    "i": 6
+   },
+   {
+    "level": 0,
+    "text": "Fab butterfly linkage and install butterflies",
+    "stage": "stage1",
+    "i": 7
+   },
+   {
+    "level": 0,
+    "text": "Fix tire leak",
+    "stage": "stage1",
+    "i": 8
+   },
+   {
+    "level": 0,
+    "text": "Install windshield",
+    "stage": "stage1",
+    "i": 9
+   },
+   {
+    "level": 0,
+    "text": "Fab and install windshield top brass",
+    "stage": "stage1",
+    "i": 10
+   },
+   {
+    "level": 0,
+    "text": "Find, spec, and install side mirrors",
+    "stage": "stage1",
+    "i": 11
+   },
+   {
+    "level": 0,
+    "text": "Find and install good door hinges",
+    "stage": "stage1",
+    "i": 12
+   },
+   {
+    "level": 0,
+    "text": "Find and install door latch and handle",
+    "stage": "stage1",
+    "i": 13
+   },
+   {
+    "level": 0,
+    "text": "Check for correct operation of all gauges",
+    "stage": "stage1",
+    "i": 14
+   },
+   {
+    "level": 0,
+    "text": "Install new Magneto ignition switch",
+    "stage": "stage1",
+    "i": 15
+   },
+   {
+    "level": 0,
+    "text": "Fab and install turn signal circuit",
+    "stage": "stage1",
+    "i": 16
+   },
+   {
+    "level": 0,
+    "text": "Check magneto hold-down bolt and mech tach output",
+    "stage": "stage1",
+    "i": 17
+   },
+   {
+    "level": 0,
+    "text": "Shop testing complete",
+    "stage": "stage1",
+    "i": 18
+   },
+   {
+    "level": 0,
+    "text": "Drive for test (A few days with us)",
+    "stage": "stage1",
+    "i": 19
+   },
+   {
+    "level": 0,
+    "text": "Complete upholstery",
+    "stage": "stage2",
+    "i": 20
+   },
+   {
+    "level": 0,
+    "text": "Modify gauge bezels to appear brass",
+    "stage": "stage2",
+    "i": 21
+   },
+   {
+    "level": 0,
+    "text": "Fix anything found on test drive",
+    "stage": "stage2",
+    "i": 22
+   },
+   {
+    "level": 0,
+    "text": "Make shiny and 'appealing'",
+    "stage": "stage2",
+    "i": 23
+   },
+   {
+    "level": 1,
+    "text": "Everything painted, polished, and correct finish.",
+    "stage": "stage2",
+    "i": 24
+   },
+   {
+    "level": 0,
+    "text": "Fix what is found in driving (Period = 8% of total time in shop at delivery of stage 2)",
+    "stage": "final",
+    "i": 25
+   },
+   {
+    "level": 0,
+    "text": "TBD",
+    "stage": "addendums",
+    "i": 26
+   },
+   {
+    "level": 0,
+    "text": "TBD",
+    "stage": "change-orders",
+    "i": 27
+   }
+  ],
+  "punchStages": [
+   {
+    "id": "stage1",
+    "title": "Stage 1 \u2014 Test drive",
+    "status": "open",
+    "paidOn": null,
+    "toggleItem": 9001
+   },
+   {
+    "id": "stage2",
+    "title": "Stage 2 \u2014 Drive confidently locally",
+    "status": "open",
+    "paidOn": null,
+    "toggleItem": 9002
+   },
+   {
+    "id": "final",
+    "title": "Final \u2014 Warranty",
+    "status": "open",
+    "paidOn": null,
+    "toggleItem": 9003
+   },
+   {
+    "id": "addendums",
+    "title": "Addendums",
+    "status": "open",
+    "paidOn": null,
+    "toggleItem": 9004
+   },
+   {
+    "id": "change-orders",
+    "title": "Change Orders",
+    "status": "open",
+    "paidOn": null,
+    "toggleItem": 9005
+   }
+  ]
+ },
+ {
+  "id": "scapegoat",
+  "title": "Project ScapeGoat",
+  "subtitle": "1968 Pontiac Street & Strip Outlaw Drag Car",
+  "thumb": "Projects/ScapeGoat rear widened split bumper.jpg",
+  "heroImage": "Projects/ScapeGoat rear widened split bumper.jpg",
+  "image": "Projects/ScapeGoat rear widened split bumper.jpg",
+  "narrative": [
+   "Project ScapeGoat transforms a 1968 Pontiac into a full street-and-strip outlaw drag car, built as the high-horsepower outlaw counterpart to its factory-bodied 'Body Brother' restomod.",
+   "The build started in October 2026 at the chassis. The central X-member was started on Oct 14 and mocked up on Oct 21. The driveshaft retainer hoops came fresh off the new bender on Oct 23, and the center shaft retainer cage was under construction by Nov 7, its plate plasma-cut on Nov 11. The rear frame is still unmodified: the 1-inch notch comes later, cut clear of the frame's CON-VIN stamp zone, and the wide rear tires get covered by moving the rear fenders' outer sheet metal out, not flares. The drivetrain is decided (built 6.2L L94, T56 Magnum, Ford 9-inch) and the hunt for the engine and gearbox is live. The car's Alpine Blue is confirmed by original paint still on the body; its VIN is still unknown, narrowed to the 242378Z1346xx block."
+  ],
+  "specifications": {
+   "Year": "1968",
+   "Make": "Pontiac",
+   "Model": "Outlaw Drag Car",
+   "Engine": "Built 6.2L L94 V8 (VVT & DOD Delete)",
+   "Transmission": "Tremec T56 Magnum 6-Speed (2.66:1 First Gear / QuickTime RM-6037 Bellhousing)",
+   "Drivetrain": "4.0-inch Aluminum Driveshaft / Weld ProStar 15x15 Rear Wheels",
+   "Chassis": "Custom central X-member (in fabrication); 1-inch frame rail notch planned, clear of the CON-VIN stamp zone",
+   "Management": "Holley Terminator X MAX ECU",
+   "Badge": "Laser-Cut Stainless 'SCAPEGOAT' Grille Badge"
+  },
+  "subGalleries": {
+   "concepts": {
+    "title": "AI Concepts",
+    "heroImage": "Projects/ScapeGoat rear widened split bumper.jpg",
+    "images": [
+     "Projects/ScapeGoat Foldout.jpg",
+     "Projects/ScapeGoat at the car show.jpg",
+     "Projects/ScapeGoat rear widened split bumper.jpg"
+    ]
+   },
+   "funnies": {
+    "title": "The Funnies",
+    "heroImage": "Projects/Stuffing Slicks.jpg",
+    "images": [
+     "Projects/Stuffing Slicks.jpg",
+     "Projects/ScapeGoat at the Granary.jpg",
+     "Projects/Omar as passenger in ScapeGoat on the blvd..jpg"
+    ]
+   },
+   "history": {
+    "title": "Build Start & History",
+    "heroImage": "Projects/20261021 X-member mock-up 01.jpg",
+    "images": [
+     "Projects/20261021 X-member mock-up 01.jpg",
+     "Projects/20261014 X-member start.jpg",
+     "Projects/20261023 shaft retainer hoops fresh off new bender.jpg",
+     "Projects/20261107 Scapegoat driveshaft retainer cage under construction.jpg",
+     "Projects/20261111 Scapegoat retainer cage plasma cuts.jpg"
+    ]
+   }
+  },
+  "builderNotes": "\u2022 Fab and install X-member (fab started)\n\u2022 Measure for fab of bottom plate to shaft cage (started)\n\u2022 Install shock mounts\n\u2022 Paint chassis\n\u2022 Prep inner spaces of chassis\n\u2022 Install motor mounts\n\u2022 Install mock block?\n\u2022 Acquire/install T56?\n\u2022 Acquire/install suspension?\n\u2022 Complete stripping interior metal?\n\u2022 Design/order/install interior panels?\n  \u2013 Woven-wire mesh door panel idea, decision deferred to the door stage (reference photo below)\n\u2022 Wedge rear fenders?\n\u2022 Design/order/install NACA ducts?\n\u2022 Finish and weld in the retainer cage\n\u2022 Notch and box the frame",
+  "builderImages": [
+   "Projects/ScapeGoat mesh door panel reference.jpg"
+  ]
+ },
+ {
+  "id": "not-for-higher",
+  "title": "Project 'Not for Higher'",
+  "subtitle": "1952 GMC Cab-Over-Engine on 2008 Ram 5500 Chassis",
+  "thumb": "Projects/3 quarter view with push bar and fairing pinstriping 01.jpg",
+  "heroImage": "Projects/3 quarter view with push bar and fairing pinstriping 01.jpg",
+  "image": "Projects/3 quarter view with push bar and fairing pinstriping 01.jpg",
+  "narrative": [
+   "Project 'Not for Higher' grafts a 1952 GMC Cab-Over-Engine body onto a 2008 Ram 5500 chassis, powered by a 2007.5 6.7L Cummins diesel with a single 10mm stroker CP3 injection pump, stock Bosch connector tubes, compound turbos with an electronic wastegate, rear-hinged suicide doors, and a custom digital telemetry monitor."
+  ],
+  "specifications": {
+   "Year": "1952 / 2008",
+   "Make": "GMC / Ram",
+   "Model": "Not for Higher Crew Cab COE",
+   "Engine": "2007.5 6.7L Cummins Diesel (Single 10mm Stroker CP3 / Stock Connector Tubes)",
+   "Fuel System": "FASS 165gph Lift Pump / 100% Over Injectors / Pressure Relief Valve Shim Kit",
+   "Induction": "Compound Turbos with Electronic Wastegate",
+   "Chassis": "2008 Ram 5500 Frame with Rear-Hinged Suicide Doors",
+   "Electronics": "Waveshare 10.1-inch ESP32-P4 Touch LCD / Edge Insight CTS3 / 5-Camera Mobile DVR"
+  },
+  "subGalleries": {
+   "concepts": {
+    "title": "AI Concepts",
     "heroImage": "Projects/3 quarter view with push bar and fairing pinstriping 01.jpg",
-    "image": "Projects/3 quarter view with push bar and fairing pinstriping 01.jpg",
-    "narrative": [
-      "Project 'Not for Higher' grafts a 1952 GMC Cab-Over-Engine body onto a 2008 Ram 5500 chassis, powered by a 2007.5 6.7L Cummins diesel with a single 10mm stroker CP3 injection pump, stock Bosch connector tubes, compound turbos with an electronic wastegate, rear-hinged suicide doors, and a custom digital telemetry monitor."
-    ],
-    "specifications": {
-      "Year": "1952 / 2008",
-      "Make": "GMC / Ram",
-      "Model": "Not for Higher Crew Cab COE",
-      "Engine": "2007.5 6.7L Cummins Diesel (Single 10mm Stroker CP3 / Stock Connector Tubes)",
-      "Fuel System": "FASS 165gph Lift Pump / 100% Over Injectors / Pressure Relief Valve Shim Kit",
-      "Induction": "Compound Turbos with Electronic Wastegate",
-      "Chassis": "2008 Ram 5500 Frame with Rear-Hinged Suicide Doors",
-      "Electronics": "Waveshare 10.1-inch ESP32-P4 Touch LCD / Edge Insight CTS3 / 5-Camera Mobile DVR"
-    },
-    "subGalleries": {
-      "concepts": {
-        "title": "AI Concepts",
-        "heroImage": "Projects/3 quarter view with push bar and fairing pinstriping 01.jpg",
-        "images": [
-          "Projects/3 quarter view with push bar and fairing pinstriping 01.jpg"
-        ]
-      },
-      "funnies": {
-        "title": "The Funnies",
-        "heroImage": "Projects/NfH vs HellCat.jpg",
-        "images": [
-          "Projects/NfH vs HellCat.jpg",
-          "Projects/Bringing ScapeGoat.jpg"
-        ]
-      },
-      "history": {
-        "title": "Build Start & History",
-        "heroImage": "Projects/Overhead.jpg",
-        "images": [
-          "Projects/Overhead.jpg",
-          "Projects/COE on temp frame.jpg"
-        ]
-      }
-    },
-    "builderNotes": "• Receive and install the fuel rail pressure shims (stated received, lost in the shop. Again.)\n• R&R the thermistor throwing the code: Mopar 56041053 battery temperature sensor. Reference: https://www.youtube.com/watch?v=Cz0ImX2UsBo&t=136s and https://www.youtube.com/watch?v=ORFNVWPlzV8\n• R&R hydraulics\n• So much more"
+    "images": [
+     "Projects/3 quarter view with push bar and fairing pinstriping 01.jpg"
+    ]
+   },
+   "funnies": {
+    "title": "The Funnies",
+    "heroImage": "Projects/NfH vs HellCat.jpg",
+    "images": [
+     "Projects/NfH vs HellCat.jpg",
+     "Projects/Bringing ScapeGoat.jpg"
+    ]
+   },
+   "history": {
+    "title": "Build Start & History",
+    "heroImage": "Projects/Overhead.jpg",
+    "images": [
+     "Projects/Overhead.jpg",
+     "Projects/COE on temp frame.jpg"
+    ]
+   }
   },
-  {
-    "id": "reiver",
-    "title": "Project Reiver, The Corner Thief",
-    "subtitle": "Morris Mini 850 Mk I AWD Cornering Car (Shell Believed 1962, Paper VIN About 1963)",
-    "thumb": "Projects/Reiver flared in Blue & Teal chameleon.jpg",
+  "builderNotes": "\u2022 Receive and install the fuel rail pressure shims (stated received, lost in the shop. Again.)\n\u2022 R&R the thermistor throwing the code: Mopar 56041053 battery temperature sensor. Reference: https://www.youtube.com/watch?v=Cz0ImX2UsBo&t=136s and https://www.youtube.com/watch?v=ORFNVWPlzV8\n\u2022 R&R hydraulics\n\u2022 So much more"
+ },
+ {
+  "id": "reiver",
+  "title": "Project Reiver, The Corner Thief",
+  "subtitle": "Morris Mini 850 Mk I AWD Cornering Car (Shell Believed 1962, Paper VIN About 1963)",
+  "thumb": "Projects/Reiver flared in Blue & Teal chameleon.jpg",
+  "heroImage": "Projects/Reiver flared in Blue & Teal chameleon.jpg",
+  "image": "Projects/Reiver flared in Blue & Teal chameleon.jpg",
+  "narrative": [
+   "The shell came home almost on impulse. It appeared on OfferUp one morning, Omar ran a lowball at the sellers, and it was theirs that afternoon, a couple of miles away, small enough to fit in the back of a pickup. The floor was already cut out, known before the purchase: a detriment to a restorer and perfect for this build, since the floor pan comes out anyway and the shell is a non-structural skin. The sheet metal was in surprisingly good shape. Everything missing was something he would not use anyway, and everything he wanted was straight, whole, and clean. The glass was out of the car but present, the windshield leaning nearby: he owns the glass set.",
+   "The name began as a job description. He wanted the shell to be a corner terror, riffed that into The Corner Thief, then hunted down some appropriate colour for it, and research provided the Reivers: Scottish border raiders that the English called thieves. Thief is the English word for what the reivers were. The name became a character, and history supplied the root.",
+   "The movie in his head is canyon, coast, urban, and mountain curves: taking acute corners that move internal organs to the side and dog legs at speed, then polished and shiny at the car show, gathering oohs and aahs from the engine display. Two jokes ride along: enduring the 'I had this exact car in High School' crowd, and parking next to current Minis so as to make them look like Denalis.",
+   "This is a cornering car, not a drag car, and the build follows from that. The Super Fast Minis kit set, MTB2 front package, AWD rear subframe, and 6-point cage, is integrated by a fabricated 2x3 base frame with a propshaft tunnel, bracing, and connections, and the shell is a non-structural skin. The target is about 3 lb/hp, with the driveline as the fuse and the structure built to hold whatever the engine makes. Form follows function, just don't hide the turbo: the wow is the density, kept clean, everything fits, everything visible.",
+   "The queue is stated plainly: the build order is open in the Projects section, T-Bucket, ScapeGoat, Midnight Caprice, Not for Higher, then Reiver, with Trips and Juke Joint waiting to join the queue. The shell and the ideas are in hand, and three or four builds stand ahead of it. That could be years. The roadmap in the Members Only notes is the plan in waiting."
+  ],
+  "specifications": {
+   "Brakes": "Wilwood, largest discs that fit",
+   "Build Order": "After T-Bucket, ScapeGoat, Midnight Caprice, Not for Higher; Trips and Juke Joint waiting to join the queue",
+   "Bumpers": "TBR, a design brief balancing utility, weight, and appearance",
+   "Chassis": "Fabricated 2x3 base frame with propshaft tunnel, bracing, and connections, integrating the Super Fast Minis kit set; the shell is a non-structural skin",
+   "Driveshafts": "Custom-length hybrid shafts, SBXM inner with upgraded Mini/Austin outer; rated shafts TBD, procurement",
+   "Electronics": "Haltech Elite 1500: boost by gear, launch control, traction control",
+   "Engine": "CR-VTEC: CR-V donor B20 block, sleeved for boost, with B16A head",
+   "Finish": "Blue/teal chameleon with Scottish Saltire roof graphic",
+   "Induction": "Turbocharged; turbo count TBR, single is the packaging reality and twins a musing",
+   "Interior": "Glass, upholstery, supportive bucket seats, heater/defroster, wipers, carpet, clever partial sound deadening, small electric A/C, modest audio; rear bench and spare wheel out",
+   "Make": "Morris",
+   "Model": "Mini 850 Mk I",
+   "Rear Differential": "CR-V Dual Pump, well rebuilt, plus Freelander viscous coupler, in the SFM AWD rear cradle",
+   "Shell": "Morris Mini 850 Mk I shell with no born VIN; maker's marks date it to 1962; the paper VIN attaches to the car and clears CA DMV; a BMIHT heritage certificate is the exact-date route",
+   "Subframe": "Super Fast Minis MTB2 front package, AWD rear subframe, 6-point cage",
+   "Tires": "TBR, paired with the gearing decision",
+   "Transmission": "Honda AWD manual transaxle, SBXM case; long S9B hybrid gearing, TBR with tire diameter",
+   "Weight & Power": "Target about 3 lb/hp; about 1,780 lb with comfort aboard; about 500-600 hp; weight/power about 3.24 at 550 hp",
+   "Wheels": "Mini Sport Mamba 7x13",
+   "Year": "1962 shell, by maker's marks; paper VIN M-A2S4-L 248055 maps to about 1963"
+  },
+  "subGalleries": {
+   "concepts": {
     "heroImage": "Projects/Reiver flared in Blue & Teal chameleon.jpg",
-    "image": "Projects/Reiver flared in Blue & Teal chameleon.jpg",
-    "narrative": [
-      "The shell came home almost on impulse. It appeared on OfferUp one morning, Omar ran a lowball at the sellers, and it was theirs that afternoon, a couple of miles away, small enough to fit in the back of a pickup. The floor was already cut out, known before the purchase: a detriment to a restorer and perfect for this build, since the floor pan comes out anyway and the shell is a non-structural skin. The sheet metal was in surprisingly good shape. Everything missing was something he would not use anyway, and everything he wanted was straight, whole, and clean. The glass was out of the car but present, the windshield leaning nearby: he owns the glass set.",
-      "The name began as a job description. He wanted the shell to be a corner terror, riffed that into The Corner Thief, then hunted down some appropriate colour for it, and research provided the Reivers: Scottish border raiders that the English called thieves. Thief is the English word for what the reivers were. The name became a character, and history supplied the root.",
-      "The movie in his head is canyon, coast, urban, and mountain curves: taking acute corners that move internal organs to the side and dog legs at speed, then polished and shiny at the car show, gathering oohs and aahs from the engine display. Two jokes ride along: enduring the 'I had this exact car in High School' crowd, and parking next to current Minis so as to make them look like Denalis.",
-      "This is a cornering car, not a drag car, and the build follows from that. The Super Fast Minis kit set, MTB2 front package, AWD rear subframe, and 6-point cage, is integrated by a fabricated 2x3 base frame with a propshaft tunnel, bracing, and connections, and the shell is a non-structural skin. The target is about 3 lb/hp, with the driveline as the fuse and the structure built to hold whatever the engine makes. Form follows function, just don't hide the turbo: the wow is the density, kept clean, everything fits, everything visible.",
-      "The queue is stated plainly: the build order is open in the Projects section, T-Bucket, ScapeGoat, Midnight Caprice, Not for Higher, then Reiver, with Trips and Juke Joint waiting to join the queue. The shell and the ideas are in hand, and three or four builds stand ahead of it. That could be years. The roadmap in the Members Only notes is the plan in waiting."
+    "images": [
+     "Projects/Reiver on Targo Floria.jpg",
+     "Projects/Reiver flared in Blue & Teal chameleon.jpg"
     ],
-    "specifications": {
-      "Brakes": "Wilwood, largest discs that fit",
-      "Build Order": "After T-Bucket, ScapeGoat, Midnight Caprice, Not for Higher; Trips and Juke Joint waiting to join the queue",
-      "Bumpers": "TBR, a design brief balancing utility, weight, and appearance",
-      "Chassis": "Fabricated 2x3 base frame with propshaft tunnel, bracing, and connections, integrating the Super Fast Minis kit set; the shell is a non-structural skin",
-      "Driveshafts": "Custom-length hybrid shafts, SBXM inner with upgraded Mini/Austin outer; rated shafts TBD, procurement",
-      "Electronics": "Haltech Elite 1500: boost by gear, launch control, traction control",
-      "Engine": "CR-VTEC: CR-V donor B20 block, sleeved for boost, with B16A head",
-      "Finish": "Blue/teal chameleon with Scottish Saltire roof graphic",
-      "Induction": "Turbocharged; turbo count TBR, single is the packaging reality and twins a musing",
-      "Interior": "Glass, upholstery, supportive bucket seats, heater/defroster, wipers, carpet, clever partial sound deadening, small electric A/C, modest audio; rear bench and spare wheel out",
-      "Make": "Morris",
-      "Model": "Mini 850 Mk I",
-      "Rear Differential": "CR-V Dual Pump, well rebuilt, plus Freelander viscous coupler, in the SFM AWD rear cradle",
-      "Shell": "Morris Mini 850 Mk I shell with no born VIN; maker's marks date it to 1962; the paper VIN attaches to the car and clears CA DMV; a BMIHT heritage certificate is the exact-date route",
-      "Subframe": "Super Fast Minis MTB2 front package, AWD rear subframe, 6-point cage",
-      "Tires": "TBR, paired with the gearing decision",
-      "Transmission": "Honda AWD manual transaxle, SBXM case; long S9B hybrid gearing, TBR with tire diameter",
-      "Weight & Power": "Target about 3 lb/hp; about 1,780 lb with comfort aboard; about 500-600 hp; weight/power about 3.24 at 550 hp",
-      "Wheels": "Mini Sport Mamba 7x13",
-      "Year": "1962 shell, by maker's marks; paper VIN M-A2S4-L 248055 maps to about 1963"
-    },
-    "subGalleries": {
-      "concepts": {
-        "heroImage": "Projects/Reiver flared in Blue & Teal chameleon.jpg",
-        "images": [
-          "Projects/Reiver on Targo Floria.jpg",
-          "Projects/Reiver flared in Blue & Teal chameleon.jpg"
-        ],
-        "title": "AI Concepts"
-      },
-      "funnies": {
-        "heroImage": "Projects/Reiver Race in Edinburgh.jpg",
-        "images": [
-          "Projects/Reiver Race in Edinburgh.jpg"
-        ],
-        "title": "The Funnies"
-      },
-      "history": {
-        "heroImage": "Projects/Reiver shell 20260507.jpg",
-        "images": [
-          "Projects/Reiver shell 20260507.jpg",
-          "Projects/Exploded AWD Mini build.jpg",
-          "Projects/REIVER S emblem.jpg"
-        ],
-        "title": "Build Start & History"
-      }
-    },
-    "builderNotes": "REIVER ROADMAP, 2026-12-07 interview (full document: Reiver roadmap.md)\nDOCTRINE\n• Cornering car, not a drag car: stresses live in maneuvers and at top end\n• Target about 3 lb/hp; structure is not the ceiling, the driveline is the fuse; building to the fuse is accepted\n• Form follows function, don't hide the turbo: the wow is the density, kept clean\nARCHITECTURE\n• SFM kit set (MTB2 front package, AWD rear subframe, 6-point cage) integrated by a fabricated 2x3 base frame with propshaft tunnel, bracing, and connections; shell is a non-structural skin\n• Maintain 0.5-inch clearance on Super Fast Minis MTB subframe mounting points\nDRIVELINE\n• CR-V Dual Pump rear diff, well rebuilt, plus Freelander viscous coupler, in the SFM AWD rear cradle\n• Haltech Elite 1500: boost by gear, launch control, traction control\n• Long S9B hybrid gearing in the SBXM case, TBR with tire diameter\n• Custom-length hybrid shafts, SBXM inner with upgraded Mini/Austin outer; rated shafts TBD, procurement\n• Wheels 13-inch Mamba 7x13; Wilwood, largest discs that fit\nENGINE (TBR, AWAITING CONFIRMATION)\n• CR-VTEC direction: CR-V donor B20 block, sleeved, plus B16A head; needs Scot's explicit confirmation\n• Turbo count open: single is the packaging reality, twins a musing\nCOMFORT (TRADING TABLE)\n• In: glass, upholstery, supportive bucket seats, heater/defroster, wipers, carpet, clever partial sound deadening, small electric A/C, modest audio\n• Bumpers TBR: a design brief balancing utility, weight, and appearance\n• Out: rear bench, spare wheel (plug kit instead)\n• About 1,780 lb with comfort aboard; weight/power about 3.24 at 550 hp\nTBD/TBR\n• Inner wheelhouse shrouds, deferred to packaging\n• A/C condenser placement and alternator sizing\n• Damper spec\n• SBXM transfer case, the next fuse, build-to-the-fuse unless ruled otherwise\n• Exact build date: BMIHT heritage certificate is the route\nBUILD ORDER\n• After T-Bucket, ScapeGoat, Midnight Caprice, Not for Higher; Trips and Juke Joint waiting to join the queue"
-  }
+    "title": "AI Concepts"
+   },
+   "funnies": {
+    "heroImage": "Projects/Reiver Race in Edinburgh.jpg",
+    "images": [
+     "Projects/Reiver Race in Edinburgh.jpg"
+    ],
+    "title": "The Funnies"
+   },
+   "history": {
+    "heroImage": "Projects/Reiver shell 20260507.jpg",
+    "images": [
+     "Projects/Reiver shell 20260507.jpg",
+     "Projects/Exploded AWD Mini build.jpg",
+     "Projects/REIVER S emblem.jpg"
+    ],
+    "title": "Build Start & History"
+   }
+  },
+  "builderNotes": "REIVER ROADMAP, 2026-12-07 interview (full document: Reiver roadmap.md)\nDOCTRINE\n\u2022 Cornering car, not a drag car: stresses live in maneuvers and at top end\n\u2022 Target about 3 lb/hp; structure is not the ceiling, the driveline is the fuse; building to the fuse is accepted\n\u2022 Form follows function, don't hide the turbo: the wow is the density, kept clean\nARCHITECTURE\n\u2022 SFM kit set (MTB2 front package, AWD rear subframe, 6-point cage) integrated by a fabricated 2x3 base frame with propshaft tunnel, bracing, and connections; shell is a non-structural skin\n\u2022 Maintain 0.5-inch clearance on Super Fast Minis MTB subframe mounting points\nDRIVELINE\n\u2022 CR-V Dual Pump rear diff, well rebuilt, plus Freelander viscous coupler, in the SFM AWD rear cradle\n\u2022 Haltech Elite 1500: boost by gear, launch control, traction control\n\u2022 Long S9B hybrid gearing in the SBXM case, TBR with tire diameter\n\u2022 Custom-length hybrid shafts, SBXM inner with upgraded Mini/Austin outer; rated shafts TBD, procurement\n\u2022 Wheels 13-inch Mamba 7x13; Wilwood, largest discs that fit\nENGINE (TBR, AWAITING CONFIRMATION)\n\u2022 CR-VTEC direction: CR-V donor B20 block, sleeved, plus B16A head; needs Scot's explicit confirmation\n\u2022 Turbo count open: single is the packaging reality, twins a musing\nCOMFORT (TRADING TABLE)\n\u2022 In: glass, upholstery, supportive bucket seats, heater/defroster, wipers, carpet, clever partial sound deadening, small electric A/C, modest audio\n\u2022 Bumpers TBR: a design brief balancing utility, weight, and appearance\n\u2022 Out: rear bench, spare wheel (plug kit instead)\n\u2022 About 1,780 lb with comfort aboard; weight/power about 3.24 at 550 hp\nTBD/TBR\n\u2022 Inner wheelhouse shrouds, deferred to packaging\n\u2022 A/C condenser placement and alternator sizing\n\u2022 Damper spec\n\u2022 SBXM transfer case, the next fuse, build-to-the-fuse unless ruled otherwise\n\u2022 Exact build date: BMIHT heritage certificate is the route\nBUILD ORDER\n\u2022 After T-Bucket, ScapeGoat, Midnight Caprice, Not for Higher; Trips and Juke Joint waiting to join the queue"
+ }
 ]
