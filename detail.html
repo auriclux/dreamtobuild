@@ -258,7 +258,7 @@
             };
           }
 
-          if (currentItemData.subGalleries || currentItemData.builderNotes) {
+          if (currentItemData.subGalleries || currentItemData.builderNotes || (currentItemData.punchList && currentItemData.punchList.length)) {
             const rightSidebar = document.getElementById('sidebar-nav-right');
             const tabsDiv = document.getElementById('gallery-tabs');
             rightSidebar.style.display = 'flex';
@@ -277,7 +277,7 @@
               });
             }
 
-            if (currentItemData.builderNotes) {
+            if (currentItemData.builderNotes || (currentItemData.punchList && currentItemData.punchList.length)) {
               const memberBtn = document.createElement('button');
               memberBtn.className = 'nav-text-link';
               memberBtn.style.borderColor = 'var(--accent-purple)';
@@ -408,7 +408,7 @@
       if (['Marina','Saul','Edwin'].includes(pass)) {
         document.getElementById('builder-gate').style.display = 'none';
         document.getElementById('builder-content').style.display = 'block';
-        document.getElementById('unlocked-notes').innerHTML = currentItemData.builderNotes.replace(/punchlist\.html/g,'<a href="punchlist.html">Open punch list</a>');
+        const notesEl=document.getElementById('unlocked-notes');notesEl.textContent=currentItemData.builderNotes||'';if(currentItemData.punchList&&currentItemData.punchList.length){const pa=document.createElement('a');pa.href='punchlist.html?id='+encodeURIComponent(currentItemData.id);pa.textContent='Open punch list';pa.style.cssText='display:inline-block;margin:12px 0;padding:10px 18px;border:1px solid var(--accent-purple);border-radius:6px;color:var(--accent-purple);text-decoration:none;font-weight:600';notesEl.parentNode.insertBefore(pa,notesEl.nextSibling);}
         const bImg = document.getElementById('builder-images');
         if (bImg) {
           const bList = currentItemData.builderImages || [];
